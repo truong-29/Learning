@@ -182,8 +182,8 @@ Quy trình ghi:
 
 ## 13. Tích hợp với hệ thống học động
 
-- Kết quả chấm là BẰNG CHỨNG cho `learning-orchestrator-python`, không tự nó quyết định học viên được chuyển track.
-- Nếu một lỗi xuất hiện lặp lại, ghi nhận để orchestrator có thể chọn `PRACTICE_MORE`, `REVIEW` hoặc `DEBUG_TRAINING`.
+- Kết quả chấm là BẰNG CHỨNG cho `coordinator`, không tự nó quyết định học viên được chuyển track.
+- Nếu một lỗi xuất hiện lặp lại, ghi nhận để coordinator có thể chọn `PRACTICE_MORE`, `REVIEW` hoặc `DEBUG_TRAINING`.
 - Nếu bài đã đúng nhưng code còn khó đọc/tổ chức yếu, có thể chuyển sang `review-code-python` thay vì tiếp tục trừ điểm correctness.
 - Nếu đây là task trong project, sau khi chấm xong quay lại `mentor-du-an-python` để nhận next task.
-- Nếu đang ở cuối chặng/track, không tự sinh bài mới; chuyển orchestrator để đánh giá readiness rồi mới dùng `sinh-lo-trinh-python` nếu đủ điều kiện.
+- Nếu đang ở cuối chặng/track, không tự sinh bài mới; chuyển coordinator để đánh giá readiness rồi mới dùng `sinh-lo-trinh-python` nếu đủ điều kiện.

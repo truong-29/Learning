@@ -10,7 +10,7 @@
 
 ## Generated segments
 
-Chưa có. Khi `learning-orchestrator-python` kết luận đủ readiness, `sinh-lo-trinh-python` sẽ thêm entry mới theo mẫu:
+Chưa có. Khi `coordinator` kết luận đủ readiness (`TRACK_READY` hoặc `BRIDGE_REQUIRED`), `sinh-lo-trinh-python` sẽ thêm entry mới theo mẫu:
 
 ```text
 ### <track> / <segment>

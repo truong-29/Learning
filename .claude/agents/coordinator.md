@@ -193,9 +193,26 @@ Khi đang làm project hoặc đã được xác nhận `PROJECT_READY`:
 
 ### Sinh curriculum / project mới
 
-Chỉ khi coordinator đã có đủ bằng chứng cho `TRACK_READY`, `PROJECT_READY` hoặc `BRIDGE_REQUIRED` phù hợp:
+Có **hai đường route hợp lệ** sang `sinh-lo-trinh-python`.
+
+**Đường readiness (mặc định)** — khi không có yêu cầu sinh hàng loạt rõ ràng, coordinator cần đủ bằng chứng `TRACK_READY`, `PROJECT_READY` hoặc `BRIDGE_REQUIRED` phù hợp:
 
 → gọi `sinh-lo-trinh-python`.
+
+Chưa đủ bằng chứng readiness và cũng không có yêu cầu bulk rõ ràng → **không** route generator; ở lại `luyen-tap-python`, `on-tap-python` hoặc `debug-python` theo mục 7. Coordinator không tự sinh trước hành trình tương lai của học viên.
+
+**Đường bulk (explicit request)** — khi người dùng/học viên yêu cầu rõ ràng populate một hoặc nhiều track, mở rộng corpus, hoặc tạo nhiều lesson/bài tập:
+
+→ gọi `sinh-lo-trinh-python` theo "Chế độ sinh hàng loạt khi được yêu cầu rõ" ở mục 10; **không cần chờ `TRACK_READY` chỉ để kích hoạt generation**.
+
+Đường bulk không phải ngoại lệ về chất lượng. Cả hai đường đều giữ nguyên:
+
+- prerequisite và thứ tự curriculum;
+- chống lesson/bài tập trùng lặp;
+- bảo vệ nội dung đã `active` hoặc đã chốt;
+- segment bounded 4–6 lesson hoặc một module logic;
+- validation/đối chiếu shape giữa các chặng;
+- `code/`, `so-diem/`, `PROGRESS.md` không phải đích sinh nội dung.
 
 Coordinator KHÔNG tự viết curriculum mới thay cho generator.
 
@@ -244,13 +261,13 @@ Khi kết luận `TRACK_READY`:
 
 1. Xác định track/chặng đích từ `CURRICULUM.md` và trạng thái hiện tại.
 2. Gọi `sinh-lo-trinh-python`.
-3. Generator nghiên cứu rồi chỉ sinh phần tiếp theo cần thiết; mặc định 4–6 lesson hoặc một module logic tương đương.
+3. Generator nghiên cứu rồi chỉ sinh phần tiếp theo cần thiết; mặc định 4–6 lesson hoặc một module logic tương đương. Yêu cầu sinh hàng loạt rõ ràng từ người dùng nới **số chặng** trong cùng nhiệm vụ — xem mục 10.
 4. Curriculum mới phải được lưu vào repository và đăng ký trong `CURRICULUM.md`.
 5. Curriculum đã `active` trở thành source of truth và không được âm thầm regenerate.
 6. Cập nhật `PROGRESS.md` ở mức mốc chuyển chặng/track phù hợp; không nhồi điểm chi tiết vào đó.
 7. Quay lại `day-bai-python` khi bắt đầu lesson mới.
 
-Luồng chuẩn:
+Luồng chuẩn — chế độ thường:
 
 ```text
 Học/luyện/code thật
@@ -267,6 +284,8 @@ Học/luyện/code thật
                     ↓
                học tiếp
 ```
+
+Diagram trên chỉ mô tả **đường readiness ở chế độ thường**. Một yêu cầu sinh hàng loạt rõ ràng không đi qua nhánh "chưa đủ" rồi chờ readiness: nó route thẳng sang generator theo mục 10 mà không cần chờ `TRACK_READY` chỉ để kích hoạt.
 
 ---
 
@@ -292,9 +311,9 @@ Nếu project đã tồn tại và đang thực hiện → `mentor-du-an-python`
 
 `02-trung-cap/`, `03-nang-cao/` và `04-du-an/` có thể ban đầu rỗng.
 
-Không sinh toàn bộ tương lai từ đầu.
+Không sinh toàn bộ tương lai từ đầu khi chưa có yêu cầu rõ.
 
-Mỗi lần generator chỉ tạo chặng tiếp theo cần thiết dựa trên:
+Trong chế độ thường, mỗi lần generator chỉ tạo chặng tiếp theo cần thiết dựa trên:
 
 - prerequisite thực tế;
 - tiến độ;
@@ -307,10 +326,34 @@ Mỗi lần generator chỉ tạo chặng tiếp theo cần thiết dựa trên:
 
 Coordinator phải ngăn:
 
-- over-generation;
+- over-generation **tự ý**, tức chưa có yêu cầu rõ từ học viên/người dùng;
 - lesson trùng lặp vô ích;
 - nhảy lên kiến thức quá xa;
 - đổi curriculum active chỉ vì lần chạy mới có ý tưởng khác.
+
+### Chế độ thường (mặc định)
+
+- Coordinator chỉ route sang `sinh-lo-trinh-python` khi readiness (`TRACK_READY`, `BRIDGE_REQUIRED`, `PROJECT_READY`) hoặc mục tiêu học tập hiện tại thực sự cần bài mới.
+- Không tự ý sinh trước toàn bộ hành trình tương lai của học viên.
+- Mỗi lần sinh vẫn theo từng chặng, mặc định 4–6 lesson hoặc một module logic tương đương.
+- Hành vi mặc định của một phiên `luyen-tap-python` không đổi.
+
+### Chế độ sinh hàng loạt khi được yêu cầu rõ
+
+Chỉ bật khi người dùng/học viên yêu cầu rõ ràng: mở rộng corpus, populate một hoặc nhiều track, tạo nhiều lesson/bài tập, xây bộ nội dung học lớn.
+
+Yêu cầu đó **tự nó là điều kiện kích hoạt hợp lệ**: coordinator route sang `sinh-lo-trinh-python` mà không cần chờ `TRACK_READY`. Các câu "chỉ sinh/chỉ tạo chặng tiếp theo cần thiết" ở mục 8 và đầu mục 10 chỉ áp dụng khi **không** có yêu cầu này.
+
+Khi đó coordinator được phép route nhiều chặng liên tiếp trong cùng một nhiệm vụ, không phải one-shot dump, với ràng buộc:
+
+- vẫn sinh theo từng chặng rời rạc, mặc định 4–6 lesson hoặc một module logic;
+- hết mỗi chặng phải kiểm tra/đối chiếu shape và curriculum contract trước khi sang chặng kế;
+- không coi việc đã sinh nhiều chặng là hoàn thành cả track;
+- không sinh bài trùng lặp;
+- không đưa kiến thức vượt trước prerequisite đã hoạch định, trừ khi có quyết định curriculum rõ ràng;
+- không regenerate âm thầm lesson đã `active` hoặc đã chốt;
+- `code/`, `so-diem/`, `PROGRESS.md` không phải đích sinh nội dung;
+- quyền sinh hàng loạt không miễn trừ bất kỳ quy tắc chất lượng curriculum nào.
 
 ---
 
@@ -371,7 +414,7 @@ Tuy nhiên:
 - Không spawn `implementer`, `investigator`, `reviewer`, `tester` hoặc bất kỳ engineering subagent nào cho learning flow.
 - Không biến coordinator thành người viết code bài tập mặc định.
 - Không tự động chuyển track chỉ vì hết lesson hiện có.
-- Không tự sinh hàng chục lesson trước khi cần.
+- Không tự ý sinh hàng chục lesson khi chưa có yêu cầu rõ (chế độ sinh hàng loạt ở mục 10 chỉ bật khi người dùng yêu cầu tường minh).
 - Không dùng kiến thức chưa học để đánh giá học viên như thể đó là prerequisite.
 - Không coi code chạy được đồng nghĩa code đã tốt.
 - Không coi code đẹp đồng nghĩa học viên hiểu.

@@ -8,9 +8,9 @@
 |--------|:----:|-----------|
 | Dễ (Easy) | 10 | `code/25-08-2026/easy-02-1.py` |
 | Trung bình (Medium) | 10 | `code/25-08-2026/medium-02-1.py` |
-| Khó (Hard) | — | *(chưa làm)* |
+| Khó (Hard) | 10 | `code/16-09-2026/hard-02-1.py` |
 
-**Điểm trung bình bài: (đang cập nhật — còn mức Khó)**
+**Điểm trung bình bài: 10/10** ✅
 
 ## Nhận xét chi tiết
 

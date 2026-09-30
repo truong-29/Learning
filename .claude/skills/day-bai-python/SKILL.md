@@ -187,6 +187,6 @@ Quy tắc cập nhật:
 ## 14. Tích hợp với hệ thống học động
 
 - Skill này KHÔNG tự sinh track Trung cấp/Nâng cao hay project khi file chưa tồn tại.
-- Nếu học viên đã hoàn thành chặng hiện tại và không còn lesson tiếp theo rõ ràng, chuyển quyền quyết định cho `learning-orchestrator-python`.
-- Nếu orchestrator kết luận `TRACK_READY` hoặc cần curriculum mới, dùng `sinh-lo-trinh-python`; curriculum đã được sinh và lưu vào `Learning/` sau đó trở thành source of truth như các bài hiện có.
-- Sau khi hoàn thành một bài/chặng, có thể đề nghị orchestrator đánh giá xem hành động tiếp theo là học mới, luyện thêm, ôn tập, debug, code review hay project; không mặc định lúc nào cũng sang bài số kế tiếp.
+- Nếu học viên đã hoàn thành chặng hiện tại và không còn lesson tiếp theo rõ ràng, chuyển quyền quyết định cho `coordinator`.
+- Nếu coordinator kết luận `TRACK_READY` hoặc cần curriculum mới, dùng `sinh-lo-trinh-python`; curriculum đã được sinh và lưu vào `Learning/` sau đó trở thành source of truth như các bài hiện có.
+- Sau khi hoàn thành một bài/chặng, có thể đề nghị coordinator đánh giá xem hành động tiếp theo là học mới, luyện thêm, ôn tập, debug, code review hay project; không mặc định lúc nào cũng sang bài số kế tiếp.

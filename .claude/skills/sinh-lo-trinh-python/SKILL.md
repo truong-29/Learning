@@ -1,6 +1,6 @@
 ---
 name: sinh-lo-trinh-python
-description: Nghiên cứu rồi sinh động curriculum Python Trung cấp, Nâng cao, mini-project, project lớn và capstone dựa trên năng lực thực tế của học viên. Chỉ dùng khi orchestrator xác nhận đủ điều kiện hoặc cần bridge curriculum.
+description: Nghiên cứu rồi sinh động curriculum Python Trung cấp, Nâng cao, mini-project, project lớn và capstone dựa trên năng lực thực tế của học viên. Chỉ dùng khi coordinator xác nhận đủ điều kiện hoặc cần bridge curriculum.
 ---
 
 # Sinh lộ trình và nội dung Python động
@@ -16,11 +16,14 @@ Không dùng skill này để chấm bài.
 
 Chỉ sinh curriculum khi có một trong các điều kiện:
 
-- `learning-orchestrator-python` kết luận `TRACK_READY`.
-- `learning-orchestrator-python` kết luận `BRIDGE_REQUIRED` và cần một cụm bài ngắn để lấp lỗ hổng.
+- `coordinator` kết luận `TRACK_READY`.
+- `coordinator` kết luận `BRIDGE_REQUIRED` và cần một cụm bài ngắn để lấp lỗ hổng.
 - Học viên chủ động yêu cầu tạo một chuyên đề/project mới phù hợp trình độ hiện tại.
+- Người dùng/học viên yêu cầu rõ ràng mở rộng corpus hoặc populate một hoặc nhiều track (chế độ sinh hàng loạt — mục 11).
 
-Nếu chưa có bằng chứng readiness, quay lại orchestrator thay vì tự nâng độ khó.
+Yêu cầu sinh hàng loạt rõ ràng là điều kiện kích hoạt **độc lập**: không cần `TRACK_READY` chỉ để bắt đầu mở rộng corpus. Readiness vẫn quyết định bài nào được sinh và theo thứ tự nào.
+
+Nếu không thuộc các điều kiện trên và chưa có bằng chứng readiness, quay lại coordinator thay vì tự nâng độ khó.
 
 ## 3. Phải nghiên cứu trước khi sinh
 
@@ -49,9 +52,9 @@ Curriculum phải:
 - mỗi bài có đầu ra năng lực rõ ràng;
 - chỉ đưa kiến thức cần thiết cho chặng hiện tại.
 
-Không sinh toàn bộ tương lai nếu chưa cần.
+Trong chế độ thường, không sinh toàn bộ tương lai nếu chưa cần.
 
-Mặc định sinh theo **chặng 4–6 bài** hoặc một module logic tương đương. Sau khi học xong chặng, orchestrator đánh giá lại rồi mới sinh chặng tiếp theo.
+Mặc định sinh theo **chặng 4–6 bài** hoặc một module logic tương đương. Ở chế độ thường, sau khi học xong chặng, coordinator đánh giá lại rồi mới sinh chặng tiếp theo. Chế độ sinh hàng loạt (mục 11) chỉ nới **số chặng trong một nhiệm vụ**, không nới ràng buộc chất lượng.
 
 ## 5. Định hướng theo track
 
@@ -102,7 +105,7 @@ Sinh dự án theo năng lực đã có, gồm:
 
 ## 6. Cấu trúc mỗi bài được sinh
 
-Mỗi lesson nên có tối thiểu:
+Mỗi lesson bắt buộc có đủ:
 
 ```text
 <track>/lessons/NN-ten-bai/
@@ -110,11 +113,12 @@ Mỗi lesson nên có tối thiểu:
 ├── 1-ly-thuyet.md
 ├── 2-vi-du-tong-hop.md
 ├── 3-loi-thuong-gap.md
-├── 4-debug-lab.md
-└── bai-tap/
-    ├── de.md
-    ├── trung-binh.md
-    └── kho.md
+├── bai-tap/
+│   ├── de.md
+│   ├── trung-binh.md
+│   └── kho.md
+└── goi-y/
+    └── huong-dan.md
 ```
 
 Có thể thêm `challenge/` hoặc `project-task/` nếu bài phù hợp.
@@ -143,9 +147,23 @@ Phải có:
 - Trung bình: phối hợp 2–3 khái niệm.
 - Khó: bài tổng hợp vừa sức, yêu cầu suy nghĩ nhưng không dùng kiến thức chưa học.
 
-### Debug lab
+### Gợi ý hướng dẫn
 
-Phải có ít nhất một lỗi thực tế phù hợp bài, yêu cầu học viên tìm nguyên nhân thay vì chỉ viết code mới.
+`goi-y/huong-dan.md` là file bắt buộc của mỗi lesson và được các file trong `bai-tap/` link tới bằng đường dẫn tương đối.
+
+Phải:
+
+- gợi ý theo từng mức, từ định hướng khái niệm đến checkpoint nhỏ;
+- giúp học viên tự lập luận và tự viết code;
+- chỉ ra chỗ cần xem lại mà không đưa lời giải.
+
+Không được:
+
+- chứa lời giải hoàn chỉnh cho bài tập;
+- ghép các gợi ý thành bài làm copy-paste được;
+- viết sẵn code của Dễ/Trung bình/Khó.
+
+Debugging không cần file tĩnh riêng trong lesson; quy trình tìm lỗi do `debug-python` xử lý theo traceback, giả thuyết và thử nghiệm.
 
 ## 8. Sinh project
 
@@ -202,13 +220,29 @@ Không âm thầm viết lại lesson/curriculum đã active chỉ vì lần ch�
 3. cập nhật registry;
 4. giữ nguyên nội dung đã học trừ khi thật sự sai hoặc học viên yêu cầu sửa.
 
-## 11. Chống over-generation
+## 11. Chống over-generation và chế độ sinh hàng loạt
 
-Sau mỗi lần sinh:
+Sau mỗi lần sinh, ở chế độ thường:
 
 - chỉ tạo nội dung cần cho chặng tiếp theo;
 - ghi rõ vì sao các bài này được chọn;
 - ghi prerequisite và mục tiêu;
-- để orchestrator đánh giá lại sau khi chặng hoàn thành.
+- để coordinator đánh giá lại sau khi chặng hoàn thành.
 
-Không sinh "100 bài Python hoàn chỉnh" trong một lần trừ khi học viên yêu cầu rõ.
+Không sinh "100 bài Python hoàn chỉnh" trong một lần.
+
+### Chế độ sinh hàng loạt khi user yêu cầu rõ
+
+Yêu cầu rõ ràng mở rộng corpus / populate một hoặc nhiều track / tạo nhiều lesson-bài tập là điều kiện kích hoạt hợp lệ ở mục 2 và **có precedence** trên các câu "chỉ tạo phần tiếp theo cần thiết" phía trên, nhưng **chỉ về số chặng trong một nhiệm vụ**.
+
+Đây không phải one-shot dump:
+
+- vẫn sinh theo từng chặng bounded 4–6 bài hoặc một module logic;
+- mỗi chặng phải được đối chiếu shape và curriculum contract trước khi sinh chặng kế.
+
+Quyền sinh hàng loạt không miễn trừ:
+
+- quy tắc chống lesson/bài tập trùng lặp;
+- thứ tự prerequisite và phạm vi track đã hoạch định;
+- bảo vệ nội dung đã `active` hoặc đã chốt, không regenerate âm thầm;
+- việc `code/`, `so-diem/`, `PROGRESS.md` không phải đích sinh nội dung.
