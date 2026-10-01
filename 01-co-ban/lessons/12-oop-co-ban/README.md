@@ -25,4 +25,4 @@ Chúc mừng! Bạn đã hoàn thành **Module 1 — Nền tảng Python**, cũn
 - Viết code thực hành trong `code/<ngày>/` (ví dụ `code/25-08-2026/bai12.py`).
 - Đánh dấu `[x]` bài này trong `PROGRESS.md`.
 - **Dự án cuối track**: xây dựng **chương trình quản lý chi tiêu cá nhân** — dùng class để mô tả khoản chi (số tiền, danh mục, ngày), lưu/đọc dữ liệu bằng file JSON (Bài 10), và xử lý lỗi khi người dùng nhập sai (Bài 11). Đây là bài tổng hợp gần như mọi kiến thức của track Cơ bản. (Xem bài tập Khó số 3 của bài này để có bản thu nhỏ làm bàn đạp.)
-- **Chuyển track**: sang **[track Trung cấp (02-trung-cap)](../../../02-trung-cap/)** — Module 2 "Công cụ nghề nghiệp" (Git & GitHub, terminal, debug, môi trường ảo venv, PEP 8) để làm việc chuyên nghiệp như một lập trình viên thực thụ.
+- **Chuyển track**: sang **[track Trung cấp (02-trung-cap)](../../../02-trung-cap/)** — mở đầu bằng **Bài 01 — Comprehensions**, đúng lộ trình ghi trong `02-trung-cap/README.md` và `PROGRESS.md`.
