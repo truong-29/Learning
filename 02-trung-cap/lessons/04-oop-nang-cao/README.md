@@ -40,5 +40,5 @@ Bài 12 (Track 01) giúp bạn **dựng** một class. Bài 03 vừa cho bạn t
 - Viết code thực hành trong `code/<ngày>/` (ví dụ `code/01-10-2026/bai04.py`).
 - Đánh dấu `[x]` bài này trong `PROGRESS.md` sau khi tự làm bài tập.
 - Bài trước: [Bài 03 — Xử lý ngoại lệ nâng cao](../03-xu-ly-ngoai-le-nang-cao/README.md)
-- Bài tiếp theo (lộ trình): **Bài 05 — Module & Package** *(nội dung sẽ được soạn sau khi bạn học xong Bài 04)*
+- Bài tiếp theo (lộ trình): **Bài 05 — Module & Package**
 - Quay lại lộ trình: [Track 02 — Trung cấp](../../README.md)

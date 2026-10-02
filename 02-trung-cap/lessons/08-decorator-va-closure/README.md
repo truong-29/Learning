@@ -42,5 +42,5 @@
 - Viết code thực hành trong `code/<ngày>/` (ví dụ `code/05-10-2026/bai08.py`).
 - Đánh dấu `[x]` bài này trong `PROGRESS.md` sau khi tự làm bài tập.
 - Bài trước: [Bài 07 — Iterator & Generator](../07-iterator-va-generator/README.md)
-- Bài tiếp theo (lộ trình): **Bài 09 — Thư viện chuẩn hữu ích** (`datetime`, `collections`, `itertools`) — *(nội dung sẽ được soạn sau khi bạn học xong Bài 08)*
+- Bài tiếp theo (lộ trình): **Bài 09 — Thư viện chuẩn hữu ích** (`datetime`, `collections`, `itertools`)
 - Quay lại lộ trình: [Track 02 — Trung cấp](../../README.md)

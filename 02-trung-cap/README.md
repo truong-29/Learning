@@ -28,6 +28,6 @@ Track này biến bạn từ "viết được Python" thành "viết Python đú
 
 ## Trạng thái
 
-📝 Đây là **lộ trình (bản đồ)** của track. Nội dung chi tiết từng bài sẽ được soạn khi bạn hoàn thành Track 01 — để đảm bảo chất lượng và đúng nhịp học. Khi tới đây, chỉ cần yêu cầu trợ lý soạn chi tiết bài đầu tiên.
+📝 Đây là **lộ trình (bản đồ)** của track. Toàn bộ nội dung chi tiết Bài 01–12 **đã được soạn**. Tuy vậy, thứ tự học vẫn do `coordinator` quyết theo `PROGRESS.md` — học viên hiện còn ở Track 01, chưa tới lượt Track 02.
 
 ⬅️ Quay lại [Track 01 — Cơ bản](../01-co-ban/README.md) · ➡️ [Track 03 — Nâng cao](../03-nang-cao/README.md)
