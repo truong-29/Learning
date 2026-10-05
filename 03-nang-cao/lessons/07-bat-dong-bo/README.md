@@ -60,5 +60,5 @@ Cái giá của lựa chọn này được nói thẳng từ đầu: một luồ
 - Đánh dấu `[x]` bài này trong `PROGRESS.md` **sau khi** bạn tự làm bài tập, không phải sau khi đọc lý thuyết.
 - Khi đọc error message lạ trong bài này (`TimeoutError` rỗng, `ExceptionGroup`, `CancelledError`): kiểm bằng `type(...)`, `isinstance(...)` và `len(exc.exceptions)`, đừng kiểm bằng chuỗi mô tả.
 - Bài trước: [Bài 06 — Đồng thời](../06-dong-thoi/README.md)
-- **Bài tiếp theo (lộ trình): Bài 08 — Design Patterns**
+- Bài tiếp theo: [Bài 08 — Design Patterns](../08-design-patterns/README.md)
 - Quay lại lộ trình: [Track 03 — Nâng cao](../../README.md)
