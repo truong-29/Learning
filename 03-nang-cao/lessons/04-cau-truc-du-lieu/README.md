@@ -55,5 +55,5 @@ Còn quan hệ với Bài 03 là quan hệ trực tiếp nhất: `bisect` cần 
 - Viết code thực hành trong `code/<ngày>/` (ví dụ `code/09-10-2026/bai04.py`).
 - Đánh dấu `[x]` bài này trong `PROGRESS.md` **sau khi** bạn tự làm bài tập, không phải sau khi đọc lý thuyết.
 - Bài trước: [Bài 03 — Sắp xếp & Tìm kiếm](../03-sap-xep-va-tim-kiem/README.md)
-- Bài tiếp theo (lộ trình): **Bài 05 — Lập trình hàm & tối ưu bộ nhớ** — bài này sẽ lấy đúng chỗ hỏng mà mục 1.4 để lại: mỗi node của bạn đang mang một `__dict__` riêng, và chi phí đó tăng theo số node chứ không phải theo dữ liệu.
+- Bài tiếp theo: [Bài 05 — Lập trình hàm & tối ưu bộ nhớ](../05-lap-trinh-ham-va-toi-uu-bo-nho/README.md) — bài này sẽ lấy đúng chỗ hỏng mà mục 1.4 để lại: mỗi node của bạn đang mang một `__dict__` riêng, và chi phí đó tăng theo số node chứ không phải theo dữ liệu.
 - Quay lại lộ trình: [Track 03 — Nâng cao](../../README.md)
