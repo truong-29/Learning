@@ -59,5 +59,5 @@ Cái mà bài này **cố ý không cho** cũng quan trọng: không mẹo cú p
 - File profile sinh ra (`*.prof`, output `pstats`) để **ngoài** thư mục bài học; trong bài chỉ giữ kết luận dạng số đếm.
 - Đánh dấu `[x]` bài này trong `PROGRESS.md` **sau khi** bạn tự làm bài tập, không phải sau khi đọc lý thuyết.
 - Bài trước: [Bài 09 — Python sâu](../09-python-sau/README.md)
-- **Bài tiếp theo (lộ trình): Bài 11 — Bài toán phỏng vấn**
+- Bài tiếp theo: [Bài 11 — Bài toán phỏng vấn](../11-bai-toan-phong-van/README.md)
 - Quay lại lộ trình: [Track 03 — Nâng cao](../../README.md)

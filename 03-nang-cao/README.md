@@ -28,6 +28,6 @@ Track này tập trung vào tư duy khoa học máy tính và kỹ thuật chuy�
 
 ## Trạng thái
 
-📝 Đây là **lộ trình (bản đồ)** của track. Nội dung chi tiết từng bài sẽ được soạn khi bạn hoàn thành Track 02. Track này đòi hỏi nền tảng vững, nên hãy chắc chắn đã thành thạo Trung cấp trước khi bắt đầu.
+📝 **Lộ trình (bản đồ)** của track: toàn bộ nội dung chi tiết **Bài 01–12 đã được soạn**. Tuy vậy, thứ tự học vẫn do `coordinator` quyết định theo `PROGRESS.md` — học viên hiện còn ở **Track 01**, chưa tới lượt Track 03. Track này đòi hỏi nền tảng vững, nên hãy chắc chắn đã thành thạo Trung cấp trước khi bắt đầu.
 
 ⬅️ Quay lại [Track 02 — Trung cấp](../02-trung-cap/README.md)
