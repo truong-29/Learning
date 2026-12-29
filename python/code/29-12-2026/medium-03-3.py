@@ -1,4 +1,4 @@
-import tu_dong_log  # tu dong luu output vao file .log cung ten
+import tu_dong_log  # tu dong luu output vao logs/29-12-2026/medium-03-3.log
 
 # Bài 03 — Trung bình câu 3
 # Kiểm tra điều kiện lái xe bằng toán tử logic `and`.
@@ -16,7 +16,7 @@ import tu_dong_log  # tu dong luu output vao file .log cung ten
 #   - Kết quả của cả biểu thức đã là True/False, in thẳng ra được
 #
 # Chạy: bấm Run trong VS Code, hoặc `py code\29-12-2026\medium-03-3.py`
-# Output tự lưu vào medium-03-3.log
+# Output tự lưu vào logs/29-12-2026/medium-03-3.log
 #
 # Thử các tuổi: 17 (False), 18 (True), 30 (True), 64 (True), 65 (False)
 

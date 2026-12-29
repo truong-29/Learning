@@ -1,4 +1,4 @@
-"""tu_dong_log — tự ghi log đầy đủ mỗi lần chạy vào <tên file>.log
+"""tu_dong_log — tự ghi log đầy đủ mỗi lần chạy
 
 Cách dùng: đặt dòng này ở ĐẦU file, trước mọi code khác:
 
@@ -15,7 +15,7 @@ Log ghi tự động, không phụ thuộc bài viết kiểu gì:
   - mọi lời nhắc input() và giá trị người dùng đã gõ
   - chương trình dừng bằng sys.exit(mã) thì ghi cả mã thoát
 
-Mỗi lần chạy được thêm vào cuối file .log, không xoá lần trước, nên so
+Mỗi lần chạy được thêm vào cuối file log, không xoá lần trước, nên so
 sánh được nhiều lần chạy. Cấu trúc một lần chạy:
 
     ===== CHẠY 29-12-2026 14:32:05 · medium-03-3.py =====
@@ -23,10 +23,17 @@ sánh được nhiều lần chạy. Cấu trúc một lần chạy:
     True
     ----- kết thúc: OK · 0.42s · 29-12-2026 14:32:06 -----
 
+Nơi lưu log — giữ code/ sạch, không trộn .py với .log:
+
+    code/29-12-2026/medium-03-3.py
+      -> logs/29-12-2026/medium-03-3.log
+
+Thư mục log tự tạo nếu chưa có.
+
 Lưu ý:
 - Đây là file công cụ dùng chung. Không sửa, chỉ import.
 - Mỗi thư mục trong code/ có một bản sao dạng hard link về file gốc
-  D:\\User\\Learning\\tu_dong_log.py, nên sửa gốc là mọi bản sao đổi theo.
+  D:\\User\\Learning\\python\\tu_dong_log.py, nên sửa gốc là mọi bản sao đổi theo.
 - Tạo bản sao cho thư mục mới:  .\\tao_log_helper.ps1 code\\<ngày>
 """
 
@@ -131,10 +138,36 @@ def _ket_thuc():
         pass
 
 
+def _tim_goc_du_an(bat_dau):
+    """Đi ngược lên tìm thư mục gốc môn học (nơi có tu_dong_log.py).
+
+    Nhờ vậy log luôn nằm trong <gốc>/logs/... dù file bài tập ở sâu bao nhiêu.
+    """
+    for thu_muc in [bat_dau, *bat_dau.parents]:
+        if (thu_muc / "tu_dong_log.py").exists() and (thu_muc / "code").is_dir():
+            return thu_muc
+    return bat_dau
+
+
+def _duong_dan_log(file_dang_chay):
+    """code/29-12-2026/medium-03-3.py -> <gốc>/logs/29-12-2026/medium-03-3.log"""
+    goc = _tim_goc_du_an(file_dang_chay.parent)
+    try:
+        phan_sau = file_dang_chay.relative_to(goc / "code")
+        thu_muc_log = goc / "logs" / phan_sau.parent
+    except ValueError:
+        # File không nằm trong code/ -> để log cạnh file như cũ.
+        return file_dang_chay.with_suffix(".log")
+
+    thu_muc_log.mkdir(parents=True, exist_ok=True)
+    return thu_muc_log / (file_dang_chay.stem + ".log")
+
+
 def _bat_dau():
     global _LOG
 
-    duong_dan_log = Path(sys.argv[0]).resolve().with_suffix(".log")
+    file_dang_chay = Path(sys.argv[0]).resolve()
+    duong_dan_log = _duong_dan_log(file_dang_chay)
     _LOG = open(duong_dan_log, "a", encoding="utf-8")
 
     # Khi input/output bị chuyển hướng (pipe sang file hay công cụ khác),
