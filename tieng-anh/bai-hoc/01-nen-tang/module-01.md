@@ -1,0 +1,348 @@
+# Mô-đun 01 — Âm–chữ, nghe tên, đánh vần, lời chào
+
+> Chặng 1 · Mô-đun 01 · 6 buổi
+> Nguồn: S01; D01 tùy playback
+> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
+
+## Mục tiêu mô-đun
+
+Sau 6 buổi, bạn có thể:
+
+1. Đọc tên 26 chữ cái tiếng Anh, chú ý âm khó với người Việt
+2. Đánh vần tên mình khi được hỏi
+3. Chào đúng theo thời điểm trong ngày
+4. Tự giới thiệu tên bằng 2 câu
+5. Nhận diện tên người khi nghe (nếu có audio)
+
+**Điều kiện qua mô-đun:** tự giới thiệu được không nhìn mẫu; đánh vần được tên mình.
+
+## Kiến thức nền
+
+Chưa cần gì. Đây là mô-đun đầu tiên. Nếu bạn đã biết bảng chữ cái, vẫn nên làm buổi 01.1 để kiểm tra các âm khó.
+
+## Cách học mô-đun này
+
+Mỗi buổi 30–40 phút. Làm theo thứ tự. Đừng bỏ qua buổi ôn.
+
+---
+
+## Buổi 01.1 — Bảng chữ cái và âm khó
+
+**Thời lượng:** 35 phút
+
+### Bước 1 — Đọc bảng chữ cái (10 phút)
+
+Đọc to 26 chữ cái. Ghi âm nếu có thể.
+
+```
+A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+```
+
+### Bước 2 — Bốn nhóm âm khó với người Việt (20 phút)
+
+| Nhóm | Âm | Vì sao khó | Cách luyện |
+|---|---|---|---|
+| 1 | **th** (think, three) | Tiếng Việt không có âm này. Dễ đọc thành "t" hoặc "thờ" | Đặt lưỡi giữa hai răng, thổi hơi |
+| 2 | **r** (red, right) | Tiếng Việt "r" khác — rung đầu lưỡi | Cong lưỡi lên, không chạm vòm |
+| 3 | **s / z** (see, zoo) | Dễ lẫn âm vô thanh / hữu thanh | s = không rung cổ; z = rung cổ |
+| 4 | **âm cuối** (cat, dog, needs) | Tiếng Việt ít nhấn âm cuối | Đọc rõ phụ âm cuối, đừng bỏ |
+
+**Luyện:** đọc 3 từ mỗi nhóm, ghi âm, nghe lại.
+
+- Nhóm 1: think, three, thank
+- Nhóm 2: red, right, read
+- Nhóm 3: see, zoo, zip
+- Nhóm 4: cat, dog, needs
+
+### Bước 3 — Nghe và nhận diện (5 phút)
+
+Nếu có audio (S01 hoặc D01): nghe 1 đoạn ngắn, chỉ cần nhận ra **một** từ có âm trong bảng trên.
+
+Nếu không có audio: tự đọc 3 từ, ghi âm, nghe lại sau 1 phút.
+
+### Sản phẩm cần nộp
+
+- Bản ghi âm đọc 26 chữ cái
+- Bản ghi âm đọc 12 từ ở Bước 2
+
+### Tiêu chí nhận xét
+
+- Đọc đủ 26 chữ, không bỏ chữ nào
+- 4 nhóm âm: ít nhất 2/3 từ mỗi nhóm đọc đúng hướng
+- Không cần hoàn hảo — chỉ cần **phân biệt được** các cặp
+
+### Nếu không ghi âm được
+
+Ghi vào `so-on/loi-lap-lai.md`: "Buổi 01.1 — chưa có ghi âm, phần phát âm chưa đánh giá."
+
+---
+
+## Buổi 01.2 — Đánh vần tên
+
+**Thời lượng:** 35 phút
+
+### Bước 1 — Câu hỏi đánh vần (5 phút)
+
+Ba cách hỏi:
+
+- How do you spell your name?
+- Can you spell that, please?
+- Could you spell your surname?
+
+### Bước 2 — Đánh vần tên mình (15 phút)
+
+Viết tên bạn ra giấy. Đọc từng chữ. Ví dụ:
+
+```
+TRUONG → T - R - U - O - N - G
+```
+
+Chú ý: chữ **G** đọc là /dʒiː/ (giống "dzi"), không phải "gờ".
+
+Luyện 3 lần: lần 1 nhìn giấy, lần 2 không nhìn, lần 3 ghi âm.
+
+### Bước 3 — Đánh vần tên người khác (10 phút)
+
+Đọc to 3 tên sau, đánh vần từng chữ:
+
+- LAN
+- MINH
+- HUY
+
+Rồi tự nghĩ 2 tên nước ngoài (ví dụ: JOHN, MARY) và đánh vần.
+
+### Bước 4 — Mẫu hội thoại (5 phút)
+
+```
+A: What's your name?
+B: It's Truong.
+A: How do you spell that?
+B: T-R-U-O-N-G.
+A: Thank you.
+```
+
+Đọc to 2 lần. Lần 2 đổi tên.
+
+### Sản phẩm cần nộp
+
+- Ghi âm đánh vần tên mình
+- Ghi âm đoạn hội thoại (bạn đóng cả hai vai)
+
+### Tiêu chí nhận xét
+
+- Đánh vần đúng thứ tự các chữ trong tên
+- Đọc đúng tên chữ cái khó (G, J, W, Y)
+- Hội thoại có đủ 4 lượt
+
+### Biến thể kiểm tra chuyển giao
+
+Đánh vần một tên **chưa luyện** — ví dụ tên đồng nghiệp thật của bạn.
+
+---
+
+## Buổi 01.3 — Lời chào theo thời điểm
+
+**Thời lượng:** 30 phút
+
+### Bước 1 — Ba khung giờ (10 phút)
+
+| Thời điểm | Lời chào | Ghi chú |
+|---|---|---|
+| Trước 12h | Good morning | Trang trọng, dùng ở công ty |
+| 12h–18h | Good afternoon | Trang trọng |
+| Sau 18h | Good evening | Trang trọng |
+| Bất kỳ | Hello / Hi | Thân mật hơn |
+
+**Lưu ý:** "Good night" **không** phải lời chào — đó là lời chúc ngủ ngon khi chia tay.
+
+### Bước 2 — Chào và đáp (10 phút)
+
+Ba cặp chào–đáp:
+
+```
+A: Good morning.
+B: Good morning. How are you?
+
+A: Hi, how's it going?
+B: Good, thanks. And you?
+
+A: Hello.
+B: Hi. Nice to meet you.
+```
+
+Đọc to, rồi ghi âm.
+
+### Bước 3 — Chọn lời chào đúng (10 phút)
+
+Với mỗi tình huống, chọn lời chào:
+
+1. 9h sáng, gặp sếp → ?
+2. 2h chiều, gặp đồng nghiệp thân → ?
+3. 7h tối, gặp khách hàng → ?
+4. 11h đêm, kết thúc cuộc gọi → ?
+
+Viết câu trả lời vào `bai-luyen/01-loi-chao.md` (tạo file nếu chưa có).
+
+### Sản phẩm cần nộp
+
+- Ghi âm 3 cặp chào–đáp
+- Câu trả lời 4 tình huống
+
+### Tiêu chí nhận xét
+
+- Chọn đúng khung giờ 3/4 tình huống
+- Không dùng "Good night" như lời chào
+- Phát âm "morning" / "afternoon" rõ âm cuối
+
+---
+
+## Buổi 01.4 — Tự giới thiệu tên
+
+**Thời lượng:** 30 phút
+
+### Bước 1 — Hai mẫu câu (10 phút)
+
+```
+I'm Truong.
+My name is Truong.
+```
+
+Khác biệt: "I'm" thân mật hơn, "My name is" trang trọng hơn. Cả hai đều đúng.
+
+### Bước 2 — Thêm thông tin (10 phút)
+
+Ba mẫu mở rộng:
+
+```
+I'm Truong. I'm a developer.
+My name is Truong, and I work in IT.
+I'm Truong. Nice to meet you.
+```
+
+Chọn **một** mẫu phù hợp với bạn. Viết ra.
+
+### Bước 3 — Luyện nói (10 phút)
+
+Nói to 3 lần, mỗi lần một mẫu khác nhau. Ghi âm lần cuối.
+
+### Sản phẩm cần nộp
+
+- Câu tự giới thiệu viết ra (2 câu)
+- Ghi âm
+
+### Tiêu chí nhận xét
+
+- Đủ 2 câu, đúng cấu trúc
+- Không đọc từ giấy — nói tự nhiên
+- Tên phát âm rõ
+
+### Biến thể kiểm tra chuyển giao
+
+Giới thiệu tên + vai trò của một **đồng nghiệp giả định** (không phải bạn). Ví dụ: "This is Minh. He's a tester."
+
+---
+
+## Buổi 01.5 — Nghe và nhận diện tên
+
+**Thời lượng:** 35 phút
+
+> **Lưu ý media:** Buổi này cần audio. Nếu không phát được S01/D01, làm phần thay thế ở Bước 4.
+
+### Bước 1 — Nghe lần đầu (10 phút)
+
+Mở S01 hoặc D01. Nghe **một lần**, không nhìn transcript. Chỉ cần bắt được **tên người** được nhắc.
+
+Ghi ra giấy những tên bạn nghe được.
+
+### Bước 2 — Kiểm transcript (10 phút)
+
+Mở transcript (nếu có). Đối chiếu với những gì bạn ghi.
+
+Ghi vào `so-on/loi-nghe.md`:
+
+- Tên nghe đúng: ...
+- Tên nghe sai: ... (nghe thành gì)
+- Vì sao sai: (âm nào khó)
+
+### Bước 3 — Nghe lại (5 phút)
+
+Nghe lại một lần, giờ đã biết tên. Chú ý cách phát âm tên đó.
+
+### Bước 4 — Phương án không có audio (10 phút)
+
+Nếu không phát được media:
+
+1. Nhờ người khác đọc 3 tên tiếng Anh, bạn ghi lại
+2. Hoặc dùng công cụ phát âm có sẵn trên máy (nếu có)
+3. Ghi rõ: "Buổi 01.5 — không có audio, phần nghe chưa đánh giá"
+
+**Không** coi việc đọc transcript là đã nghe.
+
+### Sản phẩm cần nộp
+
+- Danh sách tên nghe được
+- Ghi chú lỗi nghe (nếu có)
+
+### Tiêu chí nhận xét
+
+- Nghe đúng ít nhất 1 tên trong 3
+- Ghi được ít nhất 1 lỗi và lý do
+- Nếu không có audio: ghi "chưa đánh giá", không tự cho điểm
+
+---
+
+## Buổi 01.6 — Ôn và kiểm tra chuyển giao
+
+**Thời lượng:** 40 phút
+
+### Phần 1 — Ôn nhanh (10 phút)
+
+Không nhìn tài liệu, trả lời:
+
+1. Đánh vần tên bạn
+2. Chào lúc 3h chiều
+3. Giới thiệu tên bằng 2 câu
+
+### Phần 2 — Kiểm tra chuyển giao (20 phút)
+
+**Tình huống mới:** Bạn gặp một người mới ở công ty. Họ tên là **HOA**, làm tester.
+
+Làm một đoạn hội thoại 6 lượt:
+
+1. Chào (đúng giờ — giả sử 10h sáng)
+2. Hỏi tên
+3. Họ trả lời
+4. Hỏi đánh vần
+5. Họ đánh vần
+6. Giới thiệu bản thân bạn
+
+Ghi âm toàn bộ. Bạn đóng cả hai vai.
+
+### Phần 3 — Tự đánh giá (10 phút)
+
+Ghi vào `so-danh-gia/module-01.md`:
+
+| Tiêu chí | Đạt / Chưa đạt | Bằng chứng |
+|---|---|---|
+| Đọc được bảng chữ cái | | |
+| Đánh vần được tên mình | | |
+| Chào đúng thời điểm | | |
+| Tự giới thiệu 2 câu | | |
+| Nhận diện tên khi nghe | | (ghi "chưa đánh giá" nếu không có audio) |
+
+### Điều kiện qua mô-đun 01
+
+- Tự giới thiệu được **không nhìn mẫu**
+- Đánh vần được tên mình
+- Hội thoại 6 lượt ở Phần 2 hoàn thành
+
+Không yêu cầu phát âm hoàn hảo. Nếu chưa có audio, ghi rõ phần nghe **chưa đánh giá** — không đánh dấu hoàn thành phần đó.
+
+---
+
+## Ghi chú cho mentor
+
+- Không dạy trước mô-đun 02 khi chưa qua điều kiện trên.
+- Nếu người học đã biết bảng chữ cái: rút ngắn 01.1, dành thời gian cho 01.2 và 01.5.
+- Nếu người học không ghi âm được: ghi rõ phần phát âm chưa đánh giá, không tự cho điểm.
+- Không sửa quy tắc Python thành quy tắc chấm tiếng Anh.

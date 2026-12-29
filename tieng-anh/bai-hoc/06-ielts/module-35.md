@@ -1,0 +1,518 @@
+# Mô-đun 35 — Speaking Part 1/2/3, tương tác và phát triển ý
+
+> Chặng 6 · Mô-đun 35 · 6 buổi
+> Nguồn: S18 (IELTS Speaking sample tasks), S19 (IELTS scoring in detail); S09 (B1 speaking) và S13 (B2 speaking) bổ sung
+> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+
+## Mục tiêu mô-đun
+
+Sau 6 buổi, bạn có thể:
+
+1. Trả lời 8 câu hỏi Part 1 tự nhiên, mỗi câu 2–3 câu, không đọc như học thuộc
+2. Nói liền 2 phút theo cue card Part 2, có mở–thân–kết
+3. Trả lời 6 câu Part 3 có so sánh, dự đoán và lý do
+4. Duy trì hội thoại 10 lượt khi có câu hỏi tiếp nối bất ngờ
+5. Tự chấm một bài ghi âm theo **bốn tiêu chí chấm Speaking**, ghi rõ phần nào không đánh giá được
+6. Làm một lượt mock Part 1 + 2 + 3, ghi âm đầy đủ
+
+**Điều kiện qua mô-đun:** có ít nhất 4 bản ghi âm mới; có ít nhất một bản được tự nhận xét theo bốn tiêu chí; mỗi nhận xét ghi rõ phần nào không đánh giá được. Nếu không có bản ghi âm nào, mô-đun **chưa hoàn thành** — không thay bằng nhận xét văn bản.
+
+## Kiến thức nền
+
+Buổi 31.5 đã cho bạn bảng ba phần và bốn tiêu chí. Mô-đun này là nơi nói thật.
+
+Ba điều cần nhớ:
+
+- **Nói khác viết.** Câu viết đúng ngữ pháp có thể không nói được. Luyện nói phải nói thành tiếng, không soạn sẵn rồi đọc.
+- **Không có ghi âm thì không chấm được.** Đây là quy tắc cứng của mô-đun. Chi tiết ở phần dưới.
+- **Part 2 không phải bài thuyết trình.** Giám khảo không chấm hay/dở, chấm bốn tiêu chí ngôn ngữ.
+
+### Bốn tiêu chí chấm IELTS Speaking — giải thích bằng tiếng Việt
+
+S19: bốn tiêu chí, **trọng số bằng nhau**. Điểm Speaking là trung bình cộng bốn tiêu chí.
+
+**1. Fluency and Coherence — Trôi chảy và mạch lạc**
+
+- **Fluency (trôi chảy):** nói có bị đứt nhiều không. Ngập ngừng vài chỗ là bình thường; dừng lâu, bí từ liên tục là vấn đề.
+- **Coherence (mạch lạc):** các ý có nối nhau không. Bạn có triển khai ý hay nhảy từ ý này sang ý khác không liên quan.
+
+Điều KHÔNG bị trừ: nói chậm, có suy nghĩ, tự sửa một lần. Điều bị trừ: học thuộc lòng (nghe như đọc), lặp lại một câu, im lặng dài.
+
+**2. Lexical Resource — Vốn từ**
+
+Bạn có đủ từ để diễn đạt ý phức tạp không, và dùng có đúng không. Không phải dùng từ khó. Dùng `important` đúng chỗ tốt hơn dùng `paramount` sai chỗ.
+
+Với Part 3, tiêu chí này chấm khả năng diễn đạt ý trừu tượng: so sánh, nguyên nhân, giả định.
+
+**3. Grammatical Range and Accuracy — Độ đa dạng và độ chính xác ngữ pháp**
+
+- **Range:** có dùng nhiều cấu trúc không — thì hiện tại, quá khứ, điều kiện, so sánh, mệnh đề quan hệ.
+- **Accuracy:** lỗi có cản người nghe hiểu không.
+
+Lỗi nhỏ không cản hiểu (thiếu `-s`, sai mạo từ) bị trừ nhẹ hơn lỗi làm sai nghĩa (dùng sai thì khi kể việc đã xảy ra).
+
+**4. Pronunciation — Phát âm**
+
+Chấm: người nghe có hiểu không, trọng âm từ có đúng chỗ không, ngữ điệu có tự nhiên không, âm cuối có đọc không.
+
+### Quy tắc cứng: không có ghi âm thì không chấm Pronunciation
+
+Đây là quy tắc quan trọng nhất của mô-đun 35.
+
+- **Không có bản ghi âm → Pronunciation `chưa đánh giá`.**
+- **Chỉ có bản chép lời (transcript, kể cả do STT tạo) → không chấm Pronunciation, không chấm Fluency.** Văn bản không mang trọng âm, ngữ điệu, tốc độ, chỗ ngập ngừng. Từ chữ viết không thể biết người nói có đọc rõ âm cuối hay không.
+- **Có transcript thì được nhận xét gì?** Nội dung và ngữ pháp của bản chép, với mức tin cậy phù hợp. Ghi rõ đó là nhận xét trên bản chép.
+- **Không suy điểm Speaking từ bài viết.** Viết tốt không có nghĩa nói tốt.
+
+Hệ quả: nếu thiếu Pronunciation và Fluency, bạn chỉ có nhận xét **hai** trong bốn tiêu chí. Khi đó **không có** điểm Speaking. Ghi `Speaking: chưa đánh giá` — không ghi "khoảng 6.0".
+
+### Về điểm AI chấm Speaking
+
+Mọi nhận xét là **ước lượng**. Ba phần bắt buộc:
+
+1. **Bằng chứng:** trích đoạn ghi âm (giây thứ mấy, câu nào)
+2. **Tiêu chí:** thuộc tiêu chí nào
+3. **Phần không đánh giá được:** ví dụ không phân biệt được 6.0 và 6.5, hoặc không đánh giá được vì bản ghi âm nhiễu
+
+## Cách học mô-đun này
+
+Mỗi buổi 45–55 phút. **Mỗi buổi phải có ít nhất một bản ghi âm.** Không có ghi âm thì buổi đó chỉ là luyện, không phải bằng chứng.
+
+Chuẩn bị trước buổi 35.1: kiểm tra thiết bị ghi âm, tạo thư mục lưu, đặt tên tệp theo mẫu `35.1-part1-lan1.m4a`.
+
+Nguyên tắc luyện: **nói trước, nghe lại sau, không sửa giữa lúc nói**. Sửa giữa lúc nói sẽ tạo thói quen dừng lại — chính là lỗi Fluency.
+
+---
+
+## Buổi 35.1 — Part 1: câu hỏi quen thuộc
+
+**Thời lượng:** 50 phút
+
+### Bước 1 — Part 1 chấm cái gì (10 phút)
+
+Part 1 kéo dài khoảng 4–5 phút, hỏi về bản thân: công việc, nơi ở, thói quen, sở thích.
+
+Điều giám khảo chờ:
+
+- Trả lời **trực tiếp** câu hỏi trước, rồi mới mở rộng
+- Độ dài 2–3 câu, không một từ, không một đoạn văn
+- Tự nhiên, không đọc
+
+Sai lầm phổ biến: trả lời một từ (`Yes.` / `No.`) → không có gì để chấm. Hoặc trả lời 8 câu → giám khảo phải cắt, và bạn không có cơ hội thể hiện phần khác.
+
+### Bước 2 — Tự soạn 8 câu hỏi (10 phút)
+
+Viết 8 câu hỏi Part 1 thuộc hai chủ đề gần bạn nhất. Gợi ý chủ đề cho người đi làm IT: công việc hiện tại, thói quen buổi sáng, việc dùng máy tính, học ngoại ngữ.
+
+Bốn câu hỏi dạng `Do you...?` và bốn câu dạng `How often / What kind / Why...?`
+
+Không chép câu hỏi từ đề mẫu — tự soạn, để lần sau không nhớ đáp án.
+
+### Bước 3 — Trả lời và ghi âm (20 phút)
+
+Ghi âm một lượt liền, trả lời cả 8 câu. Không dừng, không ghi lại giữa chừng.
+
+Luật:
+
+- Mỗi câu 2–3 câu trả lời
+- Không đọc giấy
+- Nếu bí, nói một câu vòng rồi đi tiếp — đừng im lặng
+
+Nếu phải làm lại vì lỗi kỹ thuật (quên bấm ghi), ghi rõ `lần 2` và lưu cả hai tệp.
+
+### Bước 4 — Nghe lại và ghi ba dòng (10 phút)
+
+Nghe lại **một** lần. Ghi ba dòng, mỗi dòng một việc:
+
+1. Câu nào bạn phải dừng lại tìm từ? (ghi số câu)
+2. Câu nào bạn trả lời quá ngắn, dưới 2 câu?
+3. Chỗ nào bạn nghe lại thấy ngữ pháp sai nhưng vẫn hiểu được?
+
+**Không** tự chấm điểm. **Không** nhận xét phát âm ở bước này nếu bạn không đủ tự tin — để buổi 35.5.
+
+### Sản phẩm cần nộp
+
+- 8 câu hỏi tự soạn
+- Bản ghi âm một lượt 8 câu trả lời
+- Ba dòng ghi chú sau khi nghe lại
+
+### Tiêu chí nhận xét
+
+- Đủ 8 câu trả lời trong một lượt ghi âm
+- Mỗi câu từ 2 câu trả lời trở lên
+- Không đọc giấy (nghe ra được qua ngữ điệu đều đều)
+- Ba dòng ghi chú có số câu cụ thể
+
+### Nếu không ghi âm được
+
+Ghi vào `so-danh-gia/module-35.md`: *"Buổi 35.1 — không có bản ghi âm. Phần Speaking **chưa đánh giá**."*
+
+Không thay bằng việc viết câu trả lời ra giấy. Viết ra giấy là bài tập viết, không phải bằng chứng nói. Bố trí buổi bù có ghi âm.
+
+---
+
+## Buổi 35.2 — Part 2: nói 2 phút theo cue card
+
+**Thời lượng:** 55 phút
+
+### Bước 1 — Cấu trúc 2 phút (10 phút)
+
+Part 2: bạn nhận một cue card có 3–4 gợi ý, có **1 phút chuẩn bị** (được ghi giấy), rồi nói **2 phút**.
+
+Cấu trúc an toàn:
+
+| Phần | Thời gian | Việc |
+|---|---|---|
+| Mở | 15–20 giây | Nói bạn sẽ kể về cái gì, một câu |
+| Thân | 80–90 giây | Đi qua từng gợi ý trên card, mỗi gợi ý 2–3 câu |
+| Kết | 15–20 giây | Một câu nói vì sao điều đó quan trọng với bạn |
+
+Điều quan trọng: **đi hết các gợi ý trên card**. Bỏ một gợi ý là mất điểm ở tiêu chí 1 (nếu tính theo cách chấm nội dung) và làm phần nói ngắn đi.
+
+### Bước 2 — Tự soạn một cue card (10 phút)
+
+Viết một cue card theo mẫu:
+
+```
+Describe a [việc/sự vật] you [làm/biết].
+You should say:
+- what it is
+- when you [làm/biết] it
+- how you [làm/biết] it
+and explain why it [quan trọng với bạn].
+```
+
+Chọn chủ đề công việc thật: một công cụ bạn dùng hằng ngày, một dự án đáng nhớ, một kỹ năng bạn mới học.
+
+### Bước 3 — Chuẩn bị 1 phút, nói 2 phút, ghi âm (15 phút)
+
+Bấm giờ đúng 1 phút chuẩn bị. Ghi ra giấy **chỉ từ khóa**, tối đa 6 từ. Không viết câu hoàn chỉnh — viết câu rồi đọc là mất tự nhiên.
+
+Rồi bấm giờ 2 phút, nói, ghi âm. Không dừng khi hết ý — dùng câu vòng (`What I mean is...`, `Another thing about this is...`) để đi tiếp.
+
+Ghi lại thời gian nói thực tế.
+
+### Bước 4 — Nghe lại và đo (10 phút)
+
+Nghe lại. Ghi bốn con số:
+
+1. Thời gian nói thực tế (giây)
+2. Số giây im lặng dài nhất
+3. Đã nói được mấy trong số các gợi ý trên card
+4. Có câu kết không
+
+### Sản phẩm cần nộp
+
+- Bảng cấu trúc 2 phút
+- Cue card tự soạn
+- Giấy ghi từ khóa (6 từ)
+- Bản ghi âm + bốn con số
+
+### Tiêu chí nhận xét
+
+- Nói được ít nhất 90 giây, lý tưởng là gần 120
+- Đi hết các gợi ý
+- Giấy chuẩn bị chỉ có từ khóa, không có câu hoàn chỉnh
+- Có câu kết
+- Không đọc
+
+### Nếu nói chưa đủ 90 giây
+
+Đây là kết quả bình thường ở lần đầu. Ghi lại con số, **không** làm lại ngay trong buổi. Làm lại ngay sẽ khiến bạn học thuộc bài vừa nói — và mất dữ liệu thật. Buổi 35.6 sẽ có cue card khác.
+
+---
+
+## Buổi 35.3 — Part 3: phát triển ý và so sánh
+
+**Thời lượng:** 55 phút
+
+### Bước 1 — Part 3 khác Part 1 ở đâu (10 phút)
+
+| | Part 1 | Part 3 |
+|---|---|---|
+| Câu hỏi | Về bạn | Về xã hội, xu hướng, so sánh thế hệ |
+| Độ dài | 2–3 câu | 3–5 câu |
+| Cần gì | Thông tin cá nhân | Lý do, so sánh, dự đoán, quan điểm |
+
+Part 3 hỏi những câu không có đáp án đúng: *"Do you think people will read fewer books in the future?"* Giám khảo không chấm bạn trả lời gì, chấm bạn **triển khai ý thế nào**.
+
+### Bước 2 — Bốn động tác của Part 3 (10 phút)
+
+| Động tác | Câu hỏi kích hoạt | Cách triển khai |
+|---|---|---|
+| **Nêu quan điểm** | Do you think...? | Một câu khẳng định, không "maybe" |
+| **Giải thích** | Why? | Nói cơ chế: nếu A thì B |
+| **So sánh** | How is it different from...? | Nêu một điểm khác, kèm ví dụ |
+| **Dự đoán** | Will... in the future? | Nói xu hướng + điều kiện (`if... then...`) |
+
+Mỗi câu trả lời Part 3 nên có ít nhất **hai** trong bốn động tác.
+
+### Bước 3 — Sáu câu hỏi, trả lời và ghi âm (25 phút)
+
+Tự soạn 6 câu hỏi Part 3, hai câu cho mỗi động tác: so sánh, dự đoán, quan điểm.
+
+Ví dụ về dạng (không chép): so sánh cách làm việc của người mới và người lâu năm; dự đoán công việc IT thay đổi thế nào trong 10 năm.
+
+Ghi âm một lượt, trả lời cả 6 câu, mỗi câu 3–5 câu trả lời.
+
+### Bước 4 — Nghe lại, đánh dấu động tác (10 phút)
+
+Nghe lại. Với mỗi câu trả lời, ghi bạn đã dùng động tác nào.
+
+| Câu | Quan điểm | Giải thích | So sánh | Dự đoán |
+|---|---|---|---|---|
+
+Câu nào chỉ có một dấu ✓ là câu mỏng. Ghi lại câu số mấy.
+
+### Sản phẩm cần nộp
+
+- Bảng so sánh Part 1 / Part 3
+- Bảng bốn động tác
+- 6 câu hỏi tự soạn + bản ghi âm
+- Bảng đánh dấu động tác
+
+### Tiêu chí nhận xét
+
+- Mỗi câu trả lời có ít nhất hai động tác
+- Có ít nhất một câu có dự đoán kèm điều kiện (`if`)
+- Không câu nào chỉ trả lời một từ hoặc một câu
+- Bảng đánh dấu trung thực
+
+---
+
+## Buổi 35.4 — Tương tác có câu hỏi tiếp nối
+
+**Thời lượng:** 50 phút
+
+### Bước 1 — Vì sao phần này khó (10 phút)
+
+Trong đề thật, giám khảo hỏi tiếp dựa trên câu bạn vừa nói. Bạn không biết trước câu tiếp theo. Đây là chỗ lộ ra ai học thuộc và ai thật sự nói được.
+
+Ba tình huống hay gặp:
+
+| Tình huống | Cách xử lý |
+|---|---|
+| Không hiểu câu hỏi | Hỏi lại: `Sorry, do you mean...?` — được phép, không bị trừ nặng |
+| Không có ý kiến | Nói thẳng rồi triển khai: `I've never thought about it, but I'd guess...` |
+| Câu hỏi lạ chủ đề | Nối sang chủ đề gần: `That's not something I know much about, but...` |
+
+Hỏi lại **một lần** là bình thường. Hỏi lại ba lần trong một bài là vấn đề về nghe hiểu, cần ghi lại.
+
+### Bước 2 — Nhờ người hỏi (15 phút)
+
+Cần một người đóng vai giám khảo: đồng nghiệp, người nhà, hoặc chính bạn ghi sẵn câu hỏi rồi phát lại.
+
+Nếu dùng câu hỏi ghi sẵn: ghi âm câu hỏi trước, rồi phát từng câu và trả lời. Cách này kém hơn người thật nhưng vẫn tạo được tình huống không biết trước.
+
+Nếu không có ai và không ghi sẵn được: dùng danh sách 10 câu hỏi, nhưng **che từng câu**, chỉ mở câu tiếp theo sau khi trả lời xong câu trước.
+
+### Bước 3 — Hội thoại 10 lượt, ghi âm (20 phút)
+
+Ghi âm toàn bộ. Mười lượt: 5 câu hỏi, 5 câu trả lời (hoặc 10 cặp nếu người kia cũng nói).
+
+Luật:
+
+- Không biết câu hỏi tiếp theo là gì
+- Được hỏi lại một lần
+- Không được im lặng quá 5 giây
+
+### Bước 4 — Nghe lại, đếm (5 phút)
+
+Ghi bốn con số:
+
+1. Số lượt hoàn thành / 10
+2. Số lần phải hỏi lại
+3. Số lần im lặng quá 5 giây
+4. Số lần bạn nói "I don't know" rồi dừng (không triển khai)
+
+Con số 4 là quan trọng: nói "không biết" rồi **triển khai** là kỹ năng tốt; nói "không biết" rồi **dừng** là lỗi.
+
+### Sản phẩm cần nộp
+
+- Ba tình huống + cách xử lý
+- Cách bạn tổ chức người hỏi (ghi rõ: người thật / câu hỏi ghi sẵn / danh sách che)
+- Bản ghi âm 10 lượt
+- Bốn con số
+
+### Tiêu chí nhận xét
+
+- Đủ 10 lượt
+- Có ít nhất một lần hỏi lại đúng cách (nếu cần)
+- Không im lặng quá 5 giây
+- Nói "không biết" mà vẫn triển khai được ít nhất một lần
+
+---
+
+## Buổi 35.5 — Tiêu chí chấm và tự chấm
+
+**Thời lượng:** 60 phút
+
+### Bước 1 — Đọc mô tả tiêu chí (10 phút)
+
+Đọc lại bốn tiêu chí ở phần "Kiến thức nền". Rồi đọc file "Speaking key assessment criteria" trên S19 nếu mở được.
+
+Ghi lại: với mỗi tiêu chí, **một** điều bạn làm được và **một** điều bạn chưa làm được, dựa trên các bản ghi âm đã có.
+
+### Bước 2 — Nghe lại một bản ghi âm cũ (10 phút)
+
+Chọn bản ghi âm ở buổi 35.2 (Part 2) hoặc 35.3 (Part 3). Nghe **hai** lần:
+
+- Lần 1: chỉ nghe, không ghi
+- Lần 2: nghe và ghi lại thời điểm (giây thứ mấy) của chỗ ngập ngừng, chỗ sai ngữ pháp, chỗ phát âm khó nghe
+
+### Bước 3 — Tự chấm theo bốn tiêu chí (25 phút)
+
+Với **mỗi** tiêu chí, ghi đúng ba dòng:
+
+```
+Tiêu chí: [tên]
+Bằng chứng: [giây thứ mấy + điều xảy ra]
+Nhận xét: [điểm mạnh / điểm yếu cụ thể]
+Không đánh giá được: [điều gì, vì sao]
+```
+
+Ví dụ dòng "không đánh giá được":
+
+- Pronunciation: *"Không đánh giá được vì bản ghi âm qua micro điện thoại, không nghe rõ âm cuối /t/ và /d/."*
+- Fluency: *"Không phân biệt được ngập ngừng tự nhiên với ngập ngừng vì bí từ."*
+
+Không ghi điểm số. Chỉ ghi mạnh, yếu, bằng chứng.
+
+### Bước 4 — Kiểm tra quy tắc cứng (15 phút)
+
+Trả lời bốn câu, mỗi câu một dòng:
+
+1. Bạn có bản ghi âm không? (nếu không → dừng, ghi `chưa đánh giá`)
+2. Bản ghi âm có nghe rõ không? (nếu không rõ → ghi rõ tiêu chí nào bị ảnh hưởng)
+3. Bạn có bản chép lời không? Nếu có, nó do ai tạo?
+4. Bạn có đang suy điểm Speaking từ bài viết nào không? (nếu có → bỏ dòng đó)
+
+Rồi viết vào `so-danh-gia/module-35.md`:
+
+> Điểm Speaking do AI hoặc mentor đưa ra là **ước lượng**, không phải điểm IELTS. Nếu không có bản ghi âm, Pronunciation và Fluency **chưa đánh giá**, và khi đó không có điểm Speaking.
+
+### Sản phẩm cần nộp
+
+- Ghi chú về bốn tiêu chí (được / chưa được)
+- Thời điểm cụ thể ghi lại khi nghe lại
+- Bảng tự chấm bốn tiêu chí, mỗi tiêu chí ba dòng
+- Bốn câu kiểm quy tắc cứng
+- Đoạn ghi giới hạn đánh giá
+
+### Tiêu chí nhận xét
+
+- Mỗi tiêu chí có **thời điểm cụ thể** trong bản ghi âm
+- Mỗi tiêu chí có dòng "không đánh giá được"
+- Không có điểm số nào ghi như điểm thật
+- Có kiểm tra rõ bản ghi âm có nghe rõ hay không
+
+---
+
+## Buổi 35.6 — Ôn và kiểm tra: mock Part 1 + 2 + 3
+
+**Thời lượng:** 55 phút
+
+### Bước 1 — Ôn nhanh (10 phút)
+
+Không nhìn sổ:
+
+1. Bốn tiêu chí Speaking là gì?
+2. Part 2 nói bao lâu, chuẩn bị bao lâu?
+3. Part 3 cần mấy động tác trong một câu trả lời?
+4. Khi không có ghi âm, phần nào chưa đánh giá?
+
+### Bước 2 — Chuẩn bị đề mock (5 phút)
+
+Cần: 5 câu Part 1, 1 cue card Part 2, 4 câu Part 3. Tất cả **chưa dùng** ở các buổi trước.
+
+Nếu lấy từ S18: mở file "Speaking sample tasks" và chọn phần chưa xem. Ghi rõ nguồn: `S18`.
+
+Nếu tự soạn: ghi nhãn `mô phỏng` — không phải đề chuẩn hóa.
+
+### Bước 3 — Làm mock, ghi âm toàn bộ (25 phút)
+
+Thứ tự đúng như đề thật:
+
+1. Part 1: 5 câu, khoảng 4 phút
+2. Part 2: 1 phút chuẩn bị, 2 phút nói
+3. Part 3: 4 câu, khoảng 4 phút
+
+Ghi âm **liên tục** cả ba phần, không cắt. Không nghe lại giữa chừng.
+
+Nếu có người đóng giám khảo: tốt nhất. Nếu không: ghi âm câu hỏi trước rồi phát.
+
+### Bước 4 — Nghe lại và tự chấm (15 phút)
+
+Dùng mẫu ba dòng của buổi 35.5 cho cả bốn tiêu chí.
+
+Thêm ba dòng bắt buộc ở cuối `so-danh-gia/module-35.md`:
+
+- `Bản ghi âm:` có / không
+- `Chất lượng ghi âm:` nghe rõ / nhiễu / không rõ
+- `Phần chưa đánh giá:` ...
+
+Và một câu: *"Nếu phải sửa một điều duy nhất, tôi sửa: ___."*
+
+### Sản phẩm cần nộp
+
+- Bốn câu ôn
+- Đề mock (ghi rõ nguồn hoặc nhãn `mô phỏng`)
+- Bản ghi âm liên tục ba phần
+- Bảng bốn tiêu chí + ba dòng bắt buộc + một điều sẽ sửa
+
+### Tiêu chí nhận xét
+
+- Đề mock chưa dùng
+- Ghi âm liên tục, không cắt
+- Đủ ba phần, đúng thời lượng gần đúng
+- Mỗi tiêu chí có bằng chứng theo giây
+- Có ghi rõ phần không đánh giá được
+
+### Điều kiện qua mô-đun 35
+
+- Ít nhất 4 bản ghi âm mới: 35.1, 35.2, 35.3, 35.6
+- Có ít nhất một bảng tự chấm bốn tiêu chí
+- Mỗi nhận xét ghi rõ phần không đánh giá được
+- Mock Part 1 + 2 + 3 hoàn thành, ghi âm liên tục
+
+**Nếu không có bản ghi âm nào:** mô-đun **chưa hoàn thành**. Ghi `Speaking: chưa đánh giá` và bố trí buổi bù. Không thay bằng nhận xét trên văn bản.
+
+---
+
+## Ghi chú cho mentor
+
+### Giới hạn đánh giá — phải nêu mỗi buổi
+
+- **Không có ghi âm → không chấm Pronunciation và Fluency.** Đây là quy tắc cứng, không thương lượng.
+- **Transcript (kể cả do STT tạo) không phải bằng chứng nói.** Chỉ được nhận xét nội dung và ngữ pháp của bản chép, ghi rõ mức tin cậy.
+- **Điểm AI là ước lượng.** Mọi nhận xét phải có: bằng chứng (giây, câu), tiêu chí, phần không đánh giá được.
+- **Không hứa band.** Không nói "nói thế này là 6.5 Speaking".
+- **Bốn tiêu chí, trọng số bằng nhau.** Không tự thêm tiêu chí, không gộp Fluency với Pronunciation.
+- **Không suy Speaking từ Writing.** Viết tốt không phải bằng chứng nói tốt, và ngược lại.
+- **Bài luyện khác bài đánh giá.** Nói lại nhiều lần, sửa, ghi lại → bài luyện. Chỉ lượt nói một lần, không cắt, mới dùng làm bằng chứng.
+- **Đề đã dùng không dùng lại để đánh giá.** Câu hỏi Part 1 đã luyện thì không còn là "chưa gặp".
+- **Đề tự soạn là mô phỏng.** Ghi nhãn, không gọi là đề chuẩn hóa.
+
+### Nhịp dạy
+
+- Mỗi lượt một yêu cầu. Khi nhận xét, chọn **một** tiêu chí để nói trước.
+- Không sửa lỗi phát âm bằng văn bản. Nếu cần, nói bằng lời trong buổi hoặc đề nghị người học tự nghe lại đoạn đó — vì chính họ nghe được, không phải bạn.
+- Không đưa câu trả lời mẫu. Nếu người học bí, gợi ý bằng câu hỏi mở.
+- Không bắt nói lại ngay khi vừa nghe lại bài kém. Ghi nhận, để buổi sau làm đề mới.
+
+### Khi thiếu điều kiện
+
+| Tình huống | Ghi thế nào |
+|---|---|
+| Không ghi âm được | `Speaking chưa đánh giá`; bố trí buổi bù; không suy từ viết |
+| Chỉ có transcript | Nhận xét nội dung/ngữ pháp bản chép; Pronunciation và Fluency `chưa đánh giá` |
+| Bản ghi âm nhiễu | Ghi rõ tiêu chí nào bị ảnh hưởng; không chấm Pronunciation nếu không nghe rõ âm |
+| Không có người đóng giám khảo | Dùng câu hỏi ghi sẵn; ghi rõ cách tổ chức trong sổ |
+| Hết đề chưa dùng | Tự soạn, ghi nhãn `mô phỏng` |
+
+### Không làm
+
+- Không viết bài nói mẫu hoàn chỉnh để học thuộc.
+- Không chấm điểm Speaking khi chỉ có văn bản.
+- Không dùng điểm Writing để lấp phần Speaking.
+- Không đánh dấu hoàn thành mô-đun khi chưa có bản ghi âm.
