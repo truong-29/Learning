@@ -2,3 +2,12 @@
 # .agents/skills là junction sang .claude/skills (một nguồn duy nhất cho Codex)
 .agents/skills/
 
+# Python
+__pycache__/
+*.pyc
+
+# Bản sao helper trong từng thư mục bài tập (hard link về python/tu_dong_log.py)
+python/code/**/tu_dong_log.py
+
+# Output tự lưu khi chạy bài tập (import tu_dong_log)
+*.log

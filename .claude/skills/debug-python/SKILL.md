@@ -5,6 +5,10 @@ description: Dẫn người học tự tìm nguyên nhân lỗi Python từ trac
 
 # Tự debug Python
 
+## 0. Đường dẫn gốc
+
+Mọi đường dẫn trong skill này tính từ `python/` ở gốc repo. Skill này chủ yếu thao tác trên code người học dán vào, không đọc file cố định.
+
 ## 1. Khi nào dùng
 
 - Có traceback hoặc thông báo lỗi.
