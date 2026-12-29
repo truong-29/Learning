@@ -10,5 +10,6 @@
 |-----|:--:|:----------:|:---:|:--------------:|----------|
 | Bài 01 — Cài đặt & công cụ | 10 | 10 | 10 | 10 | [xem](01-co-ban/bai-01.md) |
 | Bài 02 — Biến & kiểu dữ liệu | 10 | 10 | — | — | [xem](01-co-ban/bai-02.md) |
+| Bài 03 — Toán tử & Input/Output | 9 | 10 | — | — | [xem](01-co-ban/bai-03.md) |
 
 *(Các bài tiếp theo sẽ được thêm khi bạn hoàn thành.)*

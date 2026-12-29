@@ -5,6 +5,11 @@ description: Soạn hoặc bổ sung một bài học Python cho khóa Learning/
 
 # Soạn bài Python
 
+## 0. Đường dẫn gốc
+
+Mọi đường dẫn trong skill này tính từ `python/` ở gốc repo.
+`CURRICULUM.md`, `PROGRESS.md`, `so-diem/`, `<track>/lessons/` → đều nằm trong `python/`.
+
 ## 1. Khi nào dùng
 
 - "Soạn Bài 13", "bổ sung bài tập cho Bài 07", "kiểm chứng lại ví dụ bài 05".

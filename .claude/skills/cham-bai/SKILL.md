@@ -5,6 +5,11 @@ description: Chấm code Python người học tự viết cho bài tập trong 
 
 # Chấm bài Python
 
+## 0. Đường dẫn gốc
+
+Mọi đường dẫn trong skill này tính từ `python/` ở gốc repo.
+`so-diem/` → `python/so-diem/`; `bai-tap/` → `python/<track>/lessons/NN/bai-tap/`; `PROGRESS.md` → `python/PROGRESS.md`.
+
 ## 1. Khi nào dùng
 
 - Người học dán code hoặc trỏ tới file họ **tự viết** cho một bài tập.

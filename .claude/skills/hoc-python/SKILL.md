@@ -5,6 +5,11 @@ description: Dạy một bài Python trong khóa Learning/ theo từng bước n
 
 # Học và luyện Python
 
+## 0. Đường dẫn gốc
+
+Mọi đưòng dẫn trong skill này tính từ `python/` ở gốc repo.
+`PROGRESS.md` → `python/PROGRESS.md`; `so-diem/` → `python/so-diem/`; `bai-tap/` → `python/<track>/lessons/NN/bai-tap/`.
+
 ## 1. Khi nào dùng
 
 - "Dạy mình Bài 05", "giải thích vòng lặp", "cho mình luyện thêm".
