@@ -234,7 +234,7 @@ Chép ra giấy, điền **a / an / –** (dấu – nghĩa là không cần m�
 1. I'm ___ developer in ___ fintech company.
 2. She's ___ QA engineer.
 3. We need ___ information about the new API.
-4. He waits ___ hour for the build.
+4. It takes ___ hour to run the tests.
 5. It's ___ useful tool for testing.
 6. They're ___ testers on my team.
 7. I have ___ idea for the login page.

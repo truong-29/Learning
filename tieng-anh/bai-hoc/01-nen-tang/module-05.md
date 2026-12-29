@@ -179,7 +179,7 @@ Lấy 3 câu ở buổi 05.1, đổi sang phủ định. Sau đó đổi **ngư�
 
 ## Buổi 05.3 — Câu hỏi Do / Does
 
-**Thời lượng:** 35 phút
+**Thời lượng:** 40 phút
 
 ### Bước 1 — Công thức câu hỏi (10 phút)
 

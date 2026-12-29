@@ -51,6 +51,8 @@ Mỗi buổi 30–40 phút. Không bỏ buổi 10.6.
 | Tính từ tận cùng **y** | đổi y thành i, thêm **-er** | easy → easier, heavy → heavier |
 | Tính từ dài (2 âm tiết trở lên) | thêm **more** phía trước | expensive → more expensive, reliable → more reliable |
 
+Ghi chú: tính từ 2 âm tiết tận cùng bằng **-y** vẫn theo nhóm **-er** (easy → easier, happy → happier). Chỉ các tính từ dài khác mới dùng **more**.
+
 Câu so sánh dùng **than**:
 
 ```
@@ -125,7 +127,7 @@ Luôn có **the** phía trước.
 ```
 This is the fastest query in the report.
 That was the most difficult bug this month.
-Our staging server is the slowest one in the team.
+Our staging server is the slowest one we have.
 This is the easiest way to deploy the app.
 PostgreSQL is the most reliable database for this project.
 Monday is usually the busiest day for our team.

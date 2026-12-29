@@ -312,7 +312,7 @@ Nếu câu nào bạn không trả lời được ngay, ghi lại câu đó — 
 
 ## Buổi 02.5 — Nghe D02: giới thiệu đồng nghiệp
 
-**Thời lượng:** 35 phút
+**Thời lượng:** 40 phút
 
 > **Lưu ý media:** Buổi này cần audio. Link D02 đã mở và đọc được transcript, nhưng **chưa kiểm playback** trên máy này. Nếu không phát được, làm Bước 4.
 
