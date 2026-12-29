@@ -1,12 +1,12 @@
 # Mô-đun 19 — Kể kinh nghiệm và tiến trình đến hiện tại
 
-> Chặng 4 · Mô-đun 19 · 6 buổi
+> Chặng 4 · Mô-đun 19 · 6 phiên
 > Nguồn: S07 (freeCodeCamp — B1 English for Developers, B1 do nguồn công bố) · S09 là nguồn chặng 4, chỉ dùng thêm khi cần hoạt động nói
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Nói về kinh nghiệm làm việc bằng hiện tại hoàn thành, không cần nêu mốc thời gian
 2. Chọn đúng giữa quá khứ đơn và hiện tại hoàn thành khi kể việc đã làm
@@ -20,13 +20,13 @@ Sau 6 buổi, bạn có thể:
 
 - Đã qua chặng 3: mô tả được công việc hiện tại và một ngày làm việc bằng hiện tại đơn.
 - Biết quá khứ đơn của động từ thường (worked, fixed, tested) và một số bất quy tắc phổ biến (built, wrote, led, made, took).
-- Nếu chưa chắc dạng **V3** (quá khứ phân từ), làm bảng động từ ở buổi 19.1 Bước 2 trước khi sang 19.2. Đây là điều kiện cần, không phải phần phụ.
+- Nếu chưa chắc dạng **V3** (quá khứ phân từ), làm bảng động từ ở phiên 19.1 Bước 2 trước khi sang 19.2. Đây là điều kiện cần, không phải phần phụ.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 40 phút. Làm theo thứ tự, không bỏ buổi ôn.
+Mỗi phiên 40 phút. Làm theo thứ tự, không bỏ phiên ôn.
 
-- Mỗi buổi mở đầu bằng 5 phút ôn chủ động: nhớ lại, không nhìn tài liệu.
+- Mỗi phiên mở đầu bằng 5 phút ôn chủ động: nhớ lại, không nhìn tài liệu.
 - Khi luyện nói với mentor, **mỗi lượt chỉ trả lời một câu hỏi**. Không nhận ba yêu cầu cùng lúc.
 - Bài tập viết làm hết một lượt, nhưng không chép mẫu. Câu mẫu trong bài là để hiểu cấu trúc, không phải câu bạn nộp.
 - Đáp án gợi ý của các bài chọn không in trong trang này. Mentor giữ riêng và chỉ mở khi bạn yêu cầu.
@@ -34,7 +34,7 @@ Mỗi buổi 40 phút. Làm theo thứ tự, không bỏ buổi ôn.
 
 ---
 
-## Buổi 19.1 — Hiện tại hoàn thành: I have worked...
+## Phiên 19.1 — Hiện tại hoàn thành: I have worked...
 
 **Thời lượng:** 40 phút
 
@@ -102,11 +102,11 @@ Chọn 6 động từ trong bảng trên. Viết 6 câu **have/has + V3** về k
 
 ### Nếu không ghi âm được
 
-Ghi vào `so-on/loi-lap-lai.md`: "Buổi 19.1 — chưa có ghi âm, phần nói chưa đánh giá."
+Ghi vào `so-on/loi-lap-lai.md`: "Phiên 19.1 — chưa có ghi âm, phần nói chưa đánh giá."
 
 ---
 
-## Buổi 19.2 — Quá khứ đơn hay hiện tại hoàn thành
+## Phiên 19.2 — Quá khứ đơn hay hiện tại hoàn thành
 
 **Thời lượng:** 40 phút
 
@@ -170,7 +170,7 @@ Mentor đọc 4 câu có cả hai thì. Bạn xác định câu nào sai và s�
 
 ---
 
-## Buổi 19.3 — for và since
+## Phiên 19.3 — for và since
 
 **Thời lượng:** 40 phút
 
@@ -225,7 +225,7 @@ Ghi âm phần trả lời.
 
 ---
 
-## Buổi 19.4 — Kể một dự án đã làm
+## Phiên 19.4 — Kể một dự án đã làm
 
 **Thời lượng:** 45 phút
 
@@ -285,13 +285,13 @@ Nói lại đoạn trên trong khoảng 90 giây, chỉ nhìn 8 từ khóa (khô
 
 ---
 
-## Buổi 19.5 — Kể tiến trình nghề nghiệp
+## Phiên 19.5 — Kể tiến trình nghề nghiệp
 
 **Thời lượng:** 40 phút
 
 ### Bước 1 — Ôn chủ động (5 phút)
 
-Không nhìn tài liệu: kể 3 câu về dự án ở buổi 19.4.
+Không nhìn tài liệu: kể 3 câu về dự án ở phiên 19.4.
 
 ### Bước 2 — Trục thời gian (10 phút)
 
@@ -343,7 +343,7 @@ Nói lại toàn bộ, không nhìn giấy. Ghi âm. Nghe lại một lần và 
 
 ---
 
-## Buổi 19.6 — Ôn và kiểm tra chuyển giao
+## Phiên 19.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 45 phút
 

@@ -1,12 +1,12 @@
 # Mô-đun 22 — Họp ngắn và tóm tắt đầu việc
 
-> Chặng 4 · Mô-đun 22 · 6 buổi
+> Chặng 4 · Mô-đun 22 · 6 phiên
 > Nguồn: S07 (freeCodeCamp — B1 English for Developers, B1 do nguồn công bố); S08 (British Council — English for emails, A2–B1 do nguồn công bố)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · **buổi 22.2 và 22.6 cần audio, media chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · **phiên 22.2 và 22.6 cần audio, media chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Hiểu và dùng 10 từ cốt lõi của một cuộc họp ngắn
 2. Nghe một cuộc họp 2–3 phút và ghi lại được 3 đầu việc
@@ -24,17 +24,17 @@ Sau 6 buổi, bạn có thể:
 
 ## Cách học mô-đun này
 
-Mỗi buổi 40 phút.
+Mỗi phiên 40 phút.
 
 - Mở đầu bằng 5 phút ôn chủ động, không nhìn tài liệu.
-- **Hai buổi 22.2 và 22.6 bắt buộc cần audio.** Không có audio thì làm phương án dự phòng ở cuối buổi và ghi rõ phần nghe **chưa đánh giá**.
+- **Hai phiên 22.2 và 22.6 bắt buộc cần audio.** Không có audio thì làm phương án dự phòng ở cuối phiên và ghi rõ phần nghe **chưa đánh giá**.
 - Đọc transcript **không** phải bằng chứng nghe. Transcript chỉ dùng để kiểm tra sau khi đã nghe.
 - Mỗi lượt chỉ trả lời **một** câu hỏi.
 - Ghi chú họp bằng tiếng Anh, viết tắt được, miễn là bạn đọc lại hiểu.
 
 ---
 
-## Buổi 22.1 — Từ vựng họp
+## Phiên 22.1 — Từ vựng họp
 
 **Thời lượng:** 40 phút
 
@@ -86,11 +86,11 @@ Nói 4 câu điều hành họp: mở, chuyển ý, để lại bàn sau, kết 
 
 ---
 
-## Buổi 22.2 — Nghe họp ngắn, ghi việc
+## Phiên 22.2 — Nghe họp ngắn, ghi việc
 
 **Thời lượng:** 45 phút
 
-> **Bắt buộc có audio.** Buổi này không thể thay bằng đọc transcript.
+> **Bắt buộc có audio.** Phiên này không thể thay bằng đọc transcript.
 
 ### Bước 1 — Ôn chủ động (5 phút)
 
@@ -138,7 +138,7 @@ Nếu không phát được audio:
 
 1. Nhờ một người đọc to 6 câu phân công việc (tự soạn, có người và thời hạn), bạn ghi bảng.
 2. Hoặc dùng công cụ đọc văn bản trên máy đọc 6 câu đó.
-3. Ghi rõ: "Buổi 22.2 — không có audio, phần nghe chưa đánh giá."
+3. Ghi rõ: "Phiên 22.2 — không có audio, phần nghe chưa đánh giá."
 
 **Không** coi việc đọc transcript là đã nghe.
 
@@ -156,13 +156,13 @@ Nếu không phát được audio:
 
 ---
 
-## Buổi 22.3 — Ghi người phụ trách và thời hạn
+## Phiên 22.3 — Ghi người phụ trách và thời hạn
 
 **Thời lượng:** 40 phút
 
 ### Bước 1 — Ôn chủ động (5 phút)
 
-Không nhìn tài liệu: nói lại 2 đầu việc bạn nhớ từ buổi 22.2.
+Không nhìn tài liệu: nói lại 2 đầu việc bạn nhớ từ phiên 22.2.
 
 ### Bước 2 — Cách nghe ra thời hạn (15 phút)
 
@@ -188,7 +188,7 @@ Cách hỏi lại lịch sự:
 
 ### Bước 3 — Bảng 4 dòng (15 phút)
 
-Dùng ghi chú từ buổi 22.2 cộng thêm một cuộc họp thật gần đây, lập bảng 4 dòng:
+Dùng ghi chú từ phiên 22.2 cộng thêm một cuộc họp thật gần đây, lập bảng 4 dòng:
 
 | # | Việc | Người phụ trách | Thời hạn | Mức rõ |
 |---|---|---|---|---|
@@ -221,13 +221,13 @@ Mentor đưa 3 câu phân công có hạn mơ hồ. Bạn viết bảng và nêu
 
 ---
 
-## Buổi 22.4 — Tóm tắt họp bằng lời
+## Phiên 22.4 — Tóm tắt họp bằng lời
 
 **Thời lượng:** 40 phút
 
 ### Bước 1 — Ôn chủ động (5 phút)
 
-Không nhìn tài liệu: đọc lại bảng 4 dòng ở buổi 22.3 bằng lời.
+Không nhìn tài liệu: đọc lại bảng 4 dòng ở phiên 22.3 bằng lời.
 
 ### Bước 2 — Khung 5 câu (15 phút)
 
@@ -252,7 +252,7 @@ Cụm nối dùng được:
 
 ### Bước 3 — Tóm tắt 5 câu (15 phút)
 
-Tóm tắt cuộc họp ở buổi 22.2 (hoặc cuộc họp thật gần nhất) trong đúng 5 câu, theo khung trên. Viết ra, mỗi câu một dòng.
+Tóm tắt cuộc họp ở phiên 22.2 (hoặc cuộc họp thật gần nhất) trong đúng 5 câu, theo khung trên. Viết ra, mỗi câu một dòng.
 
 Điều kiện:
 
@@ -277,13 +277,13 @@ Nói 5 câu, chỉ nhìn 5 từ khóa. Ghi âm, thời lượng mục tiêu 60�
 
 ---
 
-## Buổi 22.5 — Đóng vai: họp standup
+## Phiên 22.5 — Đóng vai: họp standup
 
 **Thời lượng:** 45 phút
 
 ### Bước 1 — Ôn chủ động (5 phút)
 
-Không nhìn tài liệu: nói bản tóm tắt 5 câu ở buổi 22.4, không nhìn giấy.
+Không nhìn tài liệu: nói bản tóm tắt 5 câu ở phiên 22.4, không nhìn giấy.
 
 ### Bước 2 — Ba câu chuẩn của standup (10 phút)
 
@@ -338,7 +338,7 @@ Nghe bản ghi âm. Ghi ra: bạn có hỏi lại đúng chỗ không? Câu ch�
 
 ---
 
-## Buổi 22.6 — Ôn và kiểm tra chuyển giao
+## Phiên 22.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 45 phút
 
@@ -400,7 +400,7 @@ Ghi vào `so-danh-gia/module-22.md`:
 - Nghe cuộc họp mới và ghi đúng 4 đầu việc, có người và thời hạn
 - Tóm tắt 5 câu đúng thứ tự, có câu nêu phần chưa quyết
 - Hỏi lại được ít nhất 1 chỗ mơ hồ
-- Nếu không có audio: **không** đánh dấu đạt tiêu chí nghe. Ghi "chưa đánh giá" và bố trí buổi đánh giá lại có audio.
+- Nếu không có audio: **không** đánh dấu đạt tiêu chí nghe. Ghi "chưa đánh giá" và bố trí phiên đánh giá lại có audio.
 
 Không dùng điểm viết bảng hay điểm tóm tắt để lấp phần nghe còn thiếu.
 
@@ -408,7 +408,7 @@ Không dùng điểm viết bảng hay điểm tóm tắt để lấp phần ngh
 
 ## Ghi chú cho mentor
 
-- Buổi 22.2 và 22.6 là hai buổi **bắt buộc audio**. Nếu máy người học không phát được, ghi rõ và bố trí lại; không đánh dấu đạt.
+- Phiên 22.2 và 22.6 là hai phiên **bắt buộc audio**. Nếu máy người học không phát được, ghi rõ và bố trí lại; không đánh dấu đạt.
 - Lỗi ưu tiên sửa: tự đặt thời hạn khi người nói không nêu (gây trễ thật trong công việc); bỏ câu "chưa quyết" trong tóm tắt (gây hiểu nhầm đã chốt).
 - Khi người học ghi sai tên người, đừng chỉ sửa tên — hỏi lại cách viết tên bằng tiếng Anh để lần sau họ hỏi lại được.
 - S08 dùng cho phần viết lại biên bản ngắn nếu cần mẫu câu email. Mở đúng unit, ghi URL thật vào `NGUON-TAI-LIEU.md`.

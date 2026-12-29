@@ -1,12 +1,12 @@
 # Mô-đun 07 — Hoạt động đang diễn ra, khả năng, trách nhiệm
 
-> Chặng 2 · Mô-đun 07 · 6 buổi
+> Chặng 2 · Mô-đun 07 · 6 phiên
 > Nguồn: S04 (A1–A2 grammar); S06 phần đầu (A2 English for Developers)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Nói việc mình **đang làm ngay lúc nói**, dùng hiện tại tiếp diễn
 2. Phân biệt việc **đang làm** với việc **làm thường xuyên**
@@ -25,20 +25,20 @@ Mô-đun này dựa trên chặng 1. Trước khi bắt đầu, bạn cần đã
 - Giới từ thời gian at / in / on (mô-đun 03)
 - there is / there are (mô-đun 06)
 
-Nếu phần nào chưa chắc, ghi lại và hỏi mentor ở đầu buổi 07.1. Không cần học lại cả chặng 1.
+Nếu phần nào chưa chắc, ghi lại và hỏi mentor ở đầu phiên 07.1. Không cần học lại cả chặng 1.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Làm đúng thứ tự, không bỏ buổi 07.6.
+Mỗi phiên 30–40 phút. Làm đúng thứ tự, không bỏ phiên 07.6.
 
 - Mỗi bước trong bài chỉ giao **một** yêu cầu. Làm xong rồi mới sang bước sau.
 - Ví dụ trong bài là mẫu câu, **không phải** đáp án bài tập. Bài tập bạn tự viết.
-- Buổi nào có ghi âm thì nên ghi, kể cả khi chưa hài lòng với giọng mình.
+- Phiên nào có ghi âm thì nên ghi, kể cả khi chưa hài lòng với giọng mình.
 - Từ vựng dùng lại bối cảnh đi làm IT: dự án, ticket, build, log, deploy, họp.
 
 ---
 
-## Buổi 07.1 — Hiện tại tiếp diễn: đang làm gì
+## Phiên 07.1 — Hiện tại tiếp diễn: đang làm gì
 
 **Thời lượng:** 35 phút
 
@@ -114,7 +114,7 @@ Viết 3 câu mới về **đồng nghiệp** đang làm gì (dùng he / she / t
 
 ---
 
-## Buổi 07.2 — Hiện tại tiếp diễn và hiện tại đơn
+## Phiên 07.2 — Hiện tại tiếp diễn và hiện tại đơn
 
 **Thời lượng:** 35 phút
 
@@ -177,7 +177,7 @@ Nói 4 câu: 2 câu về thói quen làm việc của bạn, 2 câu về việc 
 
 ---
 
-## Buổi 07.3 — can / can't: khả năng
+## Phiên 07.3 — can / can't: khả năng
 
 **Thời lượng:** 30 phút
 
@@ -217,7 +217,7 @@ Viết 6 câu: **3 câu can** (việc bạn làm được) và **3 câu can't** 
 
 Viết 3 câu hỏi `Can you ...?` để hỏi đồng nghiệp về công cụ hoặc quy trình, rồi tự trả lời ngắn `Yes, I can.` hoặc `No, I can't.`
 
-> **Cần audio:** Buổi này cần nghe để phân biệt **can** và **can't**. Khi nói nhanh, *can* đọc rất nhẹ, còn *can't* có âm cuối rõ. Nếu chưa có audio, ghi phần này **chưa đánh giá** và nhờ mentor đọc 6 cặp câu để bạn phân biệt.
+> **Cần audio:** Phiên này cần nghe để phân biệt **can** và **can't**. Khi nói nhanh, *can* đọc rất nhẹ, còn *can't* có âm cuối rõ. Nếu chưa có audio, ghi phần này **chưa đánh giá** và nhờ mentor đọc 6 cặp câu để bạn phân biệt.
 
 ### Sản phẩm cần nộp
 
@@ -234,7 +234,7 @@ Viết 3 câu hỏi `Can you ...?` để hỏi đồng nghiệp về công cụ 
 
 ---
 
-## Buổi 07.4 — have to / don't have to: trách nhiệm
+## Phiên 07.4 — have to / don't have to: trách nhiệm
 
 **Thời lượng:** 30 phút
 
@@ -294,7 +294,7 @@ Viết 2 câu về nghĩa vụ của **đồng nghiệp** (he / she), dùng **ha
 
 ---
 
-## Buổi 07.5 — Nhờ hỗ trợ: Can you help ...?
+## Phiên 07.5 — Nhờ hỗ trợ: Can you help ...?
 
 **Thời lượng:** 30 phút
 
@@ -355,7 +355,7 @@ Viết 2 câu nhờ **khách hàng** hỗ trợ (ví dụ: gửi log, xác nhậ
 
 ---
 
-## Buổi 07.6 — Ôn và kiểm tra chuyển giao
+## Phiên 07.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 
@@ -414,5 +414,5 @@ Nếu chưa có audio, ghi rõ phần nghe và phần phát âm **chưa đánh g
   - Dùng **don't have to** với nghĩa "không được"
 - Sửa lỗi làm sai nghĩa trước (thiếu be, sai nghĩa have to), góp ý phát âm sau.
 - Không ép dùng đúng câu mẫu. *I'm working on a bug fix* và *I'm fixing a bug* đều đúng.
-- Buổi 07.3 và 07.6 cần audio để đánh giá nghe. Nếu chưa có, ghi **chưa đánh giá**, đừng suy ra điểm nghe từ bài viết.
+- Phiên 07.3 và 07.6 cần audio để đánh giá nghe. Nếu chưa có, ghi **chưa đánh giá**, đừng suy ra điểm nghe từ bài viết.
 - Nếu người học đã vững hiện tại tiếp diễn, rút ngắn 07.1 và dành thời gian cho 07.4 (have to) — phần này thường khó vì khác tiếng Việt.

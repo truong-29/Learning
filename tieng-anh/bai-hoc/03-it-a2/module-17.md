@@ -1,12 +1,12 @@
 # Mô-đun 17 — Đọc hướng dẫn và tài liệu kỹ thuật ngắn
 
-> Chặng 3 · Mô-đun 17 · 6 buổi
+> Chặng 3 · Mô-đun 17 · 6 phiên
 > Nguồn: S06; **tài liệu mẫu tự soạn** (xem ghi chú nguồn bên dưới)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Nhận ra ba phần của một tài liệu hướng dẫn: *prerequisites*, *steps*, *warnings*
 2. Đọc một hướng dẫn 5 bước và tóm tắt lại đúng thứ tự
@@ -38,13 +38,13 @@ Mô-đun này dựa trên:
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Làm theo thứ tự.
+Mỗi phiên 30–40 phút. Làm theo thứ tự.
 
-**Chuẩn bị:** mỗi buổi cần giấy và bút. Không tra từ điển trong lúc đọc lần đầu — đoán nghĩa từ ngữ cảnh trước, tra sau.
+**Chuẩn bị:** mỗi phiên cần giấy và bút. Không tra từ điển trong lúc đọc lần đầu — đoán nghĩa từ ngữ cảnh trước, tra sau.
 
 ---
 
-## Buổi 17.1 — Ba phần của một tài liệu hướng dẫn
+## Phiên 17.1 — Ba phần của một tài liệu hướng dẫn
 
 **Thời lượng:** 35 phút
 
@@ -114,7 +114,7 @@ Chép lại tài liệu trên thành ba cột trong `bai-luyen/17-ba-phan.md`:
 
 ---
 
-## Buổi 17.2 — Đọc và làm theo hướng dẫn 5 bước
+## Phiên 17.2 — Đọc và làm theo hướng dẫn 5 bước
 
 **Thời lượng:** 40 phút
 
@@ -173,7 +173,7 @@ Viết lại 5 bước đó cho **một người không biết tiếng Anh**, d�
 
 ---
 
-## Buổi 17.3 — Câu điều kiện với *if*, *unless*, *provided*
+## Phiên 17.3 — Câu điều kiện với *if*, *unless*, *provided*
 
 **Thời lượng:** 40 phút
 
@@ -234,7 +234,7 @@ Viết lại 2 câu dùng *if* thành câu dùng *unless* mà **nghĩa không đ
 
 ---
 
-## Buổi 17.4 — Từ cảnh báo: *note*, *warning*, *caution*
+## Phiên 17.4 — Từ cảnh báo: *note*, *warning*, *caution*
 
 **Thời lượng:** 35 phút
 
@@ -284,17 +284,17 @@ Mỗi cảnh báo một câu, mở đầu đúng từ.
 
 ---
 
-## Buổi 17.5 — Giải thích lại bằng lời mình
+## Phiên 17.5 — Giải thích lại bằng lời mình
 
 **Thời lượng:** 40 phút
 
-> **Cần audio:** buổi này có phần ghi âm để nhận xét nói.
+> **Cần audio:** phiên này có phần ghi âm để nhận xét nói.
 
 ### Bước 1 — Chọn tài liệu (5 phút)
 
 Chọn **một** trong hai:
 
-- **(a)** Tài liệu mẫu ở buổi 17.2 (tạo test user)
+- **(a)** Tài liệu mẫu ở phiên 17.2 (tạo test user)
 - **(b)** Một đoạn hướng dẫn ngắn **bằng tiếng Anh** trong công việc thật của bạn — chỉ 5–8 bước, không có thông tin nội bộ nhạy cảm
 
 ### Bước 2 — Viết 5 câu giải thích (20 phút)
@@ -334,7 +334,7 @@ Giải thích lại **cùng tài liệu** cho một người **không làm IT** 
 
 ---
 
-## Buổi 17.6 — Ôn và kiểm tra chuyển giao
+## Phiên 17.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 
@@ -349,7 +349,7 @@ Không nhìn tài liệu:
 
 ### Phần 2 — Kiểm tra chuyển giao (25 phút)
 
-**Tài liệu mới — chưa luyện ở buổi nào.** Đây là **bài tự soạn**:
+**Tài liệu mới — chưa luyện ở phiên nào.** Đây là **bài tự soạn**:
 
 ```
 How to reset a test database

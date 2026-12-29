@@ -1,12 +1,12 @@
 # Mô-đun 25 — Nghe thuyết trình, phỏng vấn, nhiều người nói
 
-> Chặng 5 · Mô-đun 25 · 6 buổi
+> Chặng 5 · Mô-đun 25 · 6 phiên
 > Nguồn: S10 (B2 listening), S15 (Podcasts for professionals)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Nghe một bài thuyết trình 5–8 phút và tóm tắt được 3 ý chính
 2. Nghe một cuộc phỏng vấn và ghi lại 4 ý quan trọng
@@ -23,7 +23,7 @@ Sau 6 buổi, bạn có thể:
 - Đã qua chặng 4: kể kinh nghiệm, nêu ý kiến, tóm tắt họp ngắn.
 - Cần nhận ra khi nghe: hiện tại đơn, quá khứ đơn, hiện tại hoàn thành, will / be going to, câu điều kiện loại 1 và loại 2.
 - **Chưa cần** hiểu từng từ. Ở mức B2, mục tiêu là nắm ý và quan hệ giữa các ý, không phải nghe ra mọi từ.
-- Nếu bạn chưa từng nghe bài dài 5 phút không dừng: bắt đầu bằng cách chia bài thành đoạn 60–90 giây ở buổi 25.1, rồi tăng dần.
+- Nếu bạn chưa từng nghe bài dài 5 phút không dừng: bắt đầu bằng cách chia bài thành đoạn 60–90 giây ở phiên 25.1, rồi tăng dần.
 
 ## Nguồn dùng trong mô-đun
 
@@ -36,15 +36,15 @@ Ngày kiểm link: 2026-12-29 (theo `NGUON-TAI-LIEU.md`). Đã mở được tra
 
 ## Cách học mô-đun này
 
-- Mỗi buổi 40–45 phút và **phải có audio thật**. Không thay bằng đọc transcript.
+- Mỗi phiên 40–45 phút và **phải có audio thật**. Không thay bằng đọc transcript.
 - Nghe lần đầu: **không dừng, không transcript, không phụ đề**. Chỉ ghi những gì bắt được.
 - Chỉ mở transcript **sau** khi đã ghi xong. Transcript là bước kiểm tra, không phải bước học chính.
 - Mỗi bước chỉ trả lời **một** yêu cầu. Không vừa nghe vừa trả lời ba câu hỏi cùng lúc.
-- Ghi lỗi nghe vào `so-on/loi-nghe.md` theo mẫu ở buổi 25.4 và dùng lại ở mô-đun 32.
+- Ghi lỗi nghe vào `so-on/loi-nghe.md` theo mẫu ở phiên 25.4 và dùng lại ở mô-đun 32.
 
 ---
 
-## Buổi 25.1 — Cấu trúc một bài thuyết trình
+## Phiên 25.1 — Cấu trúc một bài thuyết trình
 
 **Thời lượng:** 40 phút
 
@@ -112,11 +112,11 @@ Ghi vào `so-on/loi-nghe.md` đúng **một** dòng theo mẫu:
 
 ### Nếu không phát được audio
 
-Ghi vào `so-on/loi-nghe.md`: "Buổi 25.1 — không có audio, phần nghe chưa đánh giá." Sau đó dùng phương án thay thế: nhờ một người đọc to 5 câu bất kỳ trong bảng Bước 2, bạn ghi lại — đây chỉ là luyện phụ, **không** thay thế bài nghe B2.
+Ghi vào `so-on/loi-nghe.md`: "Phiên 25.1 — không có audio, phần nghe chưa đánh giá." Sau đó dùng phương án thay thế: nhờ một người đọc to 5 câu bất kỳ trong bảng Bước 2, bạn ghi lại — đây chỉ là luyện phụ, **không** thay thế bài nghe B2.
 
 ---
 
-## Buổi 25.2 — Nghe phỏng vấn
+## Phiên 25.2 — Nghe phỏng vấn
 
 **Thời lượng:** 45 phút
 
@@ -124,7 +124,7 @@ Ghi vào `so-on/loi-nghe.md`: "Buổi 25.1 — không có audio, phần nghe ch�
 
 ### Bước 1 — Ôn (5 phút)
 
-Không nhìn tài liệu, đọc to 3 cụm chuyển ý đã học ở buổi 25.1.
+Không nhìn tài liệu, đọc to 3 cụm chuyển ý đã học ở phiên 25.1.
 
 ### Bước 2 — Đoán trước khi nghe (5 phút)
 
@@ -172,7 +172,7 @@ The person interviewed explains that ...
 
 ---
 
-## Buổi 25.3 — Nghe nhiều người nói
+## Phiên 25.3 — Nghe nhiều người nói
 
 **Thời lượng:** 45 phút
 
@@ -223,11 +223,11 @@ Mở transcript, kiểm việc gán ý cho từng người. Đây là chỗ dễ
 
 ---
 
-## Buổi 25.4 — Ghi chú khi nghe
+## Phiên 25.4 — Ghi chú khi nghe
 
 **Thời lượng:** 40 phút
 
-> **Cần audio.** Dùng lại **một bài mới** trong S10. Không dùng lại bài đã nghe ở buổi trước.
+> **Cần audio.** Dùng lại **một bài mới** trong S10. Không dùng lại bài đã nghe ở phiên trước.
 
 ### Bước 1 — Chọn hệ thống ghi chú (10 phút)
 
@@ -249,7 +249,7 @@ Chọn **một** trong hai hệ thống dưới đây và dùng cố định t�
 | Ý / luận điểm | Chi tiết / ví dụ / số liệu |
 ```
 
-Viết tên hệ thống bạn chọn vào `so-on/loi-nghe.md` để các buổi sau dùng đúng hệ thống đó.
+Viết tên hệ thống bạn chọn vào `so-on/loi-nghe.md` để các phiên sau dùng đúng hệ thống đó.
 
 ### Bước 2 — Quy ước viết tắt (5 phút)
 
@@ -283,11 +283,11 @@ Nếu không đủ: ghi rõ thiếu phần nào (ý chính? số liệu? tên?).
 
 ### Nếu không phát được audio
 
-Không thay bằng đọc transcript. Ghi "Buổi 25.4 — phần nghe chưa đánh giá", giữ lại phần quy ước viết tắt và hệ thống ghi chú, làm lại toàn bộ buổi khi có audio.
+Không thay bằng đọc transcript. Ghi "Phiên 25.4 — phần nghe chưa đánh giá", giữ lại phần quy ước viết tắt và hệ thống ghi chú, làm lại toàn bộ phiên khi có audio.
 
 ---
 
-## Buổi 25.5 — Nghe podcast chủ đề công việc
+## Phiên 25.5 — Nghe podcast chủ đề công việc
 
 **Thời lượng:** 45 phút
 
@@ -340,7 +340,7 @@ Nếu trang có transcript: kiểm 3 ý. Nếu không có: tự trả lời 1 tr
 
 - Xác định đúng chủ đề tập
 - 3 ý có liên hệ rõ với công việc, không phải ý chung chung
-- 3 câu hỏi đúng ngữ pháp và **cụ thể** — đây là sản phẩm chính của buổi
+- 3 câu hỏi đúng ngữ pháp và **cụ thể** — đây là sản phẩm chính của phiên
 
 ### Ghi chú về nguồn
 
@@ -348,7 +348,7 @@ S15 được nguồn công bố ở mức B2. Nếu tốc độ quá nhanh: gi�
 
 ---
 
-## Buổi 25.6 — Ôn và kiểm tra chuyển giao
+## Phiên 25.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 50 phút
 
@@ -360,7 +360,7 @@ Không nhìn tài liệu, làm **một** việc: viết ra 3 cụm chuyển ý v
 
 ### Phần 2 — Kiểm tra chuyển giao (25 phút)
 
-**Tình huống mới:** Bạn vào làm ở một công ty nước ngoài. Buổi đầu tiên, bạn được yêu cầu nghe một bài thuyết trình nội bộ rồi tóm tắt lại cho nhóm mình.
+**Tình huống mới:** Bạn vào làm ở một công ty nước ngoài. Phiên đầu tiên, bạn được yêu cầu nghe một bài thuyết trình nội bộ rồi tóm tắt lại cho nhóm mình.
 
 Nghe bài mới **một lần**, không dừng, không transcript. Ghi chú theo hệ thống đã chọn.
 
@@ -420,6 +420,6 @@ Không yêu cầu hiểu mọi từ. Nếu không có audio, ghi **chưa đánh 
 - Nếu người học nghe kém vì tốc độ: cho phép 0.9× ở lần đầu, nhưng lần kiểm tra phải là tốc độ thật.
 - Không sửa lỗi phát âm từ ghi chú viết. Ghi chú chỉ cho biết nội dung nghe được.
 - Lỗi thường gặp ở mức B2: hiểu đúng từ nhưng sai **quan hệ** giữa các ý (nhầm nguyên nhân với kết quả, nhầm ví dụ với luận điểm). Sửa loại lỗi này trước lỗi từ vựng.
-- Không giao cả danh mục S10 trong một buổi. Mỗi buổi một bài.
-- Nếu người học đã nghe tốt S10: chuyển nhanh sang S15, nhưng vẫn phải làm buổi 25.6 với bài mới.
+- Không giao cả danh mục S10 trong một phiên. Mỗi phiên một bài.
+- Nếu người học đã nghe tốt S10: chuyển nhanh sang S15, nhưng vẫn phải làm phiên 25.6 với bài mới.
 - Ghi rõ trong `so-on/nguon-da-dung.md` tiêu đề từng bài đã dùng — mô-đun 32 và 36 sẽ cần biết bài nào đã dùng để giữ đề chưa gặp.

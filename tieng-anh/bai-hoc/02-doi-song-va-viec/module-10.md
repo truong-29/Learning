@@ -1,12 +1,12 @@
 # Mô-đun 10 — So sánh, số lượng, mô tả, chọn phương án
 
-> Chặng 2 · Mô-đun 10 · 6 buổi
+> Chặng 2 · Mô-đun 10 · 6 phiên
 > Nguồn: S04 (A1–A2 grammar); S06 (A2 English for Developers)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. So sánh hai thứ bằng tính từ ngắn (-er) và tính từ dài (more)
 2. Nói cái gì nhất trong một nhóm
@@ -25,11 +25,11 @@ Mô-đun này dựa trên:
 - Hiện tại đơn (mô-đun 05)
 - can / can't, have to (mô-đun 07)
 
-Phần khó nhất là **đếm được và không đếm được** ở buổi 10.3. Nếu chưa chắc, xem lại buổi 04.1 trước.
+Phần khó nhất là **đếm được và không đếm được** ở phiên 10.3. Nếu chưa chắc, xem lại phiên 04.1 trước.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Không bỏ buổi 10.6.
+Mỗi phiên 30–40 phút. Không bỏ phiên 10.6.
 
 - Mô-đun này dùng để **ra quyết định**: chọn thư viện, chọn công cụ, chọn cách làm.
 - Luôn so sánh **hai thứ cụ thể**, đừng so sánh chung chung kiểu *this is better*.
@@ -38,7 +38,7 @@ Mỗi buổi 30–40 phút. Không bỏ buổi 10.6.
 
 ---
 
-## Buổi 10.1 — So sánh hơn: -er và more
+## Phiên 10.1 — So sánh hơn: -er và more
 
 **Thời lượng:** 35 phút
 
@@ -105,7 +105,7 @@ Viết 2 câu so sánh hai công cụ mà **đồng nghiệp bạn** đang cân 
 
 ---
 
-## Buổi 10.2 — So sánh nhất
+## Phiên 10.2 — So sánh nhất
 
 **Thời lượng:** 30 phút
 
@@ -161,7 +161,7 @@ Viết 2 câu so sánh nhất về **dự án bạn đang làm**, không dùng l
 
 ---
 
-## Buổi 10.3 — much, many, a lot of, some, any
+## Phiên 10.3 — much, many, a lot of, some, any
 
 **Thời lượng:** 35 phút
 
@@ -235,7 +235,7 @@ Viết 2 câu mới dùng **much** và **many** về một dự án khác với 
 
 ---
 
-## Buổi 10.4 — Mô tả và so sánh hai lựa chọn
+## Phiên 10.4 — Mô tả và so sánh hai lựa chọn
 
 **Thời lượng:** 35 phút
 
@@ -290,7 +290,7 @@ Nói đoạn 5 câu không nhìn giấy. Ghi âm.
 
 ---
 
-## Buổi 10.5 — Giải thích lựa chọn
+## Phiên 10.5 — Giải thích lựa chọn
 
 **Thời lượng:** 30 phút
 
@@ -306,7 +306,7 @@ We didn't choose that tool because it needs a paid license.
 Ghi chú:
 
 - **because** + một lý do cụ thể
-- **better** là dạng so sánh của **good** (đã học ở buổi 10.1)
+- **better** là dạng so sánh của **good** (đã học ở phiên 10.1)
 - Khi từ chối, nói lý do khách quan, không chê người khác
 
 ### Bước 2 — Bốn cách nói thêm khi bị hỏi lại (8 phút)
@@ -342,7 +342,7 @@ Nói 4 câu đó. Sau đó nói thêm 1 câu trả lời cho câu hỏi *Why not
 
 ---
 
-## Buổi 10.6 — Ôn và kiểm tra chuyển giao
+## Phiên 10.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 
@@ -397,7 +397,7 @@ Nếu không ghi âm được, ghi phần nói **chưa đánh giá**, giữ ph�
 
 ## Ghi chú cho mentor
 
-- Mỗi bước một yêu cầu. Ở buổi 10.6, cho người học nói xong phần so sánh rồi mới hỏi phần chọn.
+- Mỗi bước một yêu cầu. Ở phiên 10.6, cho người học nói xong phần so sánh rồi mới hỏi phần chọn.
 - Lỗi thường gặp:
   - *more faster*, *most easiest* — dùng hai dấu so sánh cùng lúc
   - *many time*, *much tickets* — nhầm đếm được

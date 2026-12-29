@@ -1,12 +1,12 @@
 # Mô-đun 09 — Dự định, thời gian, hẹn gặp
 
-> Chặng 2 · Mô-đun 09 · 6 buổi
+> Chặng 2 · Mô-đun 09 · 6 phiên
 > Nguồn: S01 (Starting Out); S08 (English for emails)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Nói dự định của mình bằng **be going to**
 2. Chọn đúng giữa **will** và **be going to**
@@ -25,11 +25,11 @@ Mô-đun này dựa trên:
 - Hiện tại tiếp diễn (mô-đun 07)
 - Quá khứ đơn để nói việc đã xong (mô-đun 08)
 
-Buổi 09.2 cần hiện tại tiếp diễn đã chắc, vì **be going to** dùng chung động từ **be**.
+Phiên 09.2 cần hiện tại tiếp diễn đã chắc, vì **be going to** dùng chung động từ **be**.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Không bỏ buổi 09.6.
+Mỗi phiên 30–40 phút. Không bỏ phiên 09.6.
 
 - Đây là mô-đun **giao tiếp thật**: mục tiêu là sắp được lịch, không phải thuộc công thức.
 - Mỗi lần viết tin nhắn, kiểm tra đủ 4 thông tin: **việc gì, khi nào, ở đâu, ai**.
@@ -38,7 +38,7 @@ Mỗi buổi 30–40 phút. Không bỏ buổi 09.6.
 
 ---
 
-## Buổi 09.1 — be going to: dự định
+## Phiên 09.1 — be going to: dự định
 
 **Thời lượng:** 35 phút
 
@@ -99,7 +99,7 @@ Viết 2 câu dự định của **đồng nghiệp** (he / she), không dùng l
 
 ---
 
-## Buổi 09.2 — will và be going to
+## Phiên 09.2 — will và be going to
 
 **Thời lượng:** 35 phút
 
@@ -167,7 +167,7 @@ Nói 2 câu có **will** (hứa hoặc quyết định ngay) và 2 câu có **be
 
 ---
 
-## Buổi 09.3 — Đề nghị và xác nhận lịch
+## Phiên 09.3 — Đề nghị và xác nhận lịch
 
 **Thời lượng:** 30 phút
 
@@ -216,7 +216,7 @@ Bạn rủ một đồng nghiệp họp 30 phút về một lỗi production. Ng
 
 ---
 
-## Buổi 09.4 — Đổi lịch lịch sự
+## Phiên 09.4 — Đổi lịch lịch sự
 
 **Thời lượng:** 30 phút
 
@@ -269,7 +269,7 @@ Nói 4 câu đó, ghi âm. Giọng nên nhẹ, có **sorry** hoặc **thanks** �
 
 ---
 
-## Buổi 09.5 — Viết tin nhắn hẹn gặp
+## Phiên 09.5 — Viết tin nhắn hẹn gặp
 
 **Thời lượng:** 35 phút
 
@@ -299,7 +299,7 @@ to check the API changes with you.
 
 Đọc to. Nhận xét: tin nhắn công việc **ngắn**, không cần mở đầu dài.
 
-Ghi chú: **I'd like to** = *I would like to*, nghĩa là "tôi muốn" ở mức lịch sự. Dùng **would like to** + động từ nguyên mẫu, giống cấu trúc **Would ... work for you?** đã học ở buổi 09.3.
+Ghi chú: **I'd like to** = *I would like to*, nghĩa là "tôi muốn" ở mức lịch sự. Dùng **would like to** + động từ nguyên mẫu, giống cấu trúc **Would ... work for you?** đã học ở phiên 09.3.
 
 ### Bước 3 — Viết 3 tin nhắn (12 phút)
 
@@ -332,7 +332,7 @@ Viết 1 tin nhắn **mới** cho tình huống: bạn cần dời buổi demo v
 
 ---
 
-## Buổi 09.6 — Ôn và kiểm tra chuyển giao
+## Phiên 09.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 
@@ -384,7 +384,7 @@ Nếu không ghi âm được, ghi phần nói **chưa đánh giá** và giữ p
 
 ## Ghi chú cho mentor
 
-- Mỗi bước một yêu cầu. Với buổi 09.6, cho người học làm xong lượt 1–2 rồi mới sang 3–4.
+- Mỗi bước một yêu cầu. Với phiên 09.6, cho người học làm xong lượt 1–2 rồi mới sang 3–4.
 - Lỗi thường gặp:
   - *I'm going to finishing* → *I'm going to finish*
   - *I will going to deploy* → chỉ dùng một trong hai

@@ -1,12 +1,12 @@
 # Mô-đun 11 — Tin nhắn và email ngắn
 
-> Chặng 2 · Mô-đun 11 · 6 buổi
+> Chặng 2 · Mô-đun 11 · 6 phiên
 > Nguồn: S08 (English for emails); D07 (Email Unit 4 — Starting and finishing emails)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link D07 lấy từ `NGUON-TAI-LIEU.md`, **chưa mở lại trong lần soạn này** · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · link D07 lấy từ `NGUON-TAI-LIEU.md`, **chưa mở lại trong lần soạn này** · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Nhận ra 4 phần của một email công việc
 2. Mở và kết thư đúng quan hệ với người nhận
@@ -25,11 +25,11 @@ Mô-đun này dựa trên:
 - can / can't, have to (mô-đun 07)
 - Dự định, hẹn gặp, đổi lịch (mô-đun 09)
 
-Nếu chưa làm mô-đun 09, làm trước. Email hẹn gặp ở buổi 11.4 dùng lại toàn bộ mẫu câu của 09.
+Nếu chưa làm mô-đun 09, làm trước. Email hẹn gặp ở phiên 11.4 dùng lại toàn bộ mẫu câu của 09.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Không bỏ buổi 11.6.
+Mỗi phiên 30–40 phút. Không bỏ phiên 11.6.
 
 - Email công việc **ngắn** thắng email dài. Mục tiêu 60–90 từ.
 - Mỗi email chỉ nên có **một** mục đích chính.
@@ -40,7 +40,7 @@ Mỗi buổi 30–40 phút. Không bỏ buổi 11.6.
 
 ---
 
-## Buổi 11.1 — Cấu trúc email
+## Phiên 11.1 — Cấu trúc email
 
 **Thời lượng:** 40 phút
 
@@ -119,7 +119,7 @@ Không nhìn bài, nói tên 4 phần của một email và nói mỗi phần c�
 
 ---
 
-## Buổi 11.2 — Mở và kết thư theo quan hệ
+## Phiên 11.2 — Mở và kết thư theo quan hệ
 
 **Thời lượng:** 35 phút
 
@@ -175,7 +175,7 @@ Chọn cặp số 3 (khách hàng nước ngoài), viết 1 email 3 câu: mở, 
 
 ---
 
-## Buổi 11.3 — Email nhờ hỗ trợ
+## Phiên 11.3 — Email nhờ hỗ trợ
 
 **Thời lượng:** 40 phút
 
@@ -238,7 +238,7 @@ Viết lại email đó cho **khách hàng** thay vì đồng nghiệp — đổ
 
 ---
 
-## Buổi 11.4 — Email hẹn gặp
+## Phiên 11.4 — Email hẹn gặp
 
 **Thời lượng:** 35 phút
 
@@ -292,7 +292,7 @@ Kiểm 4 thông tin: việc gì, khi nào, bao lâu, kênh nào. Thiếu cái n�
 
 ---
 
-## Buổi 11.5 — Tin nhắn chat công việc
+## Phiên 11.5 — Tin nhắn chat công việc
 
 **Thời lượng:** 30 phút
 
@@ -351,7 +351,7 @@ Viết lại tin nhắn 1 thành **email ngắn** cho sếp, giữ nguyên nội
 
 ---
 
-## Buổi 11.6 — Ôn và kiểm tra chuyển giao
+## Phiên 11.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 

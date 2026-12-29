@@ -1,13 +1,13 @@
 # Mô-đun 04 — Danh từ, mạo từ, số ít/nhiều, this/that
 
-> Chặng 1 · Mô-đun 04 · 6 buổi
+> Chặng 1 · Mô-đun 04 · 6 phiên
 > Nguồn: S04, D05
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link D05 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
-> Cách dùng nguồn: D05 dùng ở buổi 04.3 (a/an) và làm nền cho 04.4 (the); S04 là trang ngữ pháp A1–A2 để tra cứu, không có bài riêng.
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · link D05 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
+> Cách dùng nguồn: D05 dùng ở phiên 04.3 (a/an) và làm nền cho 04.4 (the); S04 là trang ngữ pháp A1–A2 để tra cứu, không có bài riêng.
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Phân biệt danh từ đếm được và không đếm được trong từ vựng công việc quen thuộc
 2. Viết đúng dạng số nhiều, kể cả các từ bất quy tắc thường gặp
@@ -25,7 +25,7 @@ Cần mô-đun 02 (câu có be) và mô-đun 03 (số, để dùng số nhiều)
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút.
+Mỗi phiên 30–40 phút.
 
 Mô-đun này **nhiều quy tắc nhỏ**, dễ học vẹt. Cách chống học vẹt: sau mỗi quy tắc, bạn phải nói được **một ví dụ từ bàn làm việc thật của bạn**, không lấy ví dụ trong bài.
 
@@ -33,7 +33,7 @@ Mô-đun này **nhiều quy tắc nhỏ**, dễ học vẹt. Cách chống học
 
 ---
 
-## Buổi 04.1 — Danh từ đếm được và không đếm được
+## Phiên 04.1 — Danh từ đếm được và không đếm được
 
 **Thời lượng:** 30 phút
 
@@ -110,7 +110,7 @@ I need more information before the meeting.
 
 ---
 
-## Buổi 04.2 — Số nhiều: +s, +es, bất quy tắc
+## Phiên 04.2 — Số nhiều: +s, +es, bất quy tắc
 
 **Thời lượng:** 35 phút
 
@@ -191,7 +191,7 @@ The people in my team are from Vietnam and Japan.
 
 ---
 
-## Buổi 04.3 — a / an theo âm đầu
+## Phiên 04.3 — a / an theo âm đầu
 
 **Thời lượng:** 35 phút
 
@@ -271,7 +271,7 @@ Nếu trang không tải được bài tập, ghi rõ "chưa làm bài tương t
 
 ---
 
-## Buổi 04.4 — "the": khi nào dùng, khi nào không
+## Phiên 04.4 — "the": khi nào dùng, khi nào không
 
 **Thời lượng:** 35 phút
 
@@ -326,7 +326,7 @@ Làm câu 1 trước, xong mới sang câu 2.
 
 ### Bước 4 — Soát lại 5 câu cũ (3 phút)
 
-Mở 5 câu bạn viết ở buổi 02.1. Soát xem có chỗ nào thêm "the" không cần, hoặc thiếu "the" khi cần. Sửa nếu có.
+Mở 5 câu bạn viết ở phiên 02.1. Soát xem có chỗ nào thêm "the" không cần, hoặc thiếu "the" khi cần. Sửa nếu có.
 
 ### Sản phẩm cần nộp
 
@@ -342,7 +342,7 @@ Mở 5 câu bạn viết ở buổi 02.1. Soát xem có chỗ nào thêm "the" k
 
 ---
 
-## Buổi 04.5 — this / that / these / those
+## Phiên 04.5 — this / that / these / those
 
 **Thời lượng:** 30 phút
 
@@ -427,11 +427,11 @@ Ghi âm, bạn đóng cả hai vai.
 
 ### Nếu không ghi âm được
 
-Ghi "Buổi 04.5 — phần nói chưa đánh giá". Phần viết 4 câu và 3 cặp vẫn nhận xét được.
+Ghi "Phiên 04.5 — phần nói chưa đánh giá". Phần viết 4 câu và 3 cặp vẫn nhận xét được.
 
 ---
 
-## Buổi 04.6 — Ôn và kiểm tra chuyển giao
+## Phiên 04.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 

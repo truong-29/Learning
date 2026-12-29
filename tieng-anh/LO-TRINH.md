@@ -6,23 +6,28 @@
 
 ## Cách đọc tài liệu này
 
-- **6 chặng**, **36 mô-đun**.
-- Mỗi mô-đun gồm **nhiều buổi** (thường 4–6), không phải một buổi.
-- Mỗi buổi ~30–45 phút; một ngày học 2 giờ = 3–4 buổi rải trong ngày.
+- **6 chặng**, **36 mô-đun**, **216 phiên**.
+- Mỗi mô-đun gồm **6 phiên** (đánh số NN.1 … NN.6).
+- Mỗi phiên **30–75 phút**, trung bình **42 phút**. Đây là đơn vị nhỏ nhất.
+- Một **buổi** = 1–3 phiên ghép trong cùng ngày. Một **ngày học** ≈ 120 phút = 2–3 phiên.
 - Điều kiện chuyển chặng là **bằng chứng qua nhiều nhiệm vụ mới**, không phải số bài đã làm.
+
+Xem `LICH-HOC.md` để biết cách ghép phiên thành buổi và tổng giờ từng chặng.
 
 ## Bảng tổng quan
 
-| Chặng | Tên | Mô-đun | Số buổi | Trọng tâm |
-|---|---|---|---|---|
-| 1 | Từ mất gốc đến câu cơ bản | 01–06 | 30 | Nền tảng: âm, chào hỏi, hiện tại đơn |
-| 2 | Giao tiếp đời sống và công việc đơn giản | 07–12 | 30 | Quá khứ, dự định, email ngắn |
-| 3 | Tiếng Anh IT mức A2 và cầu nối B1 | 13–18 | 30 | Vai trò, tiến độ, báo lỗi, tài liệu |
-| 4 | Giao tiếp nhóm và công việc mức B1 | 19–24 | 30 | Kinh nghiệm, ý kiến, họp, CV |
-| 5 | B2, làm việc quốc tế | 25–30 | 30 | Thuyết trình, lập luận, phỏng vấn |
-| 6 | Chuẩn bị IELTS Academic 7.0 | 31–36 | 36 | Bốn kỹ năng thi, mock |
+| Chặng | Tên | Mô-đun | Phiên | Giờ | Trọng tâm |
+|---|---|---|---:|---:|---|
+| 1 | Từ mất gốc đến câu cơ bản | 01–06 | 36 | 20,8 | Nền tảng: âm, chào hỏi, hiện tại đơn |
+| 2 | Giao tiếp đời sống và công việc đơn giản | 07–12 | 36 | 20,8 | Quá khứ, dự định, email ngắn |
+| 3 | Tiếng Anh IT mức A2 và cầu nối B1 | 13–18 | 36 | 22,7 | Vai trò, tiến độ, báo lỗi, tài liệu |
+| 4 | Giao tiếp nhóm và công việc mức B1 | 19–24 | 36 | 25,8 | Kinh nghiệm, ý kiến, họp, CV |
+| 5 | B2, làm việc quốc tế | 25–30 | 36 | 26,6 | Thuyết trình, lập luận, phỏng vấn |
+| 6 | Chuẩn bị IELTS Academic 7.0 | 31–36 | 36 | 35,4 | Bốn kỹ năng thi, mock |
 
-**Tổng: 36 mô-đun, ~186 buổi.**
+**Tổng: 36 mô-đun, 216 phiên, 152 giờ.**
+
+Số giờ tính từ thời lượng thực tế ghi trong từng phiên, không phải ước lượng.
 
 ---
 
@@ -611,3 +616,58 @@ Cambridge cung cấp ước tính tham khảo khoảng **700–800 guided learni
 - số giờ tự học không có phản hồi
 
 Chỉ lập dự báo sau các tuần học thật đầu tiên. Mỗi chặng phải có điều kiện đạt, bài ôn và khả năng điều chỉnh thời lượng.
+
+---
+
+## Tổng giờ và phân bổ theo ngày
+
+Số liệu dưới đây tính từ **thời lượng thực tế ghi trong từng phiên** trong `bai-hoc/`, không phải ước lượng.
+
+| Chặng | Phiên | Tổng phút | Giờ | Trung bình/phiên | Ngày học (2–3 phiên/ngày) |
+|---|---:|---:|---:|---:|---:|
+| 1 | 36 | 1.250 | 20,8 | 35 phút | 12–18 |
+| 2 | 36 | 1.245 | 20,8 | 35 phút | 12–18 |
+| 3 | 36 | 1.360 | 22,7 | 38 phút | 12–18 |
+| 4 | 36 | 1.545 | 25,8 | 43 phút | 18 |
+| 5 | 36 | 1.595 | 26,6 | 44 phút | 18 |
+| 6 | 36 | 2.125 | 35,4 | 59 phút | 18–20 |
+| **Tổng** | **216** | **9.120** | **152,0** | **42 phút** | **~90–110** |
+
+### Vì sao chặng 6 nặng hơn
+
+Chặng 6 có 4 phiên dài cho mock:
+
+| Phiên | Phút | Ghi chú |
+|---|---:|---|
+| 31.6 | 120 | Đánh giá đầu chặng, chia hai chặng nghỉ |
+| 36.1 | 100 | Mock Listening + Reading |
+| 36.6 | 90 | Đánh giá độ ổn định |
+| 36.5 | 75 | Ôn theo điểm yếu |
+
+4 phiên này chiếm 385 phút = 6,4 giờ. 32 phiên còn lại trung bình 54 phút.
+
+### Phân bố thời lượng
+
+| Thời lượng | Số phiên |
+|---:|---:|
+| 30 phút | 25 |
+| 35 phút | 48 |
+| 40 phút | 65 |
+| 45 phút | 36 |
+| 50 phút | 16 |
+| 55 phút | 10 |
+| 60 phút | 10 |
+| 65–70 phút | 2 |
+| 75–120 phút (mock) | 4 |
+
+Phần lớn phiên (174/216 = 81%) nằm trong khoảng **30–45 phút**.
+
+### Cách đạt 2 giờ/ngày
+
+Không phiên nào bị kéo dài để đủ 120 phút. Thay vào đó:
+
+- Ngày thường: ghép **2–3 phiên** (2 × 42 = 84 phút, 3 × 42 = 126 phút)
+- Ngày có mock: **1 phiên dài** (90–120 phút), không ghép thêm
+- Ngày nghỉ: 0–1 phiên
+
+Xem `LICH-HOC.md` để biết nguyên tắc ghép phiên.

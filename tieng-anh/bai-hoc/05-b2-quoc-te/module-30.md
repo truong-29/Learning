@@ -1,14 +1,14 @@
 # Mô-đun 30 — Mô phỏng công việc và phát hiện lỗ hổng
 
-> Chặng 5 · Mô-đun 30 · 6 buổi
+> Chặng 5 · Mô-đun 30 · 6 phiên
 > Nguồn: S10, S11, S12, S13, S14, S15 (S16/S17 chỉ là thử thách, không dùng bắt buộc)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
 Đây là **bài tích hợp cuối chặng 5**. Không học kiến thức mới. Mục đích là dùng tất cả những gì đã học trong tình huống mô phỏng, rồi **tìm ra lỗ hổng thật** của mình.
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Nhận một dự án mới bằng tiếng Anh và hỏi đúng câu để bắt đầu được việc
 2. Xử lý một cuộc họp khủng hoảng: nghe nhiều người, nêu tình trạng, không hoảng
@@ -19,14 +19,14 @@ Sau 6 buổi, bạn có thể:
 
 **Điều kiện qua chặng 5:** hoàn thành nhiệm vụ giao tiếp **mới** (không dùng lại kịch bản đã luyện) và lập được kế hoạch ôn theo điểm yếu có bằng chứng.
 
-**Nguyên tắc quan trọng:** mỗi buổi là **một tình huống mô phỏng**. Không soạn trước câu trả lời. Không đọc script. Mục đích là thấy mình làm được gì khi **không** có thời gian chuẩn bị.
+**Nguyên tắc quan trọng:** mỗi phiên là **một tình huống mô phỏng**. Không soạn trước câu trả lời. Không đọc script. Mục đích là thấy mình làm được gì khi **không** có thời gian chuẩn bị.
 
 ## Kiến thức nền
 
 - Đã qua mô-đun 25–29. Mô-đun này không dạy lại.
 - Cần dùng được, ở mức tự động: cập nhật tiến độ, mô tả sự cố, nêu đề xuất, bất đồng lịch sự, hỏi làm rõ.
-- Cần có **bản ghi âm** ở cả 6 buổi. Không có ghi âm thì phần nói **chưa đánh giá** — mô-đun này không thể đánh giá bằng bài viết.
-- Nếu bạn thấy mô-đun này quá khó: đó là thông tin có ích. Ghi lại chính xác chỗ khó, đó chính là đầu vào cho kế hoạch ôn ở buổi 30.6.
+- Cần có **bản ghi âm** ở cả 6 phiên. Không có ghi âm thì phần nói **chưa đánh giá** — mô-đun này không thể đánh giá bằng bài viết.
+- Nếu bạn thấy mô-đun này quá khó: đó là thông tin có ích. Ghi lại chính xác chỗ khó, đó chính là đầu vào cho kế hoạch ôn ở phiên 30.6.
 
 ## Nguồn dùng trong mô-đun
 
@@ -43,19 +43,19 @@ Mô-đun này dùng nguồn để **lấy tình huống và ngữ liệu**, khô
 
 Ngày kiểm link: 2026-12-29. Đã mở được trang danh mục; **chưa phát thử media** cho bất kỳ nguồn nào.
 
-**S16/S17 (C1) không dùng bắt buộc trong mô-đun này.** Nếu bạn muốn thử thách ở buổi 30.3, có thể đọc một bài S17 để so sánh cấu trúc báo cáo — nhưng đây là tùy chọn, không tính vào điều kiện qua chặng.
+**S16/S17 (C1) không dùng bắt buộc trong mô-đun này.** Nếu bạn muốn thử thách ở phiên 30.3, có thể đọc một bài S17 để so sánh cấu trúc báo cáo — nhưng đây là tùy chọn, không tính vào điều kiện qua chặng.
 
 ## Cách học mô-đun này
 
-- Mỗi buổi: đọc tình huống **một lần**, ghi 3–4 từ khóa, rồi **nói ngay**. Không chuẩn bị câu.
-- Ghi âm mọi buổi. Nghe lại **sau** khi nói xong, không nghe giữa lúc nói.
+- Mỗi phiên: đọc tình huống **một lần**, ghi 3–4 từ khóa, rồi **nói ngay**. Không chuẩn bị câu.
+- Ghi âm mọi phiên. Nghe lại **sau** khi nói xong, không nghe giữa lúc nói.
 - Mỗi lượt một yêu cầu. Trong mô phỏng, nếu một lượt có hai yêu cầu thì tách ra.
-- Ghi lỗ hổng vào `so-on/lo-hong-chang-5.md` ngay sau mỗi buổi. Không để đến cuối chặng mới nhớ.
+- Ghi lỗ hổng vào `so-on/lo-hong-chang-5.md` ngay sau mỗi phiên. Không để đến cuối chặng mới nhớ.
 - Chấp nhận làm chưa tốt. Mô-đun này **được thiết kế để bạn thấy lỗ hổng** — thấy được là mục tiêu, không phải thất bại.
 
 ---
 
-## Buổi 30.1 — Mô phỏng: nhận dự án mới
+## Phiên 30.1 — Mô phỏng: nhận dự án mới
 
 **Thời lượng:** 45 phút
 
@@ -135,11 +135,11 @@ Ghi vào `so-on/lo-hong-chang-5.md`:
 
 ### Nếu không ghi âm được
 
-Ghi "Buổi 30.1 — phần nói chưa đánh giá". Vẫn nộp 4 điều chưa biết. Không đánh dấu đạt.
+Ghi "Phiên 30.1 — phần nói chưa đánh giá". Vẫn nộp 4 điều chưa biết. Không đánh dấu đạt.
 
 ---
 
-## Buổi 30.2 — Mô phỏng: họp khủng hoảng
+## Phiên 30.2 — Mô phỏng: họp khủng hoảng
 
 **Thời lượng:** 45 phút
 
@@ -194,7 +194,7 @@ Let's regroup at 17:05.
 
 Nghe lại. Trả lời **một** câu: trong lượt của bạn, có chỗ nào bạn **đoán nguyên nhân** hoặc **hứa mốc thời gian** mà không kiểm được không?
 
-Ghi vào `so-on/lo-hong-chang-5.md` theo mẫu buổi 30.1.
+Ghi vào `so-on/lo-hong-chang-5.md` theo mẫu phiên 30.1.
 
 ### Sản phẩm cần nộp
 
@@ -216,7 +216,7 @@ Ghi vào `so-on/lo-hong-chang-5.md` theo mẫu buổi 30.1.
 
 ---
 
-## Buổi 30.3 — Mô phỏng: thuyết trình cho sếp
+## Phiên 30.3 — Mô phỏng: thuyết trình cho sếp
 
 **Thời lượng:** 50 phút
 
@@ -279,7 +279,7 @@ Rút còn **2 phút** cho cùng nội dung. Đây là bài tập khó hơn: bu�
 
 ---
 
-## Buổi 30.4 — Mô phỏng: đàm phán deadline
+## Phiên 30.4 — Mô phỏng: đàm phán deadline
 
 **Thời lượng:** 45 phút
 
@@ -355,11 +355,11 @@ Ghi vào `so-on/lo-hong-chang-5.md` theo mẫu.
 
 ---
 
-## Buổi 30.5 — Tự đánh giá 4 kỹ năng
+## Phiên 30.5 — Tự đánh giá 4 kỹ năng
 
 **Thời lượng:** 50 phút
 
-> Không có tình huống mô phỏng mới. Buổi này tổng hợp bằng chứng từ 4 buổi trước và từ mô-đun 25–29.
+> Không có tình huống mô phỏng mới. Phiên này tổng hợp bằng chứng từ 4 phiên trước và từ mô-đun 25–29.
 
 ### Bước 1 — Tập hợp bằng chứng (15 phút)
 
@@ -372,7 +372,7 @@ Mở `so-on/lo-hong-chang-5.md` và các bản ghi âm đã có. Lập bảng b�
 | Đọc | Trả lời câu hỏi về bài **mới** | Đã mở trang |
 | Viết | Bài viết mới, có sửa | Chép lại mẫu |
 
-Đọc bảng. Với mỗi kỹ năng, ghi **một** bằng chứng cụ thể bạn thật sự có: buổi nào, sản phẩm gì, ngày nào.
+Đọc bảng. Với mỗi kỹ năng, ghi **một** bằng chứng cụ thể bạn thật sự có: phiên nào, sản phẩm gì, ngày nào.
 
 **Nếu không có bằng chứng cho một kỹ năng: ghi "chưa đánh giá".** Không lấy điểm kỹ năng này lấp kỹ năng khác.
 
@@ -409,7 +409,7 @@ Ghi vào `so-danh-gia/module-30.md`. Với mỗi kỹ năng, chọn **một** m�
 Chọn **ba** điểm cần sửa trước, theo thứ tự. Mỗi điểm phải:
 
 - Thuộc một loại ở Bước 3
-- Có bằng chứng cụ thể (buổi nào, lượt nào)
+- Có bằng chứng cụ thể (phiên nào, lượt nào)
 - Sửa được trong 2 tuần
 
 Viết ba dòng. Không chọn 10 điểm — không ai sửa được 10 điểm cùng lúc.
@@ -430,7 +430,7 @@ Viết ba dòng. Không chọn 10 điểm — không ai sửa được 10 điể
 
 ---
 
-## Buổi 30.6 — Ôn chặng 5 và kiểm tra chuyển chặng
+## Phiên 30.6 — Ôn chặng 5 và kiểm tra chuyển chặng
 
 **Thời lượng:** 60 phút
 
@@ -438,7 +438,7 @@ Viết ba dòng. Không chọn 10 điểm — không ai sửa được 10 điể
 
 ### Phần 1 — Ôn nhanh (8 phút)
 
-Không nhìn tài liệu, làm **một** việc: viết ra 3 ưu tiên bạn chọn ở buổi 30.5.
+Không nhìn tài liệu, làm **một** việc: viết ra 3 ưu tiên bạn chọn ở phiên 30.5.
 
 ### Phần 2 — Kiểm tra chuyển giao (27 phút)
 
@@ -504,7 +504,7 @@ Sau đó lập **kế hoạch ôn** trong `so-on/ke-hoach-on-chang-5.md`:
 - Bảng tự đánh giá 4 kỹ năng có bằng chứng, có "chưa đánh giá" ở chỗ thiếu
 - Kế hoạch ôn có 3 ưu tiên, mỗi ưu tiên trỏ đến bài cụ thể và có cách kiểm
 
-**Không** chuyển chặng vì đã làm hết 6 buổi. Chuyển khi có bằng chứng ở Phần 2 và kế hoạch ôn dùng được.
+**Không** chuyển chặng vì đã làm hết 6 phiên. Chuyển khi có bằng chứng ở Phần 2 và kế hoạch ôn dùng được.
 
 Nếu không có bản ghi âm: ghi **chưa đánh giá** phần nói, và **không** đánh dấu qua chặng 5.
 
@@ -517,7 +517,7 @@ Nếu không có bản ghi âm: ghi **chưa đánh giá** phần nói, và **kh�
 ## Ghi chú cho mentor
 
 - **Đây là bài tích hợp, không phải bài học mới.** Không dạy thêm ngữ pháp. Nếu người học thiếu cấu trúc, ghi vào kế hoạch ôn thay vì dạy lại tại chỗ.
-- Mỗi buổi **một** tình huống. Không gộp 30.1 và 30.2 vào một buổi dù người học muốn — mục đích là thấy lỗ hổng dưới áp lực riêng từng loại.
+- Mỗi phiên **một** tình huống. Không gộp 30.1 và 30.2 vào một phiên dù người học muốn — mục đích là thấy lỗ hổng dưới áp lực riêng từng loại.
 - **Không soạn trước câu trả lời cho người học.** Nếu người học bí, cho 1–2 từ khóa, không cho câu hoàn chỉnh.
 - Lỗ hổng ghi được là **kết quả tốt**, không phải thất bại. Nói rõ điều này với người học.
 - Không chấm phát âm chi tiết nếu chỉ nghe được nội dung. Ghi rõ giới hạn.

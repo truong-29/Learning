@@ -1,12 +1,12 @@
 # Mô-đun 32 — Listening: thông tin, diễn đạt lại, distractor
 
-> Chặng 6 · Mô-đun 32 · 6 buổi
+> Chặng 6 · Mô-đun 32 · 6 phiên
 > Nguồn: S18 (IELTS Academic sample tasks — Listening); S10 (B2 listening) bổ sung
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Làm dạng điền thông tin có kiểm soát thời gian, đúng giới hạn từ
 2. Nhận ra khi đề **diễn đạt lại** ý trong audio bằng từ khác
@@ -19,7 +19,7 @@ Sau 6 buổi, bạn có thể:
 
 ## Kiến thức nền
 
-Buổi 31.1–31.2 đã cho bạn bảng cấu trúc và 6 nhóm dạng câu hỏi. Mô-đun này dùng đúng 6 nhóm đó.
+Phiên 31.1–31.2 đã cho bạn bảng cấu trúc và 6 nhóm dạng câu hỏi. Mô-đun này dùng đúng 6 nhóm đó.
 
 Ba điều cần nhớ trước khi bắt đầu:
 
@@ -49,13 +49,13 @@ Vì vậy trong mô-đun này:
 
 ## Cách học mô-đun này
 
-Mỗi buổi 45–55 phút. Nghe là phần bắt buộc; nếu không có audio, mỗi buổi có phương án thay thế riêng nhưng phải ghi `chưa đánh giá`.
+Mỗi phiên 45–55 phút. Nghe là phần bắt buộc; nếu không có audio, mỗi phiên có phương án thay thế riêng nhưng phải ghi `chưa đánh giá`.
 
 Nguyên tắc luyện: **làm bài trước, chữa sau, ghi lỗi ngay**. Đừng chữa bài rồi mới ghi lỗi từ trí nhớ.
 
 ---
 
-## Buổi 32.1 — Dạng điền thông tin có kiểm soát thời gian
+## Phiên 32.1 — Dạng điền thông tin có kiểm soát thời gian
 
 **Thời lượng:** 50 phút
 
@@ -88,7 +88,7 @@ Mở answer key của chính task đó trên S18. Chấm từng câu, ghi một 
 | `sai do distractor` | Chọn phương án bị sửa lại |
 | `sót` | Không nghe ra |
 
-Bốn nhãn này là nền của nhật ký lỗi ở buổi 32.5.
+Bốn nhãn này là nền của nhật ký lỗi ở phiên 32.5.
 
 ### Bước 4 — Nghe lại và chỉ ra chỗ sửa (15 phút)
 
@@ -111,13 +111,13 @@ Ghi vào `so-on/loi-nghe.md`: câu số mấy, từ sửa là gì, đáp án b�
 
 ### Nếu không phát được audio
 
-Ghi: *"Buổi 32.1 — không có audio, phần nghe **chưa đánh giá**."*
+Ghi: *"Phiên 32.1 — không có audio, phần nghe **chưa đánh giá**."*
 
 Phương án bù: nhờ người khác đọc to phần transcript, bạn điền vào chỗ trống khi nghe. Ghi rõ đây là bài đọc thay, không phải bài nghe đã chuẩn hóa. Không dùng kết quả này làm bằng chứng đánh giá Listening.
 
 ---
 
-## Buổi 32.2 — Diễn đạt lại (paraphrase)
+## Phiên 32.2 — Diễn đạt lại (paraphrase)
 
 **Thời lượng:** 50 phút
 
@@ -135,7 +135,7 @@ Ba kiểu diễn đạt lại hay gặp:
 
 ### Bước 2 — Tự tạo 10 cặp câu (25 phút)
 
-Đây là sản phẩm chính của buổi. Viết **10 cặp**, mỗi cặp hai câu tiếng Anh cùng nghĩa, khác từ hoặc khác cấu trúc.
+Đây là sản phẩm chính của phiên. Viết **10 cặp**, mỗi cặp hai câu tiếng Anh cùng nghĩa, khác từ hoặc khác cấu trúc.
 
 Ràng buộc:
 
@@ -176,7 +176,7 @@ Chưa nghe. Chỉ ghi dự đoán.
 
 ---
 
-## Buổi 32.3 — Distractor: thông tin nhiễu
+## Phiên 32.3 — Distractor: thông tin nhiễu
 
 **Thời lượng:** 55 phút
 
@@ -230,7 +230,7 @@ Nghe lại lần hai. Lần này **không** làm bài, chỉ giơ tay (hoặc đ
 
 ---
 
-## Buổi 32.4 — Giới hạn từ khi trả lời
+## Phiên 32.4 — Giới hạn từ khi trả lời
 
 **Thời lượng:** 45 phút
 
@@ -281,7 +281,7 @@ Ghi lại: rút gọn có làm **mất nghĩa** không? Nếu mất nghĩa, đó
 
 ---
 
-## Buổi 32.5 — Nhật ký lỗi nghe
+## Phiên 32.5 — Nhật ký lỗi nghe
 
 **Thời lượng:** 45 phút
 
@@ -342,13 +342,13 @@ Một việc, không ba việc.
 - Kết luận chỉ một loại lỗi chính
 - Hành động sửa làm được trong 10 phút, không phải "nghe nhiều hơn"
 
-### Giới hạn của buổi này
+### Giới hạn của phiên này
 
 Nhật ký lỗi dựa trên **bài đã làm**, nên chỉ nói về các bài đó. Không suy ra "tôi nghe ở mức band X". Ba bài là quá ít để kết luận về năng lực chung; đây là dữ liệu để chọn việc ôn, không phải bản đánh giá.
 
 ---
 
-## Buổi 32.6 — Ôn và kiểm tra
+## Phiên 32.6 — Ôn và kiểm tra
 
 **Thời lượng:** 55 phút
 
@@ -378,9 +378,9 @@ Ghi vào sổ: tên task, dạng bài, số câu đúng / tổng, thời gian.
 
 ### Bước 3 — Ghi nhật ký ngay (15 phút)
 
-Chấm bài. Ghi ngay vào `so-on/loi-nghe.md` theo bảng của buổi 32.5, dùng đúng sáu nhãn.
+Chấm bài. Ghi ngay vào `so-on/loi-nghe.md` theo bảng của phiên 32.5, dùng đúng sáu nhãn.
 
-Rồi trả lời một câu: loại lỗi chính có **giống** nhận định ở buổi 32.5 không?
+Rồi trả lời một câu: loại lỗi chính có **giống** nhận định ở phiên 32.5 không?
 
 - Giống → hành động sửa đang đúng hướng, tiếp tục
 - Khác → ghi lại loại mới, đổi hành động sửa
@@ -419,13 +419,13 @@ Ghi vào `so-danh-gia/module-32.md`:
 - 10 cặp paraphrase không đổi nghĩa
 - Không câu nào trong bài nộp cuối vượt giới hạn từ
 
-Nếu không có audio suốt mô-đun: ghi `Listening chưa đánh giá`, hoàn thành phần 32.2 và 32.4 lý thuyết, và bố trí buổi bù có audio trước khi coi mô-đun là xong.
+Nếu không có audio suốt mô-đun: ghi `Listening chưa đánh giá`, hoàn thành phần 32.2 và 32.4 lý thuyết, và bố trí phiên bù có audio trước khi coi mô-đun là xong.
 
 ---
 
 ## Ghi chú cho mentor
 
-### Giới hạn đánh giá — phải nêu mỗi buổi
+### Giới hạn đánh giá — phải nêu mỗi phiên
 
 - **Điểm AI là ước lượng.** Số câu đúng là dữ kiện; mọi nhận xét về "mức độ nghe" là suy luận có căn cứ, không phải band.
 - **Mỗi nhận xét phải có phần không đánh giá được.** Ví dụ: không đánh giá được khả năng nghe trong môi trường có tạp âm, không đánh giá được vì bản ghi âm không rõ, hoặc không đủ bài để nói về một dạng cụ thể.
@@ -441,7 +441,7 @@ Nếu không có audio suốt mô-đun: ghi `Listening chưa đánh giá`, hoàn
 
 - Mỗi lượt một yêu cầu. Khi chữa bài, chữa **một** câu rồi hỏi người học tự tìm câu tiếp.
 - Không đưa đáp án trước khi người học đã thử. Nếu họ yêu cầu lời giải, mở `dap-an/` hoặc answer key của nguồn.
-- Buổi 32.2 (paraphrase) là buổi viết, không phải nghe. Nếu người học mệt phần nghe, đổi thứ tự hai buổi được, nhưng ghi rõ trong sổ.
+- Phiên 32.2 (paraphrase) là phiên viết, không phải nghe. Nếu người học mệt phần nghe, đổi thứ tự hai phiên được, nhưng ghi rõ trong sổ.
 
 ### Khi thiếu điều kiện
 

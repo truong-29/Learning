@@ -1,13 +1,13 @@
 # Mô-đun 03 — Số, giờ, ngày, lịch, hỏi lại
 
-> Chặng 1 · Mô-đun 03 · 6 buổi
+> Chặng 1 · Mô-đun 03 · 6 phiên
 > Nguồn: D03, D06
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link D03 và D06 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
-> Cách dùng nguồn: D06 dùng ở buổi 03.4 (at/in/on thời gian); D03 dùng ở buổi 03.5 (hỏi lại khi không hiểu).
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · link D03 và D06 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
+> Cách dùng nguồn: D06 dùng ở phiên 03.4 (at/in/on thời gian); D03 dùng ở phiên 03.5 (hỏi lại khi không hiểu).
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Đọc số từ 1 đến 100 và đọc số điện thoại
 2. Nói giờ theo bốn cách: o'clock, half past, quarter past, quarter to
@@ -21,19 +21,19 @@ Sau 6 buổi, bạn có thể:
 
 Cần mô-đun 02: hỏi đáp được bằng am/is/are, biết đảo be để hỏi.
 
-Mô-đun này dùng lại câu hỏi "Where...?" ở buổi 02.4 cho phần hỏi địa điểm họp.
+Mô-đun này dùng lại câu hỏi "Where...?" ở phiên 02.4 cho phần hỏi địa điểm họp.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút.
+Mỗi phiên 30–40 phút.
 
-Buổi này **nặng phần nghe và nói** hơn mô-đun 02. Nếu không ghi âm được, vẫn làm phần viết, nhưng ghi rõ phần nói chưa đánh giá.
+Phiên này **nặng phần nghe và nói** hơn mô-đun 02. Nếu không ghi âm được, vẫn làm phần viết, nhưng ghi rõ phần nói chưa đánh giá.
 
 Số và giờ cần đọc **thành tiếng**, không chỉ viết ra giấy. Viết đúng mà đọc sai thì trong cuộc họp thật vẫn hỏng.
 
 ---
 
-## Buổi 03.1 — Số 1–100 và số điện thoại
+## Phiên 03.1 — Số 1–100 và số điện thoại
 
 **Thời lượng:** 35 phút
 
@@ -123,11 +123,11 @@ Khi đọc, ngắt theo nhóm 3–4 số, giống như người ta đọc cho ng
 
 ### Nếu không ghi âm được
 
-Ghi vào `so-on/loi-lap-lai.md`: "Buổi 03.1 — chưa có ghi âm, phần đọc số chưa đánh giá." Phần nhận diện cặp 13/30 vẫn cần người khác đọc để kiểm.
+Ghi vào `so-on/loi-lap-lai.md`: "Phiên 03.1 — chưa có ghi âm, phần đọc số chưa đánh giá." Phần nhận diện cặp 13/30 vẫn cần người khác đọc để kiểm.
 
 ---
 
-## Buổi 03.2 — Giờ: o'clock, half past, quarter to
+## Phiên 03.2 — Giờ: o'clock, half past, quarter to
 
 **Thời lượng:** 35 phút
 
@@ -203,7 +203,7 @@ Nếu bạn nói "quarter to nine" cho 8:45 và người nghe ghi 9:45 — đó 
 
 ---
 
-## Buổi 03.3 — Ngày, tháng, thứ
+## Phiên 03.3 — Ngày, tháng, thứ
 
 **Thời lượng:** 35 phút
 
@@ -266,7 +266,7 @@ My birthday is on 12 August.
 Our team meeting is on Thursday, 8 January.
 ```
 
-**Chưa học:** giới từ "on" ở đây là nội dung buổi 03.4 ngay sau. Ở buổi này cứ dùng như cụm cố định, chưa chấm.
+**Chưa học:** giới từ "on" ở đây là nội dung phiên 03.4 ngay sau. Ở phiên này cứ dùng như cụm cố định, chưa chấm.
 
 ### Bước 4 — Nghe và ghi ngày (5 phút)
 
@@ -288,7 +288,7 @@ Nếu không có người đọc, tự đọc 4 ngày bất kỳ vào bản ghi 
 
 ---
 
-## Buổi 03.4 — Giới từ thời gian: at / in / on
+## Phiên 03.4 — Giới từ thời gian: at / in / on
 
 **Thời lượng:** 35 phút
 
@@ -368,7 +368,7 @@ Ghi lại số câu đúng. Nếu trang không tải được bài tập, bỏ q
 
 ---
 
-## Buổi 03.5 — Xin nhắc lại: Sorry? Can you repeat?
+## Phiên 03.5 — Xin nhắc lại: Sorry? Can you repeat?
 
 **Thời lượng:** 30 phút
 
@@ -430,11 +430,11 @@ Ghi âm, bạn đóng cả hai vai. Đây là bài luyện nói, cần phát ng�
 
 ### Nếu không ghi âm được
 
-Ghi "Buổi 03.5 — phần nói chưa đánh giá". Phần viết 4 lượt vẫn nhận xét được về cấu trúc.
+Ghi "Phiên 03.5 — phần nói chưa đánh giá". Phần viết 4 lượt vẫn nhận xét được về cấu trúc.
 
 ---
 
-## Buổi 03.6 — Ôn và kiểm tra chuyển giao
+## Phiên 03.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 
@@ -473,7 +473,7 @@ Rồi so với đoạn trên. Đếm số thông tin đúng.
 
 **Nếu không có người đọc:** tự đọc đoạn trên thành bản ghi âm, để **sang hôm sau** nghe một lần rồi ghi. Không đọc lại đoạn chữ trong lúc nghe.
 
-**Sau khi ghi xong**, làm thêm một việc: viết **hai câu hỏi lại** cho phần bạn không chắc, dùng hai cách khác nhau ở buổi 03.5.
+**Sau khi ghi xong**, làm thêm một việc: viết **hai câu hỏi lại** cho phần bạn không chắc, dùng hai cách khác nhau ở phiên 03.5.
 
 ### Phần 3 — Tự đánh giá (10 phút)
 
@@ -513,13 +513,13 @@ Yêu cầu: vẫn đúng **3/4 thông tin** khi chỉ nghe một lần. Đây m�
 - Chủ động dùng được ít nhất 2 cách hỏi lại
 - Chọn đúng at/in/on ở 8/10 câu
 
-Nếu không có audio hoặc người đọc, ghi rõ phần nghe **chưa đánh giá** và bố trí buổi bổ sung. Không đánh dấu đã qua phần nghe.
+Nếu không có audio hoặc người đọc, ghi rõ phần nghe **chưa đánh giá** và bố trí phiên bổ sung. Không đánh dấu đã qua phần nghe.
 
 ---
 
 ## Ghi chú cho mentor
 
-- **Buổi 03.6 cần người đọc hoặc bản ghi âm.** Nếu không có, đừng chấm phần nghe — chỉ chấm phần hỏi lại và phần viết.
+- **Phiên 03.6 cần người đọc hoặc bản ghi âm.** Nếu không có, đừng chấm phần nghe — chỉ chấm phần hỏi lại và phần viết.
 - **Sửa lỗi làm sai nghĩa trước.** Nói "quarter to nine" cho 8:45 là lỗi nghiêm trọng hơn nhiều so với việc đọc sai trọng âm "thirteen". Ưu tiên sửa giờ và ngày trước.
 - **Không chấm phát âm số khi chỉ có transcript.** Nếu người học chỉ viết ra giấy, chỉ nhận xét cách viết, không nhận xét âm.
 - Nếu người học đã vững số và giờ: rút ngắn 03.1–03.2, dành thời gian cho 03.4 và 03.6.

@@ -1,12 +1,12 @@
 # Mô-đun 33 — Academic Reading: dạng câu hỏi, dẫn chứng, thời gian
 
-> Chặng 6 · Mô-đun 33 · 6 buổi
+> Chặng 6 · Mô-đun 33 · 6 phiên
 > Nguồn: S18 (IELTS Academic sample tasks — Academic Reading); S11 (B2 reading) và S16 (C1 reading) bổ sung
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Làm dạng True/False/Not Given mà không dựa vào hiểu biết ngoài bài
 2. Làm dạng Matching headings, phân biệt ý chính của đoạn với chi tiết
@@ -19,7 +19,7 @@ Sau 6 buổi, bạn có thể:
 
 ## Kiến thức nền
 
-Buổi 31.3 đã cho bạn 8 dạng câu hỏi. Mô-đun này đi vào ba dạng khó nhất và một kỹ năng chung.
+Phiên 31.3 đã cho bạn 8 dạng câu hỏi. Mô-đun này đi vào ba dạng khó nhất và một kỹ năng chung.
 
 Ba điều cần nhớ:
 
@@ -44,13 +44,13 @@ Trong mô-đun này: ghi **số câu đúng / tổng**, không quy đổi band k
 
 ## Cách học mô-đun này
 
-Mỗi buổi 50–60 phút, riêng buổi 33.5 là 60 phút làm bài liền. Chuẩn bị: bút chì hoặc bút highlight, giấy ghi dẫn chứng.
+Mỗi phiên 50–60 phút, riêng phiên 33.5 là 60 phút làm bài liền. Chuẩn bị: bút chì hoặc bút highlight, giấy ghi dẫn chứng.
 
 Nguyên tắc luyện: **đọc câu hỏi trước, đọc bài sau, gạch dẫn chứng khi đọc**. Không đọc hết bài rồi mới xem câu hỏi — sẽ hết thời gian.
 
 ---
 
-## Buổi 33.1 — True / False / Not Given
+## Phiên 33.1 — True / False / Not Given
 
 **Thời lượng:** 55 phút
 
@@ -114,7 +114,7 @@ Nếu bạn không nhớ đã tìm ở đâu, nghĩa là bạn đoán. Ghi `đo�
 
 ---
 
-## Buổi 33.2 — Matching headings
+## Phiên 33.2 — Matching headings
 
 **Thời lượng:** 55 phút
 
@@ -176,7 +176,7 @@ Ghi vào `so-on/loi-doc.md` theo bảng:
 
 ---
 
-## Buổi 33.3 — Matching information
+## Phiên 33.3 — Matching information
 
 **Thời lượng:** 50 phút
 
@@ -197,7 +197,7 @@ Chọn sample task `Matching Information` trên S18. Bấm giờ 20 phút.
 Quy trình cho mỗi câu:
 
 1. Gạch từ khóa **khái niệm**, không gạch từ chung chung
-2. Nghĩ một từ đồng nghĩa có thể xuất hiện trong bài (dùng kỹ năng của buổi 32.2)
+2. Nghĩ một từ đồng nghĩa có thể xuất hiện trong bài (dùng kỹ năng của phiên 32.2)
 3. Quét nhanh các đoạn tìm từ đó hoặc từ đồng nghĩa
 4. Khi tìm thấy, đọc cả câu, ghi số dòng
 5. Chọn chữ cái của đoạn
@@ -237,13 +237,13 @@ Chấm bằng answer key. Ghi vào `so-on/loi-doc.md`:
 
 ---
 
-## Buổi 33.4 — Đối chiếu dẫn chứng thay vì đoán từ khóa
+## Phiên 33.4 — Đối chiếu dẫn chứng thay vì đoán từ khóa
 
 **Thời lượng:** 55 phút
 
 ### Bước 1 — Thí nghiệm nhỏ (10 phút)
 
-Đây là buổi quan trọng nhất của mô-đun. Làm đúng, không bỏ qua.
+Đây là phiên quan trọng nhất của mô-đun. Làm đúng, không bỏ qua.
 
 Lấy một đoạn bất kỳ trong bài đọc đã dùng (khoảng 8–10 dòng). Chọn 3 từ **nội dung** trong đoạn (danh từ, động từ, tính từ — không chọn `the`, `is`, `of`).
 
@@ -255,7 +255,7 @@ Kết luận cần tự rút ra: từ khóa trùng không bảo đảm đáp án
 
 Chọn một sample task Reading **chưa làm** trên S18. Có thể là dạng bất kỳ.
 
-Luật của buổi này, không thương lượng:
+Luật của phiên này, không thương lượng:
 
 - Mỗi câu trả lời phải có **số dòng** hoặc **trích 3–5 từ**
 - Không có dẫn chứng thì **không được ghi đáp án** — ghi `?`
@@ -263,7 +263,7 @@ Luật của buổi này, không thương lượng:
 
 ### Bước 3 — Kiểm chứng dẫn chứng (15 phút)
 
-Đây là bước khác biệt so với mọi buổi trước. Không chấm đáp án ngay. Làm hai việc:
+Đây là bước khác biệt so với mọi phiên trước. Không chấm đáp án ngay. Làm hai việc:
 
 1. Với mỗi dẫn chứng đã ghi, đọc lại câu đó trong bài và tự hỏi: *câu này có thật sự nói điều tôi kết luận không?*
 2. Đánh dấu ba loại: `dẫn chứng chắc` / `dẫn chứng yếu` / `không có dẫn chứng`
@@ -298,7 +298,7 @@ Lập bảng:
 
 ---
 
-## Buổi 33.5 — Quản lý thời gian 60 phút cho 3 bài
+## Phiên 33.5 — Quản lý thời gian 60 phút cho 3 bài
 
 **Thời lượng:** 65 phút
 
@@ -315,7 +315,7 @@ Một kế hoạch mẫu để tham khảo, không phải để chép:
 | Bài 3 | 18 | Khó nhất, nhưng vẫn phải làm |
 | Dự phòng | 5 | Chuyển đáp án, kiểm chính tả |
 
-Tự điều chỉnh theo kinh nghiệm của bạn ở bốn buổi trước. Ghi lý do cho từng con số.
+Tự điều chỉnh theo kinh nghiệm của bạn ở bốn phiên trước. Ghi lý do cho từng con số.
 
 ### Bước 2 — Làm bài liền 60 phút (60 phút)
 
@@ -361,13 +361,13 @@ Nếu đủ 40 câu và muốn ước lượng band: ghi "ước lượng theo b
 
 ### Nếu không có bộ đề đủ 3 bài
 
-Ghi: *"Buổi 33.5 — không có bộ đề 3 bài chưa làm, phần quản lý thời gian **chưa đánh giá**."*
+Ghi: *"Phiên 33.5 — không có bộ đề 3 bài chưa làm, phần quản lý thời gian **chưa đánh giá**."*
 
 Vẫn làm phần Bước 1 (lập kế hoạch) và Bước 3 (đối chiếu với một sample task), nhưng ghi rõ đây là luyện một phần, không phải bài quản lý thời gian đầy đủ.
 
 ---
 
-## Buổi 33.6 — Ôn và kiểm tra
+## Phiên 33.6 — Ôn và kiểm tra
 
 **Thời lượng:** 60 phút
 
@@ -429,7 +429,7 @@ Dựa vào bảng lỗi trong `so-on/loi-doc.md`, chọn **một** dạng để 
 
 ### Điều kiện qua mô-đun 33
 
-- Ít nhất 5 bài đọc mới qua các buổi
+- Ít nhất 5 bài đọc mới qua các phiên
 - Bài cuối có dẫn chứng cho mọi câu
 - `so-on/loi-doc.md` có ít nhất 3 loại lỗi được gọi tên
 - Có kế hoạch thời gian bằng văn bản (dù chưa có bộ đề đủ 3 bài)
@@ -438,7 +438,7 @@ Dựa vào bảng lỗi trong `so-on/loi-doc.md`, chọn **một** dạng để 
 
 ## Ghi chú cho mentor
 
-### Giới hạn đánh giá — phải nêu mỗi buổi
+### Giới hạn đánh giá — phải nêu mỗi phiên
 
 - **Điểm AI là ước lượng.** Số câu đúng là dữ kiện; nhận xét về "khả năng đọc" là suy luận. Không gọi là band.
 - **Mỗi nhận xét phải có phần không đánh giá được.** Ví dụ: không đánh giá được tốc độ đọc thật vì bài sample ngắn, hoặc không đánh giá được vì mới có một dạng bài.
@@ -454,8 +454,8 @@ Dựa vào bảng lỗi trong `so-on/loi-doc.md`, chọn **một** dạng để 
 
 - Mỗi lượt một yêu cầu. Khi chữa, chữa **một** câu: hỏi người học chỉ dẫn chứng trước, rồi mới nói đúng/sai.
 - Không đưa đáp án trước khi người học đã ghi dẫn chứng. Đưa sớm là phá kỹ năng chính của mô-đun.
-- Buổi 33.4 là buổi bản lề. Nếu người học bỏ qua bước tự kiểm dẫn chứng, mô-đun mất giá trị.
-- Buổi 33.5 dài. Nếu không xếp được 60 phút liền, ghi rõ là làm hai lần và **không** gọi là bài quản lý thời gian.
+- Phiên 33.4 là phiên bản lề. Nếu người học bỏ qua bước tự kiểm dẫn chứng, mô-đun mất giá trị.
+- Phiên 33.5 dài. Nếu không xếp được 60 phút liền, ghi rõ là làm hai lần và **không** gọi là bài quản lý thời gian.
 
 ### Khi thiếu điều kiện
 

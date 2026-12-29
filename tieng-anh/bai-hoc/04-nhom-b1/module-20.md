@@ -1,12 +1,12 @@
 # Mô-đun 20 — Trở ngại, nguyên nhân, kế hoạch, ước lượng
 
-> Chặng 4 · Mô-đun 20 · 6 buổi
-> Nguồn: S07 (freeCodeCamp — B1 English for Developers, B1 do nguồn công bố) · S08 là nguồn chặng 4, chỉ dùng thêm cho buổi 20.5 khi cần mẫu câu email
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Chặng 4 · Mô-đun 20 · 6 phiên
+> Nguồn: S07 (freeCodeCamp — B1 English for Developers, B1 do nguồn công bố) · S08 là nguồn chặng 4, chỉ dùng thêm cho phiên 20.5 khi cần mẫu câu email
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Gọi tên đúng một trở ngại trong công việc bằng từ chính xác (blocked, delayed, at risk)
 2. Nêu nguyên nhân bằng **because** và **due to**, phân biệt hai cách dùng
@@ -24,9 +24,9 @@ Sau 6 buổi, bạn có thể:
 
 ## Cách học mô-đun này
 
-Mỗi buổi 40 phút.
+Mỗi phiên 40 phút.
 
-- Mở đầu mỗi buổi bằng 5 phút ôn chủ động, không nhìn tài liệu.
+- Mở đầu mỗi phiên bằng 5 phút ôn chủ động, không nhìn tài liệu.
 - Mỗi lượt chỉ trả lời **một** câu hỏi của mentor.
 - Từ vựng học theo cụm dùng được trong câu, không học danh sách rời.
 - Bài viết làm trên giấy hoặc file riêng, không sửa trong trang này.
@@ -34,7 +34,7 @@ Mỗi buổi 40 phút.
 
 ---
 
-## Buổi 20.1 — Từ chỉ trở ngại
+## Phiên 20.1 — Từ chỉ trở ngại
 
 **Thời lượng:** 40 phút
 
@@ -89,7 +89,7 @@ Chọn 3 câu quan trọng nhất, nói lại không nhìn giấy. Ghi âm.
 
 ---
 
-## Buổi 20.2 — Nêu nguyên nhân: because và due to
+## Phiên 20.2 — Nêu nguyên nhân: because và due to
 
 **Thời lượng:** 40 phút
 
@@ -148,7 +148,7 @@ Mentor nêu một trở ngại mới (ví dụ: "The staging server is down"). B
 
 ---
 
-## Buổi 20.3 — Nêu kế hoạch khắc phục
+## Phiên 20.3 — Nêu kế hoạch khắc phục
 
 **Thời lượng:** 40 phút
 
@@ -198,7 +198,7 @@ Nói 5 câu thành một đoạn liền, không nhìn giấy. Ghi âm.
 
 ---
 
-## Buổi 20.4 — Ước lượng thời gian
+## Phiên 20.4 — Ước lượng thời gian
 
 **Thời lượng:** 40 phút
 
@@ -249,7 +249,7 @@ Mentor hỏi: "How long will the fix take?" Bạn trả lời bằng lời, có 
 
 ---
 
-## Buổi 20.5 — Viết cập nhật có trở ngại
+## Phiên 20.5 — Viết cập nhật có trở ngại
 
 **Thời lượng:** 45 phút
 
@@ -276,7 +276,7 @@ Dùng S08 (English for emails) phần bố cục và cách mở/kết thư nếu
 Viết bản cập nhật 8 dòng về công việc **thật** của bạn tuần này. Điều kiện:
 
 - Đủ 5 phần trên.
-- Có ít nhất 1 từ chỉ trở ngại từ buổi 20.1.
+- Có ít nhất 1 từ chỉ trở ngại từ phiên 20.1.
 - Có ít nhất 1 câu nguyên nhân và 1 câu ước lượng.
 - Có 1 câu nói rõ **cần ai giúp việc gì**. Không viết "please help" chung chung.
 - Không dùng từ chuyên môn mà người ngoài nhóm không hiểu, trừ khi đã giải thích trong câu.
@@ -303,7 +303,7 @@ Viết lại cùng nội dung cho **người ngoài nhóm** (ví dụ quản lý
 
 ---
 
-## Buổi 20.6 — Ôn và kiểm tra chuyển giao
+## Phiên 20.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 45 phút
 

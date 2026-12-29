@@ -1,12 +1,12 @@
 # Mô-đun 13 — Vai trò, nhóm và dự án hiện tại
 
-> Chặng 3 · Mô-đun 13 · 6 buổi
+> Chặng 3 · Mô-đun 13 · 6 phiên
 > Nguồn: S06
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Gọi tên 10 vai trò phổ biến trong nhóm làm phần mềm bằng tiếng Anh
 2. Mô tả sản phẩm hoặc dự án bạn đang làm trong 5 câu
@@ -24,21 +24,21 @@ Mô-đun này dựa trên:
 - **Mô-đun 05** — hiện tại đơn, ngôi thứ ba thêm **-s**
 - **Mô-đun 12** — giới thiệu bản thân trong môi trường mới
 
-Nếu bạn chưa chắc phần ngôi thứ ba (*he works*, *she tests*), ôn lại 05.1 trước khi vào buổi 13.2.
+Nếu bạn chưa chắc phần ngôi thứ ba (*he works*, *she tests*), ôn lại 05.1 trước khi vào phiên 13.2.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Làm theo thứ tự.
+Mỗi phiên 30–40 phút. Làm theo thứ tự.
 
 **Về nguồn S06:** mở [freeCodeCamp — A2 English for Developers](https://www.freecodecamp.org/learn/a2-english-for-developers) và chọn các hội thoại nói về giới thiệu công việc, thành viên nhóm, mô tả dự án. Trang ứng dụng tải nội dung động nên tài liệu này **không** ghi URL từng task; bạn tự chọn đúng bài khi mở. Xem ghi chú trong `NGUON-TAI-LIEU.md`.
 
-**Nguyên tắc quan trọng:** mô-đun này đánh giá **tiếng Anh**, không đánh giá kiến thức lập trình. Nếu bạn không được phép kể chi tiết dự án thật, dùng tình huống mô phỏng ở buổi 13.2 — vẫn đủ để đo ngôn ngữ.
+**Nguyên tắc quan trọng:** mô-đun này đánh giá **tiếng Anh**, không đánh giá kiến thức lập trình. Nếu bạn không được phép kể chi tiết dự án thật, dùng tình huống mô phỏng ở phiên 13.2 — vẫn đủ để đo ngôn ngữ.
 
 **Từ vựng dùng xuyên mô-đun:** *product, project, sprint, task, ticket, repo, deploy, code review*.
 
 ---
 
-## Buổi 13.1 — Mười hai vai trò trong nhóm làm phần mềm
+## Phiên 13.1 — Mười hai vai trò trong nhóm làm phần mềm
 
 **Thời lượng:** 35 phút
 
@@ -95,7 +95,7 @@ Chọn **một** vai trò không có trong bảng trên (ví dụ *data engineer
 
 ---
 
-## Buổi 13.2 — Mô tả sản phẩm hoặc dự án đang làm
+## Phiên 13.2 — Mô tả sản phẩm hoặc dự án đang làm
 
 **Thời lượng:** 40 phút
 
@@ -151,7 +151,7 @@ Viết vào `bai-luyen/13-du-an.md`. Không tra từ điển ở bước này �
 
 ---
 
-## Buổi 13.3 — Cấu trúc nhóm: team, squad, chapter
+## Phiên 13.3 — Cấu trúc nhóm: team, squad, chapter
 
 **Thời lượng:** 35 phút
 
@@ -201,11 +201,11 @@ Viết vào `bai-luyen/13-nhom.md`, kèm ảnh chụp hoặc mô tả sơ đồ 
 
 ---
 
-## Buổi 13.4 — Giới thiệu vai trò của mình
+## Phiên 13.4 — Giới thiệu vai trò của mình
 
 **Thời lượng:** 40 phút
 
-> **Cần audio:** buổi này bắt buộc có bản ghi âm để nhận xét phần nói. Nếu không ghi âm được, ghi vào `so-on/loi-lap-lai.md`: "Buổi 13.4 — chưa có ghi âm, phần nói chưa đánh giá."
+> **Cần audio:** phiên này bắt buộc có bản ghi âm để nhận xét phần nói. Nếu không ghi âm được, ghi vào `so-on/loi-lap-lai.md`: "Phiên 13.4 — chưa có ghi âm, phần nói chưa đánh giá."
 
 ### Bước 1 — Sáu ý cần có (10 phút)
 
@@ -222,7 +222,7 @@ Một đoạn giới thiệu vai trò đủ ý thường có 6 phần:
 
 Viết 6 câu, mỗi câu ứng với một ý ở Bước 1. Viết vào `bai-luyen/13-gioi-thieu.md`.
 
-Không chép lại câu mẫu ở các buổi trước — viết câu của bạn.
+Không chép lại câu mẫu ở các phiên trước — viết câu của bạn.
 
 ### Bước 3 — Nói và ghi âm (15 phút)
 
@@ -248,7 +248,7 @@ Giới thiệu vai trò của một **đồng nghiệp giả định** trong 6 c
 
 ---
 
-## Buổi 13.5 — Hỏi về vai trò của người khác
+## Phiên 13.5 — Hỏi về vai trò của người khác
 
 **Thời lượng:** 35 phút
 
@@ -290,7 +290,7 @@ Viết vào `bai-luyen/13-hoi-vai-tro.md`.
 
 ---
 
-## Buổi 13.6 — Ôn và kiểm tra chuyển giao
+## Phiên 13.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 

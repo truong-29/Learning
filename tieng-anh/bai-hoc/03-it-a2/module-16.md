@@ -1,12 +1,12 @@
 # Mô-đun 16 — Mô tả lỗi, kết quả mong đợi và thực tế
 
-> Chặng 3 · Mô-đun 16 · 6 buổi
+> Chặng 3 · Mô-đun 16 · 6 phiên
 > Nguồn: S06; **mẫu báo lỗi và đề bài tự soạn** (xem ghi chú nguồn bên dưới)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Dùng đúng 12 từ chỉ lỗi: *bug, error, crash, fail, expected, actual*…
 2. Mô tả hiện tượng lỗi trong 5 câu rõ ràng
@@ -37,11 +37,11 @@ Mô-đun này dựa trên:
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Làm theo thứ tự. Đừng bỏ buổi 16.5 — đó là buổi ráp toàn bộ.
+Mỗi phiên 30–40 phút. Làm theo thứ tự. Đừng bỏ phiên 16.5 — đó là phiên ráp toàn bộ.
 
 ---
 
-## Buổi 16.1 — Mười hai từ chỉ lỗi
+## Phiên 16.1 — Mười hai từ chỉ lỗi
 
 **Thời lượng:** 35 phút
 
@@ -109,7 +109,7 @@ Viết 3 câu **mới** dùng 3 từ **chưa dùng** trong 12 câu trên, nói v
 
 ---
 
-## Buổi 16.2 — Mô tả hiện tượng lỗi
+## Phiên 16.2 — Mô tả hiện tượng lỗi
 
 **Thời lượng:** 35 phút
 
@@ -168,7 +168,7 @@ Mô tả một lỗi **bạn từng gặp khi dùng phần mềm** (không phả
 
 ---
 
-## Buổi 16.3 — Mong đợi và thực tế
+## Phiên 16.3 — Mong đợi và thực tế
 
 **Thời lượng:** 35 phút
 
@@ -216,7 +216,7 @@ Chọn 1 trong 5 cặp, viết lại thành **một đoạn hai câu liền** kh
 
 ---
 
-## Buổi 16.4 — Bốn bước tái hiện
+## Phiên 16.4 — Bốn bước tái hiện
 
 **Thời lượng:** 40 phút
 
@@ -273,7 +273,7 @@ Viết 4 bước tái hiện cho tình huống **còn lại** trong ba tình hu�
 
 ---
 
-## Buổi 16.5 — Viết báo lỗi hoàn chỉnh
+## Phiên 16.5 — Viết báo lỗi hoàn chỉnh
 
 **Thời lượng:** 40 phút
 
@@ -370,7 +370,7 @@ Chọn **một** tình huống:
 
 ---
 
-## Buổi 16.6 — Ôn và kiểm tra chuyển giao
+## Phiên 16.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 
@@ -385,7 +385,7 @@ Không nhìn tài liệu:
 
 ### Phần 2 — Kiểm tra chuyển giao (25 phút)
 
-**Tình huống mới — chưa luyện ở buổi nào:**
+**Tình huống mới — chưa luyện ở phiên nào:**
 
 > Trên trang quản lý task, khi một task được gán cho hai người, tên người thứ hai không hiện. Tên chỉ hiện sau khi tải lại trang. Lỗi xảy ra mọi lần. Bạn gặp trên Chrome, tài khoản PM.
 

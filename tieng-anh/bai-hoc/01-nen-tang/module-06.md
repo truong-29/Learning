@@ -1,13 +1,13 @@
 # Mô-đun 06 — Vị trí, nhu cầu, yêu cầu ngắn, tổng hợp
 
-> Chặng 1 · Mô-đun 06 · 6 buổi
+> Chặng 1 · Mô-đun 06 · 6 phiên
 > Nguồn: S01, D02, D03
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link D02 và D03 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
-> Cách dùng nguồn: D02 dùng ở buổi 06.5 (mẫu hỏi tên, bộ phận); D03 dùng ở buổi 06.4 (hỏi lại, xác nhận); S01 là nguồn nền chung của chặng, không có bài riêng ở mô-đun này.
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · link D02 và D03 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
+> Cách dùng nguồn: D02 dùng ở phiên 06.5 (mẫu hỏi tên, bộ phận); D03 dùng ở phiên 06.4 (hỏi lại, xác nhận); S01 là nguồn nền chung của chặng, không có bài riêng ở mô-đun này.
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Mô tả vị trí đồ vật bằng in / on / at / next to / under
 2. Mô tả một căn phòng bằng there is / there are
@@ -25,7 +25,7 @@ Sau 6 buổi, bạn có thể:
 
 Cần toàn bộ mô-đun 01–05. Đây là mô-đun tổng hợp, dùng lại gần như mọi thứ đã học:
 
-| Buổi | Dùng lại từ |
+| Phiên | Dùng lại từ |
 |---|---|
 | 06.1 | mô-đun 04 (mạo từ, this/that) |
 | 06.2 | mô-đun 04 (số nhiều), mô-đun 02 (be) |
@@ -35,7 +35,7 @@ Cần toàn bộ mô-đun 01–05. Đây là mô-đun tổng hợp, dùng lại 
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút.
+Mỗi phiên 30–40 phút.
 
 Mô-đun này **không dạy ngữ pháp mới nhiều**. Trọng tâm là **ghép** những gì đã học thành hội thoại hoàn chỉnh. Vì vậy phần đóng vai quan trọng hơn phần viết.
 
@@ -43,7 +43,7 @@ Mô-đun này **không dạy ngữ pháp mới nhiều**. Trọng tâm là **gh�
 
 ---
 
-## Buổi 06.1 — Giới từ nơi chốn: in / on / at / next to
+## Phiên 06.1 — Giới từ nơi chốn: in / on / at / next to
 
 **Thời lượng:** 30 phút
 
@@ -69,7 +69,7 @@ Mô-đun này **không dạy ngữ pháp mới nhiều**. Trọng tâm là **gh�
 | **between** | ở giữa (hai vật) | The charger is **between** the laptop and the phone. |
 | **on the left / on the right** | bên trái / bên phải | The meeting room is **on the left**. |
 
-Ba cụm này xuất hiện rất nhiều khi người ta chỉ đường trong tòa nhà, nên cần cho buổi 06.4.
+Ba cụm này xuất hiện rất nhiều khi người ta chỉ đường trong tòa nhà, nên cần cho phiên 06.4.
 
 ### Bước 3 — Mô tả vị trí 5 vật (12 phút)
 
@@ -106,7 +106,7 @@ Nếu bạn nói "on the desk" mà vật đang ở dưới bàn, câu đó sai n
 
 ---
 
-## Buổi 06.2 — there is / there are
+## Phiên 06.2 — there is / there are
 
 **Thời lượng:** 35 phút
 
@@ -150,7 +150,7 @@ Mô tả **phòng làm việc thật** của bạn bằng 6 câu. Yêu cầu:
 - ít nhất **3 câu** dùng **There are** (số nhiều)
 - ít nhất **2 câu** dùng **There is**
 - trong 6 câu đó, ít nhất **1 câu** ở dạng phủ định (There isn't / There aren't)
-- mỗi câu có ít nhất một giới từ nơi chốn (từ buổi 06.1)
+- mỗi câu có ít nhất một giới từ nơi chốn (từ phiên 06.1)
 
 Mẫu:
 
@@ -192,7 +192,7 @@ Ghi âm, bạn đóng cả hai vai.
 
 ---
 
-## Buổi 06.3 — I need / I want / Can I have...?
+## Phiên 06.3 — I need / I want / Can I have...?
 
 **Thời lượng:** 30 phút
 
@@ -268,11 +268,11 @@ Chú ý: câu "Can I have...?" lên giọng ở cuối. Nếu không rõ, ghi v�
 
 ---
 
-## Buổi 06.4 — Đóng vai: hỏi đường trong tòa nhà
+## Phiên 06.4 — Đóng vai: hỏi đường trong tòa nhà
 
 **Thời lượng:** 35 phút
 
-> **Nguồn:** D03 — *Checking understanding* (British Council, A1 speaking). Dùng lại bốn cách hỏi lại ở buổi 03.5. **Chưa kiểm playback video.**
+> **Nguồn:** D03 — *Checking understanding* (British Council, A1 speaking). Dùng lại bốn cách hỏi lại ở phiên 03.5. **Chưa kiểm playback video.**
 
 ### Bước 1 — Cụm từ chỉ đường (10 phút)
 
@@ -310,7 +310,7 @@ Viết hội thoại 6 lượt: bạn là người mới, hỏi đường đến
 
 1. Lượt 1 — bạn chào và nói bạn cần tìm gì
 2. Lượt 2 — người kia chỉ hướng
-3. Lượt 3 — bạn **hỏi lại** một phần chưa rõ (dùng một cách ở buổi 03.5)
+3. Lượt 3 — bạn **hỏi lại** một phần chưa rõ (dùng một cách ở phiên 03.5)
 4. Lượt 4 — người kia nói lại rõ hơn
 5. Lượt 5 — bạn **xác nhận lại** bằng câu của bạn ("So, ... ?")
 6. Lượt 6 — người kia xác nhận
@@ -342,15 +342,15 @@ Sau đó **đổi tình huống**: hỏi đường đến phòng server thay vì
 
 ### Nếu không ghi âm được
 
-Ghi "Buổi 06.4 — phần nói chưa đánh giá". Phần viết hội thoại và phần nghe chỉ dẫn vẫn nhận xét được.
+Ghi "Phiên 06.4 — phần nói chưa đánh giá". Phần viết hội thoại và phần nghe chỉ dẫn vẫn nhận xét được.
 
 ---
 
-## Buổi 06.5 — Đóng vai: nhận thiết bị, hỏi thông tin
+## Phiên 06.5 — Đóng vai: nhận thiết bị, hỏi thông tin
 
 **Thời lượng:** 35 phút
 
-> **Nguồn:** D02 — *Meeting a new team member* (British Council, A1 listening). Dùng lại mẫu hỏi tên, bộ phận ở buổi 02.5.
+> **Nguồn:** D02 — *Meeting a new team member* (British Council, A1 listening). Dùng lại mẫu hỏi tên, bộ phận ở phiên 02.5.
 
 ### Bước 1 — Tình huống và mục tiêu (5 phút)
 
@@ -391,7 +391,7 @@ Viết hội thoại 6 lượt giữa bạn và nhân viên IT. Yêu cầu:
 2. Lượt 2 — nhân viên IT xác nhận và đưa máy
 3. Lượt 3 — bạn hỏi một thông tin (mật khẩu hoặc tên máy)
 4. Lượt 4 — nhân viên IT trả lời, nhưng nói **nhanh** hoặc **không rõ**
-5. Lượt 5 — bạn **hỏi lại** (dùng cách ở buổi 03.5)
+5. Lượt 5 — bạn **hỏi lại** (dùng cách ở phiên 03.5)
 6. Lượt 6 — nhân viên IT nói lại rõ và bạn xác nhận
 
 Lượt 4–6 là phần quan trọng nhất: đây là lúc kỹ năng hỏi lại được dùng thật, không phải để trang trí.
@@ -419,7 +419,7 @@ Nói lại không nhìn giấy, ghi âm.
 
 ---
 
-## Buổi 06.6 — Ôn chặng 1 và kiểm tra chuyển chặng
+## Phiên 06.6 — Ôn chặng 1 và kiểm tra chuyển chặng
 
 **Thời lượng:** 40 phút
 
@@ -521,7 +521,7 @@ Không yêu cầu nói hoàn hảo. Lỗi phát âm nhỏ, ngập ngừng, câu 
 
 ## Ghi chú cho mentor
 
-- **Đây là mô-đun quyết định chặng 1.** Đừng cho qua chỉ vì người học đã làm hết 30 buổi. Kiểm bằng **nhiệm vụ mới**, không kiểm bằng việc đã đọc bài.
+- **Đây là mô-đun quyết định chặng 1.** Đừng cho qua chỉ vì người học đã làm hết 30 phiên. Kiểm bằng **nhiệm vụ mới**, không kiểm bằng việc đã đọc bài.
 - **Hai bản hội thoại là yêu cầu tối thiểu.** Nếu người học làm tốt bản gốc nhưng lúng túng ở biến thể, đó là dấu hiệu đang nhớ mẫu — quay lại luyện thêm, chưa chuyển chặng.
 - **Không chấm phát âm khi chỉ có transcript.** Nếu người học chỉ viết hội thoại ra giấy, nhận xét cấu trúc và nội dung, ghi rõ phần nói **chưa đánh giá**.
 - **Ưu tiên sửa lỗi làm sai nghĩa:** sai giới từ vị trí (in/on), sai is/are với there, sai mạo từ làm đổi nghĩa. Bỏ qua lỗi nhỏ về trọng âm nếu không có audio.

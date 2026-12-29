@@ -1,13 +1,13 @@
 # Mô-đun 02 — Đại từ, be, câu khẳng định, phủ định, hỏi
 
-> Chặng 1 · Mô-đun 02 · 6 buổi
+> Chặng 1 · Mô-đun 02 · 6 phiên
 > Nguồn: S01, S04, D02
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link D02 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
-> Cách dùng nguồn: D02 dùng ở buổi 02.5; S04 là trang ngữ pháp A1–A2 để tra cứu, không có bài riêng; S01 dùng tùy chọn ở buổi 02.5 nếu D02 không phát được.
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · link D02 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
+> Cách dùng nguồn: D02 dùng ở phiên 02.5; S04 là trang ngữ pháp A1–A2 để tra cứu, không có bài riêng; S01 dùng tùy chọn ở phiên 02.5 nếu D02 không phát được.
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Dùng đúng 7 đại từ với **am / is / are** trong câu nói về bản thân và người khác
 2. Nói câu phủ định về mình và về đồng nghiệp
@@ -21,11 +21,11 @@ Sau 6 buổi, bạn có thể:
 
 Cần đã làm mô-đun 01: chào được theo thời điểm, nói được "I'm ..." và "My name is ...".
 
-Nếu bạn chưa chắc phần đánh vần tên, làm lại buổi 01.2 trước. Mô-đun này không dạy lại bảng chữ cái.
+Nếu bạn chưa chắc phần đánh vần tên, làm lại phiên 01.2 trước. Mô-đun này không dạy lại bảng chữ cái.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Làm đúng thứ tự, không bỏ buổi ôn 02.6.
+Mỗi phiên 30–40 phút. Làm đúng thứ tự, không bỏ phiên ôn 02.6.
 
 Trong mỗi bước có nhiều câu để làm: **làm xong một câu rồi mới sang câu sau**. Đừng viết cả loạt rồi mới kiểm.
 
@@ -33,7 +33,7 @@ Bài học này **không in đáp án** cho phần luyện. Khi cần, mở `../
 
 ---
 
-## Buổi 02.1 — Bảy đại từ với am / is / are
+## Phiên 02.1 — Bảy đại từ với am / is / are
 
 **Thời lượng:** 35 phút
 
@@ -67,7 +67,7 @@ They're from Japan.
 
 Quy tắc viết: chủ ngữ + am/is/are + phần còn lại. Câu ngắn 4–6 từ là đủ. Không cần câu dài.
 
-**Lưu ý về "a" trong "I'm a developer":** từ nhỏ "a" này là mạo từ, sẽ học kỹ ở mô-đun 04. Ở buổi này cứ dùng như cụm cố định, chưa chấm điểm mạo từ.
+**Lưu ý về "a" trong "I'm a developer":** từ nhỏ "a" này là mạo từ, sẽ học kỹ ở mô-đun 04. Ở phiên này cứ dùng như cụm cố định, chưa chấm điểm mạo từ.
 
 Viết câu 1 trước. Xong mới viết câu 2.
 
@@ -103,11 +103,11 @@ Soát 7 câu của mình theo ba điểm:
 
 ### Nếu không ghi âm được
 
-Ghi vào `so-on/loi-lap-lai.md`: "Buổi 02.1 — chưa có ghi âm, phần nói chưa đánh giá." Phần viết vẫn được nhận xét bình thường.
+Ghi vào `so-on/loi-lap-lai.md`: "Phiên 02.1 — chưa có ghi âm, phần nói chưa đánh giá." Phần viết vẫn được nhận xét bình thường.
 
 ---
 
-## Buổi 02.2 — Câu phủ định: I'm not, he isn't
+## Phiên 02.2 — Câu phủ định: I'm not, he isn't
 
 **Thời lượng:** 30 phút
 
@@ -147,7 +147,7 @@ Viết câu 1 trước, rồi mới sang câu 2.
 
 ### Bước 3 — Đổi khẳng định thành phủ định (5 phút)
 
-Lấy 3 trong 7 câu của buổi 02.1, đổi sang phủ định. Giữ nguyên chủ ngữ, chỉ thêm not đúng chỗ.
+Lấy 3 trong 7 câu của phiên 02.1, đổi sang phủ định. Giữ nguyên chủ ngữ, chỉ thêm not đúng chỗ.
 
 Chỉ đổi một câu mỗi lượt, đọc to ngay sau khi đổi để kiểm tai.
 
@@ -169,11 +169,11 @@ Chỉ đổi một câu mỗi lượt, đọc to ngay sau khi đổi để kiể
 
 ### Ghi chú thêm
 
-Phủ định bằng "don't / doesn't" (I don't work on Sundays) là nội dung **mô-đun 05**, chưa học ở đây. Buổi này chỉ phủ định câu có be.
+Phủ định bằng "don't / doesn't" (I don't work on Sundays) là nội dung **mô-đun 05**, chưa học ở đây. Phiên này chỉ phủ định câu có be.
 
 ---
 
-## Buổi 02.3 — Câu hỏi Yes/No: Are you...? Is he...?
+## Phiên 02.3 — Câu hỏi Yes/No: Are you...? Is he...?
 
 **Thời lượng:** 35 phút
 
@@ -242,7 +242,7 @@ Chú ý lên giọng ở cuối câu hỏi, xuống giọng ở câu trả lời
 
 ---
 
-## Buổi 02.4 — Câu hỏi What / Where / Who
+## Phiên 02.4 — Câu hỏi What / Where / Who
 
 **Thời lượng:** 35 phút
 
@@ -256,7 +256,7 @@ Chú ý lên giọng ở cuối câu hỏi, xuống giọng ở câu trả lời
 
 Công thức: **Từ hỏi + be + chủ ngữ?**
 
-So sánh với câu hỏi Yes/No ở buổi 02.3: cấu trúc giống nhau, chỉ **thêm từ hỏi vào đầu**.
+So sánh với câu hỏi Yes/No ở phiên 02.3: cấu trúc giống nhau, chỉ **thêm từ hỏi vào đầu**.
 
 ```
 Are you from Vietnam?   →   Where are you from?
@@ -289,7 +289,7 @@ Who is her team leader?
 
 Viết câu hỏi thứ nhất. Xong mới viết câu thứ hai.
 
-**Chưa học:** câu hỏi về **hành động** như "Where do you work?" hay "What do you do?" cần trợ động từ do/does — học ở mô-đun 05, buổi 05.3. Ở buổi này chỉ hỏi bằng be.
+**Chưa học:** câu hỏi về **hành động** như "Where do you work?" hay "What do you do?" cần trợ động từ do/does — học ở mô-đun 05, phiên 05.3. Ở phiên này chỉ hỏi bằng be.
 
 ### Bước 4 — Tự trả lời 6 câu (5 phút)
 
@@ -311,11 +311,11 @@ Nếu câu nào bạn không trả lời được ngay, ghi lại câu đó — 
 
 ---
 
-## Buổi 02.5 — Nghe D02: giới thiệu đồng nghiệp
+## Phiên 02.5 — Nghe D02: giới thiệu đồng nghiệp
 
 **Thời lượng:** 40 phút
 
-> **Lưu ý media:** Buổi này cần audio. Link D02 đã mở và đọc được transcript, nhưng **chưa kiểm playback** trên máy này. Nếu không phát được, làm Bước 4.
+> **Lưu ý media:** Phiên này cần audio. Link D02 đã mở và đọc được transcript, nhưng **chưa kiểm playback** trên máy này. Nếu không phát được, làm Bước 4.
 
 ### Bước 1 — Nghe lần đầu, không nhìn transcript (10 phút)
 
@@ -351,7 +351,7 @@ Nếu không phát được media:
 
 1. Nhờ một người đọc to 4 câu ngắn có be (ví dụ "She's in marketing."), bạn ghi lại
 2. Hoặc tự đọc transcript thành tiếng rồi ghi âm, hôm sau nghe lại
-3. Ghi rõ: "Buổi 02.5 — không có audio, phần nghe **chưa đánh giá**"
+3. Ghi rõ: "Phiên 02.5 — không có audio, phần nghe **chưa đánh giá**"
 
 Đọc transcript **không** được tính là đã nghe. Không tự cho điểm phần này.
 
@@ -370,7 +370,7 @@ Nếu không phát được media:
 
 ---
 
-## Buổi 02.6 — Ôn và kiểm tra chuyển giao
+## Phiên 02.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 
@@ -443,7 +443,7 @@ Làm 5 cặp mới trong 5 phút, không nhìn bài cũ. Đây mới là bằng 
 - Câu hỏi đúng trật tự, câu trả lời ngắn đúng dạng
 - Không yêu cầu phát âm hoàn hảo
 
-Nếu chưa có audio, ghi rõ phần nghe **chưa đánh giá** và bố trí buổi bổ sung — không đánh dấu đã qua phần đó.
+Nếu chưa có audio, ghi rõ phần nghe **chưa đánh giá** và bố trí phiên bổ sung — không đánh dấu đã qua phần đó.
 
 ---
 

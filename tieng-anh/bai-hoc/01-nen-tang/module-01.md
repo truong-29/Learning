@@ -1,12 +1,12 @@
 # Mô-đun 01 — Âm–chữ, nghe tên, đánh vần, lời chào
 
-> Chặng 1 · Mô-đun 01 · 6 buổi
+> Chặng 1 · Mô-đun 01 · 6 phiên
 > Nguồn: S01; D01 tùy playback
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · link đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Đọc tên 26 chữ cái tiếng Anh, chú ý âm khó với người Việt
 2. Đánh vần tên mình khi được hỏi
@@ -18,15 +18,15 @@ Sau 6 buổi, bạn có thể:
 
 ## Kiến thức nền
 
-Chưa cần gì. Đây là mô-đun đầu tiên. Nếu bạn đã biết bảng chữ cái, vẫn nên làm buổi 01.1 để kiểm tra các âm khó.
+Chưa cần gì. Đây là mô-đun đầu tiên. Nếu bạn đã biết bảng chữ cái, vẫn nên làm phiên 01.1 để kiểm tra các âm khó.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Làm theo thứ tự. Đừng bỏ qua buổi ôn.
+Mỗi phiên 30–40 phút. Làm theo thứ tự. Đừng bỏ qua phiên ôn.
 
 ---
 
-## Buổi 01.1 — Bảng chữ cái và âm khó
+## Phiên 01.1 — Bảng chữ cái và âm khó
 
 **Thời lượng:** 35 phút
 
@@ -73,11 +73,11 @@ Nếu không có audio: tự đọc 3 từ, ghi âm, nghe lại sau 1 phút.
 
 ### Nếu không ghi âm được
 
-Ghi vào `so-on/loi-lap-lai.md`: "Buổi 01.1 — chưa có ghi âm, phần phát âm chưa đánh giá."
+Ghi vào `so-on/loi-lap-lai.md`: "Phiên 01.1 — chưa có ghi âm, phần phát âm chưa đánh giá."
 
 ---
 
-## Buổi 01.2 — Đánh vần tên
+## Phiên 01.2 — Đánh vần tên
 
 **Thời lượng:** 35 phút
 
@@ -140,7 +140,7 @@ A: Thank you.
 
 ---
 
-## Buổi 01.3 — Lời chào theo thời điểm
+## Phiên 01.3 — Lời chào theo thời điểm
 
 **Thời lượng:** 30 phút
 
@@ -196,7 +196,7 @@ Viết câu trả lời vào `bai-luyen/01-loi-chao.md` (tạo file nếu chưa 
 
 ---
 
-## Buổi 01.4 — Tự giới thiệu tên
+## Phiên 01.4 — Tự giới thiệu tên
 
 **Thời lượng:** 30 phút
 
@@ -242,11 +242,11 @@ Giới thiệu tên + vai trò của một **đồng nghiệp giả định** (k
 
 ---
 
-## Buổi 01.5 — Nghe và nhận diện tên
+## Phiên 01.5 — Nghe và nhận diện tên
 
 **Thời lượng:** 35 phút
 
-> **Lưu ý media:** Buổi này cần audio. Nếu không phát được S01/D01, làm phần thay thế ở Bước 4.
+> **Lưu ý media:** Phiên này cần audio. Nếu không phát được S01/D01, làm phần thay thế ở Bước 4.
 
 ### Bước 1 — Nghe lần đầu (10 phút)
 
@@ -274,7 +274,7 @@ Nếu không phát được media:
 
 1. Nhờ người khác đọc 3 tên tiếng Anh, bạn ghi lại
 2. Hoặc dùng công cụ phát âm có sẵn trên máy (nếu có)
-3. Ghi rõ: "Buổi 01.5 — không có audio, phần nghe chưa đánh giá"
+3. Ghi rõ: "Phiên 01.5 — không có audio, phần nghe chưa đánh giá"
 
 **Không** coi việc đọc transcript là đã nghe.
 
@@ -291,7 +291,7 @@ Nếu không phát được media:
 
 ---
 
-## Buổi 01.6 — Ôn và kiểm tra chuyển giao
+## Phiên 01.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 

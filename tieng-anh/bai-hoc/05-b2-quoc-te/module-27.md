@@ -1,12 +1,12 @@
 # Mô-đun 27 — Đề xuất, so sánh lựa chọn, bất đồng lịch sự
 
-> Chặng 5 · Mô-đun 27 · 6 buổi
+> Chặng 5 · Mô-đun 27 · 6 phiên
 > Nguồn: S13 (B2 speaking), D10 (Challenging someone's ideas)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Trình bày một đề xuất theo cấu trúc **tình huống → lựa chọn → khuyến nghị**
 2. So sánh ít nhất 3 lựa chọn theo cùng một bộ tiêu chí
@@ -30,18 +30,18 @@ Sau 6 buổi, bạn có thể:
 | S13 | B2 speaking | https://learnenglish.britishcouncil.org/free-resources/speaking/b2 | B2 | 27.1, 27.2, 27.5, 27.6 | Miễn phí, có video và bài tập trên trang | Chưa kiểm playback |
 | D10 | Challenging someone's ideas | https://learnenglish.britishcouncil.org/free-resources/speaking/b2/challenging-someones-ideas | B2 | 27.3 | Miễn phí, có video và transcript | Chưa kiểm playback |
 
-Ngày kiểm link: 2026-12-29. Đã mở được trang; **chưa phát thử video/audio**. Nếu D10 không phát được, dùng bảng mẫu câu trong buổi 27.3 — bảng đó tự biên soạn và dùng độc lập được, nhưng khi đó phần nghe mẫu **chưa đánh giá**.
+Ngày kiểm link: 2026-12-29. Đã mở được trang; **chưa phát thử video/audio**. Nếu D10 không phát được, dùng bảng mẫu câu trong phiên 27.3 — bảng đó tự biên soạn và dùng độc lập được, nhưng khi đó phần nghe mẫu **chưa đánh giá**.
 
 ## Cách học mô-đun này
 
-- Mỗi buổi phải có **đầu ra nói được ghi âm**. Viết dàn ý không thay thế nói.
+- Mỗi phiên phải có **đầu ra nói được ghi âm**. Viết dàn ý không thay thế nói.
 - Nói một mình cũng được: ghi âm, nghe lại, ghi nhận xét. Không cần có người đối thoại thật.
 - Mỗi bước một yêu cầu. Không vừa lập dàn ý vừa nói.
 - Chủ đề đề xuất nên là việc thật của bạn: chọn công cụ, chọn lịch release, chọn cách họp. Dùng tình huống thật thì nói dễ hơn.
 
 ---
 
-## Buổi 27.1 — Cấu trúc một đề xuất
+## Phiên 27.1 — Cấu trúc một đề xuất
 
 **Thời lượng:** 40 phút
 
@@ -102,11 +102,11 @@ Nhiệm vụ duy nhất: nói đủ ba phần, không cần hay.
 
 ### Nếu không ghi âm được
 
-Ghi vào `so-on/loi-noi.md`: "Buổi 27.1 — không có ghi âm, phần nói chưa đánh giá." Giữ lại dàn ý. Làm lại phần nói khi có thiết bị.
+Ghi vào `so-on/loi-noi.md`: "Phiên 27.1 — không có ghi âm, phần nói chưa đánh giá." Giữ lại dàn ý. Làm lại phần nói khi có thiết bị.
 
 ---
 
-## Buổi 27.2 — So sánh ưu và nhược điểm
+## Phiên 27.2 — So sánh ưu và nhược điểm
 
 **Thời lượng:** 40 phút
 
@@ -114,7 +114,7 @@ Ghi vào `so-on/loi-noi.md`: "Buổi 27.1 — không có ghi âm, phần nói ch
 
 ### Bước 1 — Chọn 3 tiêu chí (10 phút)
 
-Dùng lại vấn đề ở buổi 27.1. Chọn **3 tiêu chí** để so sánh hai lựa chọn.
+Dùng lại vấn đề ở phiên 27.1. Chọn **3 tiêu chí** để so sánh hai lựa chọn.
 
 Tiêu chí tốt phải **đo được** hoặc **cảm nhận được rõ**. Ví dụ:
 
@@ -166,11 +166,11 @@ Mỗi lượt một yêu cầu: nói xong tiêu chí 1, rồi tiêu chí 2, rồ
 
 ### Biến thể kiểm tra chuyển giao
 
-Đổi sang một vấn đề **khác** (không dùng vấn đề buổi 27.1). Chọn 3 tiêu chí mới trong 5 phút và nói 60 giây.
+Đổi sang một vấn đề **khác** (không dùng vấn đề phiên 27.1). Chọn 3 tiêu chí mới trong 5 phút và nói 60 giây.
 
 ---
 
-## Buổi 27.3 — Bất đồng lịch sự
+## Phiên 27.3 — Bất đồng lịch sự
 
 **Thời lượng:** 45 phút
 
@@ -242,11 +242,11 @@ Mỗi lượt chỉ một câu. Không nói liền ba câu.
 
 ---
 
-## Buổi 27.4 — Trình bày đề xuất
+## Phiên 27.4 — Trình bày đề xuất
 
 **Thời lượng:** 45 phút
 
-> Không cần nguồn mới. Dùng lại dàn ý và bảng so sánh của buổi 27.1–27.2.
+> Không cần nguồn mới. Dùng lại dàn ý và bảng so sánh của phiên 27.1–27.2.
 
 ### Bước 1 — Ghép thành bài 8 câu (12 phút)
 
@@ -304,11 +304,11 @@ Ghi vào `so-on/loi-noi.md`:
 
 ### Nếu không ghi âm được
 
-Ghi "Buổi 27.4 — phần nói chưa đánh giá". Vẫn nộp 8 câu viết. Không đánh dấu đạt tiêu chí nói.
+Ghi "Phiên 27.4 — phần nói chưa đánh giá". Vẫn nộp 8 câu viết. Không đánh dấu đạt tiêu chí nói.
 
 ---
 
-## Buổi 27.5 — Trả lời câu hỏi phản biện
+## Phiên 27.5 — Trả lời câu hỏi phản biện
 
 **Thời lượng:** 40 phút
 
@@ -339,7 +339,7 @@ I'd rather not guess — can I confirm that by Friday?
 
 ### Bước 3 — Tự đặt 5 câu hỏi khó (10 phút)
 
-Nhìn lại đề xuất ở buổi 27.4. Viết **5 câu hỏi** mà người khó tính nhất sẽ hỏi.
+Nhìn lại đề xuất ở phiên 27.4. Viết **5 câu hỏi** mà người khó tính nhất sẽ hỏi.
 
 Không viết câu hỏi dễ. Câu hỏi tốt là câu mà bạn **chưa** có sẵn câu trả lời.
 
@@ -362,7 +362,7 @@ Mỗi lượt một yêu cầu: trả lời xong câu 1, dừng, rồi câu 2.
 
 ---
 
-## Buổi 27.6 — Ôn và kiểm tra chuyển giao
+## Phiên 27.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 50 phút
 
@@ -381,7 +381,7 @@ Chuẩn bị 7 phút (chỉ từ khóa, không viết câu đầy đủ). Sau đ
 1. Trình bày đề xuất 2 phút — ghi âm
 2. Trả lời 4 câu hỏi phản biện — ghi âm riêng, mỗi câu 30–45 giây
 
-Bốn câu hỏi do mentor (hoặc bạn tự đặt nếu học một mình) đưa ra, thuộc 4 loại khác nhau ở buổi 27.5.
+Bốn câu hỏi do mentor (hoặc bạn tự đặt nếu học một mình) đưa ra, thuộc 4 loại khác nhau ở phiên 27.5.
 
 Mỗi lượt một yêu cầu: xong trình bày rồi mới sang câu hỏi.
 

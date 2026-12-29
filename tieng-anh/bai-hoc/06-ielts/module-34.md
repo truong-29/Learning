@@ -1,12 +1,12 @@
 # Mô-đun 34 — Academic Writing Task 1 và Task 2
 
-> Chặng 6 · Mô-đun 34 · 6 buổi
+> Chặng 6 · Mô-đun 34 · 6 phiên
 > Nguồn: S18 (IELTS Academic sample tasks — Academic Writing), S19 (IELTS scoring in detail); S12 (B2 writing) và S17 (C1 writing) bổ sung
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Viết Task 1 mô tả xu hướng và số liệu, có câu tổng quan rõ ràng
 2. Viết Task 1 mô tả so sánh và quy trình, không thêm ý kiến cá nhân
@@ -19,7 +19,7 @@ Sau 6 buổi, bạn có thể:
 
 ## Kiến thức nền
 
-Buổi 31.4 đã cho bạn bảng so sánh Task 1 / Task 2 và tên bốn tiêu chí. Mô-đun này dùng chúng để viết và tự chấm.
+Phiên 31.4 đã cho bạn bảng so sánh Task 1 / Task 2 và tên bốn tiêu chí. Mô-đun này dùng chúng để viết và tự chấm.
 
 Ba điều cần nhớ trước khi viết:
 
@@ -99,13 +99,13 @@ Ba thứ luôn ghi `chưa đánh giá` trong mô-đun này, dù bài viết tố
 
 ## Cách học mô-đun này
 
-Mỗi buổi 55–60 phút. Viết tay hoặc đánh máy đều được, nhưng **giữ nguyên một hình thức** trong cả mô-đun để so sánh tốc độ. Ghi rõ hình thức ở mỗi bài.
+Mỗi phiên 55–60 phút. Viết tay hoặc đánh máy đều được, nhưng **giữ nguyên một hình thức** trong cả mô-đun để so sánh tốc độ. Ghi rõ hình thức ở mỗi bài.
 
 Nguyên tắc: **viết trước, chấm sau, sửa một lỗi lặp lại**. Không sửa cả bài thành bài mới — như vậy bạn chỉ đang chép lại.
 
 ---
 
-## Buổi 34.1 — Task 1: mô tả biểu đồ và xu hướng
+## Phiên 34.1 — Task 1: mô tả biểu đồ và xu hướng
 
 **Thời lượng:** 60 phút
 
@@ -174,7 +174,7 @@ Với mỗi ô `Không`, ghi một dòng: sẽ sửa thế nào ở bài sau. Kh
 
 ---
 
-## Buổi 34.2 — Task 1: so sánh và quy trình
+## Phiên 34.2 — Task 1: so sánh và quy trình
 
 **Thời lượng:** 60 phút
 
@@ -201,7 +201,7 @@ Việc ghi rõ số liệu bị bỏ quan trọng: Task 1 không cần đưa h�
 
 ### Bước 3 — Viết bài so sánh (20 phút)
 
-Khoảng 150 từ, 20 phút. Giữ đúng hình thức viết đã chọn ở buổi 34.1.
+Khoảng 150 từ, 20 phút. Giữ đúng hình thức viết đã chọn ở phiên 34.1.
 
 ### Bước 4 — Đổi sang quy trình: chỉ lập dàn ý (15 phút)
 
@@ -212,7 +212,7 @@ Chọn **một** đề Task 1 dạng quy trình. **Không viết bài.** Chỉ l
 3. Ghi bước nào dễ bị bỏ sót
 4. Ghi một câu tổng quan cho quy trình (quy trình gồm mấy giai đoạn chính)
 
-Đây là bài tập dàn ý, không phải bài viết. Buổi 34.6 sẽ có cơ hội viết đủ.
+Đây là bài tập dàn ý, không phải bài viết. Phiên 34.6 sẽ có cơ hội viết đủ.
 
 ### Sản phẩm cần nộp
 
@@ -230,7 +230,7 @@ Chọn **một** đề Task 1 dạng quy trình. **Không viết bài.** Chỉ l
 
 ---
 
-## Buổi 34.3 — Task 2: cấu trúc bốn đoạn
+## Phiên 34.3 — Task 2: cấu trúc bốn đoạn
 
 **Thời lượng:** 55 phút
 
@@ -301,7 +301,7 @@ Câu 3 hay bị sai: mở bài nói một đằng, kết bài nói một nẻo.
 
 ---
 
-## Buổi 34.4 — Task 2: lập luận và ví dụ
+## Phiên 34.4 — Task 2: lập luận và ví dụ
 
 **Thời lượng:** 60 phút
 
@@ -320,7 +320,7 @@ Thiếu bước 2 là lỗi phổ biến nhất: có lý do nhưng không giải
 
 ### Bước 2 — Viết một thân bài (20 phút)
 
-Chọn **một** dàn ý ở buổi 34.3. Viết **chỉ một** đoạn thân bài, khoảng 90–110 từ.
+Chọn **một** dàn ý ở phiên 34.3. Viết **chỉ một** đoạn thân bài, khoảng 90–110 từ.
 
 Ràng buộc: đủ bốn bước trên, và gạch chân câu thực hiện bước 2 (giải thích cơ chế).
 
@@ -355,7 +355,7 @@ Nếu không xong 250 từ, ghi số từ thực tế. Đó là dữ liệu.
 
 ---
 
-## Buổi 34.5 — Tiêu chí chấm và tự chấm
+## Phiên 34.5 — Tiêu chí chấm và tự chấm
 
 **Thời lượng:** 60 phút
 
@@ -369,7 +369,7 @@ Ghi lại: giám khảo nhận xét theo **mấy** tiêu chí, và với mỗi t
 
 ### Bước 2 — Tự chấm bài của mình (25 phút)
 
-Lấy bài Task 2 viết ở buổi 34.4. Chấm theo bốn tiêu chí. Với **mỗi** tiêu chí, ghi đúng ba dòng:
+Lấy bài Task 2 viết ở phiên 34.4. Chấm theo bốn tiêu chí. Với **mỗi** tiêu chí, ghi đúng ba dòng:
 
 ```
 Tiêu chí: [tên]
@@ -416,7 +416,7 @@ Thêm một dòng: *"Điều tôi không tự đánh giá được ở bài này
 
 ---
 
-## Buổi 34.6 — Ôn và kiểm tra
+## Phiên 34.6 — Ôn và kiểm tra
 
 **Thời lượng:** 60 phút
 
@@ -439,7 +439,7 @@ Ghi: số từ thực tế, thời gian, hình thức (tay/máy).
 
 ### Bước 3 — Chấm theo bốn tiêu chí (10 phút)
 
-Dùng đúng mẫu ba dòng của buổi 34.5 cho cả bốn tiêu chí. Không ghi điểm số.
+Dùng đúng mẫu ba dòng của phiên 34.5 cho cả bốn tiêu chí. Không ghi điểm số.
 
 Thêm một dòng cuối: *"Nếu phải sửa một điều duy nhất, tôi sửa: ___."*
 
@@ -486,7 +486,7 @@ Nếu không có người chấm độc lập: ghi rõ *"chưa có đối chiế
 
 ## Ghi chú cho mentor
 
-### Giới hạn đánh giá — phải nêu mỗi buổi
+### Giới hạn đánh giá — phải nêu mỗi phiên
 
 - **Điểm AI là ước lượng.** Mọi nhận xét phải có ba phần: bằng chứng, tiêu chí, phần không đánh giá được. Không gọi là "band".
 - **Không hứa band.** Không nói "viết thế này là 7.0 Writing". Không có căn cứ.
@@ -503,7 +503,7 @@ Nếu không có người chấm độc lập: ghi rõ *"chưa có đối chiế
 - Mỗi lượt một yêu cầu. Khi chữa bài, chữa **một** tiêu chí trước, không đổ cả bốn tiêu chí cùng lúc.
 - Không đưa bài mẫu hoàn chỉnh. Nếu người học hỏi "cho em bài mẫu", giải thích lý do và đề nghị đọc bài thí sinh thật trong S18 kèm nhận xét giám khảo.
 - Không viết hộ câu. Nếu người học bí, gợi ý bằng câu hỏi: *"Lý do này xảy ra vì cái gì trước đó?"*
-- Buổi 34.3 và 34.4 là cặp. Nếu người học viết bài ở 34.3 thay vì dàn ý, ghi lại là làm sai yêu cầu — dàn ý là kỹ năng riêng.
+- Phiên 34.3 và 34.4 là cặp. Nếu người học viết bài ở 34.3 thay vì dàn ý, ghi lại là làm sai yêu cầu — dàn ý là kỹ năng riêng.
 
 ### Khi thiếu điều kiện
 

@@ -1,12 +1,12 @@
 # Mô-đun 12 — Ngày đầu ở công ty, tương tác cơ bản
 
-> Chặng 2 · Mô-đun 12 · 6 buổi
+> Chặng 2 · Mô-đun 12 · 6 phiên
 > Nguồn: S06 (A2 English for Developers); D02 (Meeting a new team member); D03 (Checking understanding)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Tự giới thiệu trong môi trường mới, ngắn gọn
 2. Hỏi về quy trình và công cụ của team
@@ -26,20 +26,20 @@ Mô-đun này tổng hợp toàn bộ chặng 2:
 - So sánh, chọn phương án (mô-đun 10)
 - Email và tin nhắn ngắn (mô-đun 11)
 
-Đây là mô-đun cuối của chặng 2. Nếu phần nào chưa chắc, xem lại trước khi làm buổi 12.6.
+Đây là mô-đun cuối của chặng 2. Nếu phần nào chưa chắc, xem lại trước khi làm phiên 12.6.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Không bỏ buổi 12.5 và 12.6.
+Mỗi phiên 30–40 phút. Không bỏ phiên 12.5 và 12.6.
 
 - Đây là mô-đun **nhập vai**, nên phần nói là chính.
 - Không cố học thuộc câu mẫu. Mục tiêu là nói được trong tình huống mới.
-- Khi không hiểu, **hỏi lại ngay**. Đó là kỹ năng được đánh giá ở buổi 12.4.
+- Khi không hiểu, **hỏi lại ngay**. Đó là kỹ năng được đánh giá ở phiên 12.4.
 - Bối cảnh: nhân viên mới vào team, được giao máy, được thêm vào các kênh chat, làm quen với quy trình.
 
 ---
 
-## Buổi 12.1 — Tự giới thiệu trong môi trường mới
+## Phiên 12.1 — Tự giới thiệu trong môi trường mới
 
 **Thời lượng:** 30 phút
 
@@ -88,7 +88,7 @@ Nói đoạn 4 câu không nhìn giấy. Ghi âm.
 
 ---
 
-## Buổi 12.2 — Hỏi về quy trình và công cụ
+## Phiên 12.2 — Hỏi về quy trình và công cụ
 
 **Thời lượng:** 35 phút
 
@@ -142,7 +142,7 @@ Viết 2 câu hỏi mới về một quy trình mà đồng nghiệp bạn vừa
 
 ---
 
-## Buổi 12.3 — Xác nhận việc cần làm
+## Phiên 12.3 — Xác nhận việc cần làm
 
 **Thời lượng:** 30 phút
 
@@ -198,7 +198,7 @@ Viết 2 câu xác nhận cho một tình huống **chưa luyện**: đồng ngh
 
 ---
 
-## Buổi 12.4 — Hỏi lại khi chưa rõ
+## Phiên 12.4 — Hỏi lại khi chưa rõ
 
 **Thời lượng:** 30 phút
 
@@ -246,11 +246,11 @@ Bạn đọc một câu tiếng Anh nhanh, rồi tự hỏi lại và tự trả
 
 Viết 2 cách hỏi lại cho tình huống **chưa luyện**: người nói trong cuộc gọi đọc một dãy số ID ticket quá nhanh.
 
-> **Cần audio:** Buổi này cần audio để luyện nghe và hỏi lại. Nếu chưa có audio, nhờ người khác đọc 5 câu ngắn ở tốc độ tự nhiên, bạn ghi lại và hỏi lại. Nếu không làm được, ghi phần nghe **chưa đánh giá**.
+> **Cần audio:** Phiên này cần audio để luyện nghe và hỏi lại. Nếu chưa có audio, nhờ người khác đọc 5 câu ngắn ở tốc độ tự nhiên, bạn ghi lại và hỏi lại. Nếu không làm được, ghi phần nghe **chưa đánh giá**.
 
 ---
 
-## Buổi 12.5 — Đóng vai onboarding
+## Phiên 12.5 — Đóng vai onboarding
 
 **Thời lượng:** 40 phút
 
@@ -314,7 +314,7 @@ Nghe lại bản ghi âm. Ghi vào `so-on/loi-lap-lai.md`:
 
 ---
 
-## Buổi 12.6 — Ôn chặng 2 và kiểm tra chuyển chặng
+## Phiên 12.6 — Ôn chặng 2 và kiểm tra chuyển chặng
 
 **Thời lượng:** 45 phút
 
@@ -378,7 +378,7 @@ Nếu không ghi âm được, ghi phần nói **chưa đánh giá**. Phần vi�
 
 ## Ghi chú cho mentor
 
-- Đây là buổi kiểm tra chuyển chặng. Không gợi ý khi người học mới làm xong các buổi trước.
+- Đây là phiên kiểm tra chuyển chặng. Không gợi ý khi người học mới làm xong các phiên trước.
 - Lỗi thường gặp ở mô-đun này:
   - Dùng *How do we usually...?* thành *How usually we do...?* (sai trật tự)
   - Xác nhận bằng câu khẳng định (*I will fix it Friday*) thay vì câu hỏi

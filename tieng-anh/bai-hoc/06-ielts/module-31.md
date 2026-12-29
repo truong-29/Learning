@@ -1,12 +1,12 @@
 # Mô-đun 31 — Cấu trúc, dạng bài và đánh giá đầu chặng
 
-> Chặng 6 · Mô-đun 31 · 6 buổi
+> Chặng 6 · Mô-đun 31 · 6 phiên
 > Nguồn: S18 (IELTS Academic sample tasks), S19 (IELTS scoring in detail)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Mô tả cấu trúc bốn kỹ năng của bài thi IELTS Academic: thời lượng, số câu, thứ tự làm bài
 2. Liệt kê được 6 nhóm dạng câu hỏi Listening và biết mỗi nhóm xuất hiện ở phần nào
@@ -15,7 +15,7 @@ Sau 6 buổi, bạn có thể:
 5. Mô tả khác biệt giữa Speaking Part 1, Part 2 và Part 3
 6. Lập **hồ sơ điểm luyện tập** tách riêng bốn kỹ năng, có ghi điều kiện làm bài và phần chưa đánh giá
 
-**Điều kiện qua mô-đun:** có hồ sơ bốn kỹ năng tách riêng; mỗi mục trong hồ sơ ghi rõ đề nào, làm trong điều kiện nào, phần nào **chưa đánh giá**. Không cần đạt mức điểm nào ở buổi 31.6.
+**Điều kiện qua mô-đun:** có hồ sơ bốn kỹ năng tách riêng; mỗi mục trong hồ sơ ghi rõ đề nào, làm trong điều kiện nào, phần nào **chưa đánh giá**. Không cần đạt mức điểm nào ở phiên 31.6.
 
 ## Kiến thức nền
 
@@ -23,13 +23,13 @@ Bạn đã đi qua chặng 5: nghe bài dài, đọc lập luận, viết báo c
 
 Ba điều cần chấp nhận trước khi vào chặng:
 
-- **Chưa biết band hiện tại.** Chương trình chưa đánh giá trình độ, nên buổi 31.6 là lần đo đầu tiên, không phải lần so sánh với mức cũ.
+- **Chưa biết band hiện tại.** Chương trình chưa đánh giá trình độ, nên phiên 31.6 là lần đo đầu tiên, không phải lần so sánh với mức cũ.
 - **Không có mốc thời gian thi.** Không có ngày thi nào được chốt, nên mọi con số trong chặng này là mô tả, không phải hứa hẹn.
-- **Đề mẫu chính thức có hạn.** Số đề sample của IELTS.org là hữu hạn, nên phải giữ riêng đề chưa gặp ngay từ buổi đầu.
+- **Đề mẫu chính thức có hạn.** Số đề sample của IELTS.org là hữu hạn, nên phải giữ riêng đề chưa gặp ngay từ phiên đầu.
 
 ### Bốn thứ phải phân biệt trong suốt chặng 6
 
-Đây là phần quan trọng nhất của mô-đun 31. Mọi buổi sau đều dựa vào bảng này.
+Đây là phần quan trọng nhất của mô-đun 31. Mọi phiên sau đều dựa vào bảng này.
 
 | Cặp cần phân biệt | Nghĩa | Cách ghi đúng |
 |---|---|---|
@@ -56,13 +56,13 @@ Thiếu phần 3 thì chưa phải một nhận xét dùng được.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 45–60 phút, riêng buổi 31.6 khoảng 120 phút (chia hai chặng nghỉ). Làm đúng thứ tự: hiểu cấu trúc trước, rồi mới đo.
+Mỗi phiên 45–60 phút, riêng phiên 31.6 khoảng 120 phút (chia hai chặng nghỉ). Làm đúng thứ tự: hiểu cấu trúc trước, rồi mới đo.
 
-Không mở đề làm bài trước buổi 31.6. Nếu đã lỡ làm một đề nào, ghi đề đó vào `so-on/de-luyen.md` và **không** dùng nó cho buổi 31.6.
+Không mở đề làm bài trước phiên 31.6. Nếu đã lỡ làm một đề nào, ghi đề đó vào `so-on/de-luyen.md` và **không** dùng nó cho phiên 31.6.
 
 ---
 
-## Buổi 31.1 — Cấu trúc bốn kỹ năng và thời lượng
+## Phiên 31.1 — Cấu trúc bốn kỹ năng và thời lượng
 
 **Thời lượng:** 45 phút
 
@@ -117,7 +117,7 @@ Nếu không tự trả lời được câu nào, ghi `chưa rõ` — đó là d
 
 ---
 
-## Buổi 31.2 — Sáu nhóm dạng câu hỏi Listening
+## Phiên 31.2 — Sáu nhóm dạng câu hỏi Listening
 
 **Thời lượng:** 50 phút
 
@@ -140,7 +140,7 @@ Gộp lại thành **6 nhóm** cho dễ nhớ:
 
 Bài Listening có 4 phần, độ khó tăng dần. Viết vào sổ nhận định của bạn: phần nào thường là hội thoại đời sống, phần nào là độc thoại học thuật, và **nhóm dạng nào hay xuất hiện ở phần nào**.
 
-Chỉ ghi nhận định của bạn, chưa cần đúng. Buổi 32 sẽ kiểm chứng bằng bài thật.
+Chỉ ghi nhận định của bạn, chưa cần đúng. Phiên 32 sẽ kiểm chứng bằng bài thật.
 
 ### Bước 3 — Nhận diện dạng từ đề mẫu (15 phút)
 
@@ -170,11 +170,11 @@ Nhiều dạng điền từ có dòng `Write ONE WORD AND/OR A NUMBER`. Chép l�
 
 ### Nếu không mở được đề mẫu
 
-Ghi: "Buổi 31.2 — chưa mở được sample task, phần nhận diện dạng **chưa đánh giá**." Vẫn làm Bước 1, 2, 4 bằng bảng trong bài.
+Ghi: "Phiên 31.2 — chưa mở được sample task, phần nhận diện dạng **chưa đánh giá**." Vẫn làm Bước 1, 2, 4 bằng bảng trong bài.
 
 ---
 
-## Buổi 31.3 — Tám dạng câu hỏi Academic Reading
+## Phiên 31.3 — Tám dạng câu hỏi Academic Reading
 
 **Thời lượng:** 50 phút
 
@@ -235,7 +235,7 @@ Reading: 60 phút cho 3 bài, 40 câu. Tính nhanh: trung bình bao nhiêu phút
 
 ---
 
-## Buổi 31.4 — Writing Task 1 và Task 2
+## Phiên 31.4 — Writing Task 1 và Task 2
 
 **Thời lượng:** 50 phút
 
@@ -291,7 +291,7 @@ Ghi con số. Đây là mục tiêu tốc độ, sẽ kiểm ở mô-đun 34.
 
 ---
 
-## Buổi 31.5 — Speaking Part 1, 2 và 3
+## Phiên 31.5 — Speaking Part 1, 2 và 3
 
 **Thời lượng:** 45 phút
 
@@ -319,7 +319,7 @@ S19 liệt kê bốn tiêu chí, trọng số **bằng nhau**:
 
 Viết lại bốn tiêu chí này bằng tiếng Việt, mỗi tiêu chí kèm **một ví dụ về điều bạn làm được** và **một ví dụ về điều bạn còn yếu**.
 
-### Bước 3 — Điều quan trọng nhất của buổi này (10 phút)
+### Bước 3 — Điều quan trọng nhất của phiên này (10 phút)
 
 Chép nguyên câu sau vào `so-on/loi-lap-lai.md`:
 
@@ -348,7 +348,7 @@ Ghi đường dẫn thư mục lưu bản ghi âm vào sổ. Nếu không ghi â
 
 ---
 
-## Buổi 31.6 — Đánh giá đầu chặng
+## Phiên 31.6 — Đánh giá đầu chặng
 
 **Thời lượng:** khoảng 120 phút, chia hai chặng có nghỉ
 
@@ -444,7 +444,7 @@ Không yêu cầu mức điểm nào. Không so sánh với người khác.
 
 ## Ghi chú cho mentor
 
-### Giới hạn đánh giá — phải nêu mỗi buổi
+### Giới hạn đánh giá — phải nêu mỗi phiên
 
 - **Điểm AI là ước lượng.** Mọi nhận xét trong mô-đun này, kể cả khi dùng công cụ, phải kèm bằng chứng và phần không đánh giá được. Không gọi là "điểm IELTS".
 - **Không hứa band.** Không viết "sau mô-đun này bạn đạt 6.5". Chương trình đặt mục tiêu 7.0 overall nhưng không có căn cứ nào để hứa một mốc thời gian hay một band cụ thể.
@@ -458,16 +458,16 @@ Không yêu cầu mức điểm nào. Không so sánh với người khác.
 
 ### Nhịp dạy
 
-- Mỗi lượt một yêu cầu. Buổi này có nhiều bước, nhưng mỗi bước chỉ đòi một việc.
-- Buổi 31.1–31.5 là hiểu cấu trúc, không phải luyện. Đừng biến thành bài kiểm tra.
-- Buổi 31.6 dài. Nếu người học mệt, tách làm hai lần và ghi rõ trong sổ là hai lần khác nhau — nhưng khi đó **không** gọi là một buổi đánh giá liền mạch.
+- Mỗi lượt một yêu cầu. Phiên này có nhiều bước, nhưng mỗi bước chỉ đòi một việc.
+- Phiên 31.1–31.5 là hiểu cấu trúc, không phải luyện. Đừng biến thành bài kiểm tra.
+- Phiên 31.6 dài. Nếu người học mệt, tách làm hai lần và ghi rõ trong sổ là hai lần khác nhau — nhưng khi đó **không** gọi là một phiên đánh giá liền mạch.
 
 ### Khi thiếu điều kiện
 
 | Tình huống | Ghi thế nào |
 |---|---|
 | Không mở được sample task | Ghi `chưa mở được đề`, làm phần lý thuyết, không bịa kết quả |
-| Không nghe được audio | Ghi `Listening chưa đánh giá`, bố trí buổi bù có audio |
+| Không nghe được audio | Ghi `Listening chưa đánh giá`, bố trí phiên bù có audio |
 | Không ghi âm được | Ghi `Speaking chưa đánh giá`, không suy từ bài viết |
 | Hết đề chưa gặp | Ghi `thiếu dữ liệu`, không dùng đề đã nhớ |
 

@@ -1,14 +1,14 @@
 # Mô-đun 29 — Phỏng vấn công việc quốc tế
 
-> Chặng 5 · Mô-đun 29 · 6 buổi
+> Chặng 5 · Mô-đun 29 · 6 phiên
 > Nguồn: S14 (You're Hired), D08 (You're Hired — Episode 05), D09 (A CV)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 > **Đọc trước khi bắt đầu:** mô-đun này là **mốc năng lực ngôn ngữ**, **không đảm bảo tuyển dụng**. Kết quả phỏng vấn còn phụ thuộc kỹ năng kỹ thuật, kinh nghiệm thật, yêu cầu của vị trí, thị trường tuyển dụng và nhiều yếu tố ngoài tiếng Anh. Việc hoàn thành mô-đun này **không** cấp cho bạn một chứng nhận nào. Bạn **không** cần hoàn thành chặng IELTS trước khi ứng tuyển.
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Hoàn thiện một CV tiếng Anh dựa trên kinh nghiệm **thật**, không phóng đại
 2. Viết một email ứng tuyển đúng quan hệ và đúng mục đích
@@ -24,7 +24,7 @@ Sau 6 buổi, bạn có thể:
 - Đã qua mô-đun 23 (CV, giới thiệu bản thân) và mô-đun 19 (kể kinh nghiệm).
 - Cần dùng được: hiện tại hoàn thành, quá khứ đơn, `would` cho tình huống giả định, mệnh đề quan hệ.
 - **Chưa cần** giọng điệu quảng cáo. Ở B2, ví dụ cụ thể đáng tin hơn tính từ mạnh.
-- Cần chuẩn bị **dữ liệu thật** về kinh nghiệm của bạn trước buổi 29.1. Không có dữ liệu thật thì không làm được mô-đun này.
+- Cần chuẩn bị **dữ liệu thật** về kinh nghiệm của bạn trước phiên 29.1. Không có dữ liệu thật thì không làm được mô-đun này.
 
 ## Nguồn dùng trong mô-đun
 
@@ -40,7 +40,7 @@ Ngày kiểm link: 2026-12-29. Đã mở được trang; **chưa phát thử vid
 
 ## Cách học mô-đun này
 
-- Mỗi buổi phải có **đầu ra thật**: CV, email, bản ghi âm, hoặc danh sách câu hỏi. Không chỉ đọc lý thuyết.
+- Mỗi phiên phải có **đầu ra thật**: CV, email, bản ghi âm, hoặc danh sách câu hỏi. Không chỉ đọc lý thuyết.
 - **Không bịa thành tích.** Không có số liệu thì không nêu số. Không làm dự án đó thì không kể. Nhà tuyển dụng hỏi sâu sẽ lộ ngay, và đó là rủi ro nghề nghiệp thật.
 - Mỗi bước một yêu cầu. Không vừa viết CV vừa luyện phỏng vấn.
 - Ghi âm mọi phần nói. Phỏng vấn là kỹ năng nói dưới áp lực — chỉ đọc câu trả lời trong đầu không tạo được kỹ năng đó.
@@ -48,7 +48,7 @@ Ngày kiểm link: 2026-12-29. Đã mở được trang; **chưa phát thử vid
 
 ---
 
-## Buổi 29.1 — CV hoàn chỉnh
+## Phiên 29.1 — CV hoàn chỉnh
 
 **Thời lượng:** 45 phút
 
@@ -107,7 +107,7 @@ Viết lại phần Summary (3 câu) cho một vị trí **khác** với vị tr
 
 ---
 
-## Buổi 29.2 — Email ứng tuyển
+## Phiên 29.2 — Email ứng tuyển
 
 **Thời lượng:** 40 phút
 
@@ -164,7 +164,7 @@ Lưu ý quan hệ: nếu không biết tên người nhận, dùng `Dear Hiring 
 
 ---
 
-## Buổi 29.3 — Trình bày dự án tiêu biểu
+## Phiên 29.3 — Trình bày dự án tiêu biểu
 
 **Thời lượng:** 45 phút
 
@@ -221,11 +221,11 @@ Nếu phần công nghệ chung nhiều hơn: viết lại 1–2 câu để tậ
 
 ### Nếu không ghi âm được
 
-Ghi "Buổi 29.3 — phần nói chưa đánh giá". Nộp từ khóa 4 phần. Không đánh dấu đạt tiêu chí nói.
+Ghi "Phiên 29.3 — phần nói chưa đánh giá". Nộp từ khóa 4 phần. Không đánh dấu đạt tiêu chí nói.
 
 ---
 
-## Buổi 29.4 — Trả lời câu hỏi hành vi theo STAR
+## Phiên 29.4 — Trả lời câu hỏi hành vi theo STAR
 
 **Thời lượng:** 50 phút
 
@@ -287,7 +287,7 @@ Nhận một câu hỏi hành vi **chưa chuẩn bị** (do mentor hoặc bạn 
 
 ---
 
-## Buổi 29.5 — Hỏi lại nhà tuyển dụng
+## Phiên 29.5 — Hỏi lại nhà tuyển dụng
 
 **Thời lượng:** 35 phút
 
@@ -303,7 +303,7 @@ Ba loại câu hỏi và tác dụng:
 | Về nhóm | Cách làm việc, ai review code, ai quyết định | Bạn sẽ hòa nhập được |
 | Về quy trình | Release thế nào, on-call ra sao | Bạn hiểu công việc thật |
 
-**Không** hỏi ở buổi đầu: lương chi tiết, nghỉ phép, làm thêm giờ — trừ khi họ hỏi trước hoặc đã đến vòng đàm phán.
+**Không** hỏi ở phiên đầu: lương chi tiết, nghỉ phép, làm thêm giờ — trừ khi họ hỏi trước hoặc đã đến vòng đàm phán.
 
 ### Bước 2 — Viết 4 câu hỏi (15 phút)
 
@@ -344,11 +344,11 @@ Không trả lời `No`. Nêu một điều bạn muốn làm rõ, theo hướng
 
 ---
 
-## Buổi 29.6 — Ôn và kiểm tra chuyển giao
+## Phiên 29.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 55 phút
 
-> **Cần ghi âm toàn bộ.** Đây là buổi quan trọng nhất của mô-đun.
+> **Cần ghi âm toàn bộ.** Đây là phiên quan trọng nhất của mô-đun.
 
 ### Phần 1 — Ôn nhanh (8 phút)
 
@@ -358,14 +358,14 @@ Không nhìn tài liệu, làm **một** việc: viết ra 4 chữ của STAR v�
 
 **Tình huống:** bạn ứng tuyển một vị trí ở công ty nước ngoài. Buổi phỏng vấn vòng 1 với hiring manager, 15 phút, qua video call.
 
-Cấu trúc buổi thử:
+Cấu trúc phiên thử:
 
 | Phút | Nội dung |
 |---|---|
 | 0–2 | Chào, giới thiệu bản thân ngắn (từ mô-đun 23) |
-| 2–7 | Trình bày dự án tiêu biểu (từ buổi 29.3) |
-| 7–12 | Hai câu hỏi hành vi (từ buổi 29.4) |
-| 12–14 | Bạn đặt 2–3 câu hỏi ngược (từ buổi 29.5) |
+| 2–7 | Trình bày dự án tiêu biểu (từ phiên 29.3) |
+| 7–12 | Hai câu hỏi hành vi (từ phiên 29.4) |
+| 12–14 | Bạn đặt 2–3 câu hỏi ngược (từ phiên 29.5) |
 | 14–15 | Kết thúc, cảm ơn |
 
 Ghi âm toàn bộ 15 phút. Nếu học một mình: tự đặt câu hỏi, chờ 3 giây, rồi trả lời — đừng trả lời ngay để giữ nhịp thật.
@@ -415,7 +415,7 @@ Nếu không có bản ghi âm: ghi **chưa đánh giá** toàn bộ phần nói
 
 ## Ghi chú cho mentor
 
-- **Nhắc lại mỗi buổi:** mô-đun này là mốc **năng lực ngôn ngữ**, không đảm bảo tuyển dụng. Đừng để người học hiểu "xong mô-đun 29 là ứng tuyển được".
+- **Nhắc lại mỗi phiên:** mô-đun này là mốc **năng lực ngôn ngữ**, không đảm bảo tuyển dụng. Đừng để người học hiểu "xong mô-đun 29 là ứng tuyển được".
 - **Tuyệt đối không gợi ý bịa thành tích**, kể cả để "cho đẹp CV". Nếu người học có ít kinh nghiệm: giúp họ kể **chính xác** việc họ làm, nhỏ đến đâu cũng được.
 - S14 có nhân vật không làm IT. Không chấm người học theo tiêu chuẩn nội dung của S14.
 - Lỗi phổ biến: phần S quá dài, phần A quá ngắn. Sửa bằng cách bấm giờ từng phần.

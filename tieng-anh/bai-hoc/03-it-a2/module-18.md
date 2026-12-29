@@ -1,12 +1,12 @@
 # Mô-đun 18 — Nhờ giúp và giải thích cho đồng nghiệp
 
-> Chặng 3 · Mô-đun 18 · 6 buổi
+> Chặng 3 · Mô-đun 18 · 6 phiên
 > Nguồn: S06, S09
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Nhờ giúp lịch sự bằng 6 khung câu khác mức độ
 2. Giải thích một vấn đề cho đồng nghiệp trong 5 câu
@@ -28,11 +28,11 @@ Mô-đun này là mô-đun cuối chặng 3, dùng lại gần như toàn bộ c
 - **Mô-đun 16** — mô tả lỗi, expected/actual
 - **Mô-đun 17** — đọc và giải thích tài liệu
 
-Nếu mô-đun nào ở trên bạn chưa làm, làm lại buổi ôn của mô-đun đó trước. Mô-đun 18 là bài ráp, không dạy cấu trúc mới.
+Nếu mô-đun nào ở trên bạn chưa làm, làm lại phiên ôn của mô-đun đó trước. Mô-đun 18 là bài ráp, không dạy cấu trúc mới.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 35–45 phút. Làm theo thứ tự.
+Mỗi phiên 35–45 phút. Làm theo thứ tự.
 
 **Về nguồn S06:** mở [freeCodeCamp — A2 English for Developers](https://www.freecodecamp.org/learn/a2-english-for-developers), chọn các hội thoại về nhờ giúp, trao đổi kỹ thuật, làm việc cặp. Trang tải nội dung động nên tài liệu này không ghi URL từng task.
 
@@ -42,7 +42,7 @@ Mỗi buổi 35–45 phút. Làm theo thứ tự.
 
 ---
 
-## Buổi 18.1 — Nhờ giúp lịch sự
+## Phiên 18.1 — Nhờ giúp lịch sự
 
 **Thời lượng:** 35 phút
 
@@ -99,7 +99,7 @@ Viết 2 câu nhờ giúp cho một người **bạn chưa từng nói chuyện*
 
 ---
 
-## Buổi 18.2 — Giải thích vấn đề cho người khác
+## Phiên 18.2 — Giải thích vấn đề cho người khác
 
 **Thời lượng:** 40 phút
 
@@ -153,7 +153,7 @@ Giải thích **cùng một vấn đề** cho một người **không làm kỹ 
 
 ---
 
-## Buổi 18.3 — Trả lời khi được hỏi
+## Phiên 18.3 — Trả lời khi được hỏi
 
 **Thời lượng:** 35 phút
 
@@ -199,7 +199,7 @@ Với câu trả lời kiểu "không giúp được": kiểm xem bạn có nêu
 
 ---
 
-## Buổi 18.4 — Trao đổi qua lại nhiều lượt
+## Phiên 18.4 — Trao đổi qua lại nhiều lượt
 
 **Thời lượng:** 40 phút
 
@@ -252,7 +252,7 @@ Viết vào `bai-luyen/18-hoi-thoai.md`.
 
 ---
 
-## Buổi 18.5 — Đóng vai: pair debugging bằng tiếng Anh
+## Phiên 18.5 — Đóng vai: pair debugging bằng tiếng Anh
 
 **Thời lượng:** 45 phút
 
@@ -311,7 +311,7 @@ Nếu nội dung kỹ thuật vượt hiểu biết của bạn: **đơn giản 
 
 ---
 
-## Buổi 18.6 — Ôn chặng 3 và kiểm tra chuyển chặng
+## Phiên 18.6 — Ôn chặng 3 và kiểm tra chuyển chặng
 
 **Thời lượng:** 45 phút
 
@@ -388,11 +388,11 @@ Chỉ xét qua chặng khi có **cả ba**:
 
 Không xét qua chặng vì:
 
-- đã làm hết 6 buổi
+- đã làm hết 6 phiên
 - điểm bài viết cao
 - đã đọc xong tài liệu
 
-Nếu không có audio, phần nói **chưa đánh giá** — không đánh dấu đạt điều kiện 1 và 3. Bố trí một buổi đánh giá lại có ghi âm trước khi sang chặng 4.
+Nếu không có audio, phần nói **chưa đánh giá** — không đánh dấu đạt điều kiện 1 và 3. Bố trí một phiên đánh giá lại có ghi âm trước khi sang chặng 4.
 
 ---
 
@@ -407,8 +407,8 @@ Nếu không có audio, phần nói **chưa đánh giá** — không đánh dấ
   - hội thoại thành hai đoạn độc thoại, không nối lượt
   - dùng *I tried everything* thay vì nêu cụ thể đã thử gì
 - **Không sửa:** chọn *Can you* hay *Could you*; nói *I'm not sure* — thừa nhận chưa biết là hành vi đúng trong pair debugging; đổi thứ tự các lượt nếu mạch vẫn hợp lý.
-- **Về điều kiện chuyển chặng:** một bài nói 10 lượt **không đủ** để kết luận. Cần thêm ít nhất một nhiệm vụ mới ở buổi đánh giá bổ sung. Ghi rõ bằng chứng nào đã có, bằng chứng nào còn thiếu.
+- **Về điều kiện chuyển chặng:** một bài nói 10 lượt **không đủ** để kết luận. Cần thêm ít nhất một nhiệm vụ mới ở phiên đánh giá bổ sung. Ghi rõ bằng chứng nào đã có, bằng chứng nào còn thiếu.
 - Nếu người học đọc nguyên kịch bản đã viết ở Phần 2: ghi rõ "chưa đạt điều kiện 1", cho làm lại với tình huống khác.
 - Nếu người học nói tốt nhưng viết yếu: ghi riêng từng kỹ năng. Không dùng điểm viết để bù điểm nói.
 - Không đưa câu điều kiện loại 2, loại 3 hay đảo ngữ vào bài sửa — ngoài phạm vi chặng 3.
-- Sang chặng 4 (mô-đun 19) chỉ sau khi có bằng chứng ở cả ba điều kiện trên, không dựa vào số buổi đã làm.
+- Sang chặng 4 (mô-đun 19) chỉ sau khi có bằng chứng ở cả ba điều kiện trên, không dựa vào số phiên đã làm.

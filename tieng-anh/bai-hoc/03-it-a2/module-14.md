@@ -1,12 +1,12 @@
 # Mô-đun 14 — Cập nhật việc đã làm, đang làm, sắp làm
 
-> Chặng 3 · Mô-đun 14 · 6 buổi
+> Chặng 3 · Mô-đun 14 · 6 phiên
 > Nguồn: S06, S08
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Dùng đúng cấu trúc **done / doing / next** khi cập nhật tiến độ
 2. Kể việc đã xong bằng quá khứ đơn, 6 câu
@@ -31,17 +31,17 @@ Nếu bạn chưa chắc quá khứ đơn của động từ bất quy tắc (*w
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Làm theo thứ tự.
+Mỗi phiên 30–40 phút. Làm theo thứ tự.
 
 **Về nguồn S06:** mở [freeCodeCamp — A2 English for Developers](https://www.freecodecamp.org/learn/a2-english-for-developers), chọn các hội thoại về cập nhật công việc, báo cáo tiến độ, trao đổi trong nhóm. Trang tải nội dung động nên tài liệu này không ghi URL từng task.
 
 **Về nguồn S08:** [English for emails](https://learnenglish.britishcouncil.org/free-resources/business/english-emails) — dùng các unit nói về sắp xếp công việc và cập nhật tiến độ. Chỉ lấy phần cấu trúc câu, không chép nguyên văn.
 
-**Quan trọng:** cả ba thì trong mô-đun này đã học ở chặng 2. Buổi học **không dạy lại lý thuyết**, chỉ luyện ghép ba thì vào một bản cập nhật duy nhất. Đây là kỹ năng thật khi họp standup.
+**Quan trọng:** cả ba thì trong mô-đun này đã học ở chặng 2. Phiên học **không dạy lại lý thuyết**, chỉ luyện ghép ba thì vào một bản cập nhật duy nhất. Đây là kỹ năng thật khi họp standup.
 
 ---
 
-## Buổi 14.1 — Cấu trúc done / doing / next
+## Phiên 14.1 — Cấu trúc done / doing / next
 
 **Thời lượng:** 35 phút
 
@@ -98,7 +98,7 @@ Tự viết một bản cập nhật 3 dòng **mới** (không dùng lại 5 dò
 
 ---
 
-## Buổi 14.2 — Quá khứ đơn cho việc đã xong
+## Phiên 14.2 — Quá khứ đơn cho việc đã xong
 
 **Thời lượng:** 35 phút
 
@@ -154,7 +154,7 @@ Dùng công việc thật nếu tiện. Nếu không, dùng tình huống mô ph
 
 ---
 
-## Buổi 14.3 — Hiện tại tiếp diễn cho việc đang làm
+## Phiên 14.3 — Hiện tại tiếp diễn cho việc đang làm
 
 **Thời lượng:** 30 phút
 
@@ -203,7 +203,7 @@ Viết 3 câu về việc **nhóm bạn** đang làm (dùng *we're*), không ph�
 
 ---
 
-## Buổi 14.4 — *Be going to* cho việc sắp làm
+## Phiên 14.4 — *Be going to* cho việc sắp làm
 
 **Thời lượng:** 30 phút
 
@@ -250,7 +250,7 @@ Ghi câu trả lời ngay dưới mỗi tình huống trong cùng file.
 
 ---
 
-## Buổi 14.5 — Viết bản cập nhật tiến độ 8 dòng
+## Phiên 14.5 — Viết bản cập nhật tiến độ 8 dòng
 
 **Thời lượng:** 40 phút
 
@@ -304,7 +304,7 @@ Viết bản cập nhật 8 dòng cho một task **khác** — lần này **có*
 
 ---
 
-## Buổi 14.6 — Ôn và kiểm tra chuyển giao
+## Phiên 14.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 

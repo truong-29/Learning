@@ -1,14 +1,14 @@
 # Mô-đun 24 — Mô phỏng một tuần làm việc
 
-> Chặng 4 · Mô-đun 24 · 6 buổi
+> Chặng 4 · Mô-đun 24 · 6 phiên
 > Nguồn: S07 (freeCodeCamp — B1 English for Developers, B1 do nguồn công bố); S09 (British Council — B1 speaking, B1 do nguồn công bố)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Đây là **bài tích hợp cuối chặng 4**. Năm buổi đầu, mỗi buổi là một ngày trong tuần làm việc. Buổi 6 là kiểm tra chuyển chặng.
+Đây là **bài tích hợp cuối chặng 4**. Năm phiên đầu, mỗi phiên là một ngày trong tuần làm việc. Phiên 6 là kiểm tra chuyển chặng.
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Nhận việc và hỏi rõ yêu cầu trước khi bắt đầu
 2. Cập nhật tiến độ ngắn gọn, có mốc và mức hoàn thành
@@ -23,7 +23,7 @@ Sau 6 buổi, bạn có thể:
 
 Mô-đun này dùng lại toàn bộ chặng 4:
 
-| Từ mô-đun | Dùng ở buổi nào trong tuần |
+| Từ mô-đun | Dùng ở phiên nào trong tuần |
 |---|---|
 | 19 — kể kinh nghiệm, tiến trình | 24.2, 24.5 |
 | 20 — trở ngại, nguyên nhân, kế hoạch, ước lượng | 24.3 |
@@ -31,13 +31,13 @@ Mô-đun này dùng lại toàn bộ chặng 4:
 | 22 — họp và tóm tắt đầu việc | 24.1, 24.4, 24.5 |
 | 23 — kinh nghiệm thật, số liệu thật | 24.2, 24.5 |
 
-Nếu buổi nào ở trên còn yếu, ghi vào `so-on/loi-lap-lai.md` và xử lý ở buổi 24.6. Không bỏ qua mô-đun nào rồi nhảy vào 24.
+Nếu phiên nào ở trên còn yếu, ghi vào `so-on/loi-lap-lai.md` và xử lý ở phiên 24.6. Không bỏ qua mô-đun nào rồi nhảy vào 24.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 45 phút, trừ buổi 24.6 là 60 phút.
+Mỗi phiên 45 phút, trừ phiên 24.6 là 60 phút.
 
-- Mỗi buổi là **một ngày trong tuần**, cùng một dự án xuyên suốt. Dùng một dự án thật của bạn để có nội dung thật.
+- Mỗi phiên là **một ngày trong tuần**, cùng một dự án xuyên suốt. Dùng một dự án thật của bạn để có nội dung thật.
 - Mở đầu bằng 5 phút ôn chủ động, không nhìn tài liệu.
 - Mỗi lượt chỉ trả lời **một** câu hỏi.
 - Không chuẩn bị trước câu trả lời cho phần đóng vai. Đây là điểm khác biệt so với các mô-đun trước.
@@ -45,7 +45,7 @@ Mỗi buổi 45 phút, trừ buổi 24.6 là 60 phút.
 
 ---
 
-## Buổi 24.1 — Thứ 2: nhận việc, hỏi rõ
+## Phiên 24.1 — Thứ 2: nhận việc, hỏi rõ
 
 **Thời lượng:** 45 phút
 
@@ -108,13 +108,13 @@ Nghe bản ghi âm. Ghi vào `so-on/loi-lap-lai.md`:
 
 ---
 
-## Buổi 24.2 — Thứ 3: cập nhật tiến độ
+## Phiên 24.2 — Thứ 3: cập nhật tiến độ
 
 **Thời lượng:** 45 phút
 
 ### Bước 1 — Ôn chủ động (5 phút)
 
-Không nhìn tài liệu: nói lại việc bạn nhận ở buổi 24.1, kèm hạn đã chốt.
+Không nhìn tài liệu: nói lại việc bạn nhận ở phiên 24.1, kèm hạn đã chốt.
 
 ### Bước 2 — Ba phần của một cập nhật tốt (10 phút)
 
@@ -174,7 +174,7 @@ Câu trả lời phải có ước lượng và phần còn lại cụ thể. Kh
 
 ---
 
-## Buổi 24.3 — Thứ 4: gặp trở ngại, báo cáo
+## Phiên 24.3 — Thứ 4: gặp trở ngại, báo cáo
 
 **Thời lượng:** 45 phút
 
@@ -236,7 +236,7 @@ Câu thứ hai kiểm tra khả năng xử lý biến thể. Câu trả lời ph
 
 ---
 
-## Buổi 24.4 — Thứ 5: họp, nêu ý kiến
+## Phiên 24.4 — Thứ 5: họp, nêu ý kiến
 
 **Thời lượng:** 45 phút
 
@@ -296,7 +296,7 @@ Nghe bản ghi âm. Kiểm 3 điểm:
 
 ---
 
-## Buổi 24.5 — Thứ 6: tổng kết tuần
+## Phiên 24.5 — Thứ 6: tổng kết tuần
 
 **Thời lượng:** 45 phút
 
@@ -347,7 +347,7 @@ Nói bản tổng kết trong 90 giây, chỉ nhìn 5 từ khóa. Ghi âm. Nghe 
 
 ---
 
-## Buổi 24.6 — Ôn chặng 4 và kiểm tra chuyển chặng
+## Phiên 24.6 — Ôn chặng 4 và kiểm tra chuyển chặng
 
 **Thời lượng:** 60 phút
 
@@ -432,10 +432,10 @@ Chưa qua thì ghi rõ tiêu chí nào chưa đạt, ôn lại mô-đun tương 
 ## Ghi chú cho mentor
 
 - Đây là bài tích hợp, không phải bài ôn từ vựng. Đừng cho xem trước tình huống. Mục đích là đo khả năng xử lý khi chưa chuẩn bị.
-- Giữ cùng một dự án xuyên suốt 5 buổi đầu để người học có ngữ cảnh thật. Nếu người học không có dự án thật, dùng dự án giả định nhưng ghi rõ là giả định.
+- Giữ cùng một dự án xuyên suốt 5 phiên đầu để người học có ngữ cảnh thật. Nếu người học không có dự án thật, dùng dự án giả định nhưng ghi rõ là giả định.
 - Lỗi ưu tiên sửa: nói "yes" khi chưa hiểu; báo cáo tiến độ mơ hồ; nêu vấn đề mà không đề nghị. Đây là ba lỗi gây thiệt hại thật trong công việc.
 - Khi người học đứng ở nhiệm vụ 3 hoặc 4: đợi 10 giây, rồi đưa **một** từ khóa. Không đưa cả câu, không đổi sang tiếng Việt ngay.
 - Không tự cấp nhãn B1 sau mô-đun này. Ghi bằng chứng cụ thể vào `so-danh-gia/chang-4.md`, không ghi kết luận trình độ.
-- Nếu không có audio cho phần nghe ở bất kỳ buổi nào: ghi "chưa đánh giá", không lấp bằng điểm viết.
+- Nếu không có audio cho phần nghe ở bất kỳ phiên nào: ghi "chưa đánh giá", không lấp bằng điểm viết.
 - Nguồn S07 là ứng dụng tải động, S09 là trang danh mục: mở đúng hoạt động, ghi URL thật và trạng thái vào `NGUON-TAI-LIEU.md`. Không đoán URL.
 - Media chưa kiểm playback trên máy người học.

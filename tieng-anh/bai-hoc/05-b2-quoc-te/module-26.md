@@ -1,12 +1,12 @@
 # Mô-đun 26 — Đọc lập luận, bằng chứng, quan điểm
 
-> Chặng 5 · Mô-đun 26 · 6 buổi
+> Chặng 5 · Mô-đun 26 · 6 phiên
 > Nguồn: S11 (B2 reading); S16 (C1 reading) chỉ là phần thử thách
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Đọc một bài B2 và chỉ ra **luận điểm chính** của tác giả trong một câu
 2. Tách **bằng chứng** khỏi **ý kiến** trong cùng một đoạn
@@ -32,7 +32,7 @@ Sau 6 buổi, bạn có thể:
 
 Ngày kiểm link: 2026-12-29. Đã mở được trang danh mục; **chưa mở từng bài cụ thể**. Tự chọn bài trong danh mục và ghi tiêu đề vào `so-on/nguon-da-dung.md`.
 
-**S16 là nội dung C1 — thử thách, không phải chuẩn bắt buộc.** Nếu đọc S16 quá khó, bỏ buổi 26.5 và dùng thêm một bài B2 khác. Ghi rõ lựa chọn đó.
+**S16 là nội dung C1 — thử thách, không phải chuẩn bắt buộc.** Nếu đọc S16 quá khó, bỏ phiên 26.5 và dùng thêm một bài B2 khác. Ghi rõ lựa chọn đó.
 
 ## Cách học mô-đun này
 
@@ -43,7 +43,7 @@ Ngày kiểm link: 2026-12-29. Đã mở được trang danh mục; **chưa mở
 
 ---
 
-## Buổi 26.1 — Nhận diện luận điểm chính
+## Phiên 26.1 — Nhận diện luận điểm chính
 
 **Thời lượng:** 40 phút
 
@@ -109,11 +109,11 @@ Chọn bài thứ tư **chưa đọc** và tìm luận điểm trong 4 phút. Kh
 
 ---
 
-## Buổi 26.2 — Nhận diện bằng chứng
+## Phiên 26.2 — Nhận diện bằng chứng
 
 **Thời lượng:** 40 phút
 
-> Dùng **một** bài trong S11, dài hơn bài ở buổi 26.1.
+> Dùng **một** bài trong S11, dài hơn bài ở phiên 26.1.
 
 ### Bước 1 — Ba loại bằng chứng (8 phút)
 
@@ -166,11 +166,11 @@ The article would be stronger if it included ...
 
 ---
 
-## Buổi 26.3 — Phân biệt ý tác giả và suy luận riêng
+## Phiên 26.3 — Phân biệt ý tác giả và suy luận riêng
 
 **Thời lượng:** 40 phút
 
-> Dùng lại bài ở buổi 26.2. Đây là buổi quan trọng nhất của mô-đun — kỹ năng này quyết định điểm IELTS Reading.
+> Dùng lại bài ở phiên 26.2. Đây là phiên quan trọng nhất của mô-đun — kỹ năng này quyết định điểm IELTS Reading.
 
 ### Bước 1 — Vì sao phải tách (7 phút)
 
@@ -233,7 +233,7 @@ Chọn một đoạn 3 câu **bất kỳ** trong bài và viết một câu suy 
 
 ---
 
-## Buổi 26.4 — Đọc bài B2 và tóm tắt 5 câu
+## Phiên 26.4 — Đọc bài B2 và tóm tắt 5 câu
 
 **Thời lượng:** 45 phút
 
@@ -292,11 +292,11 @@ Mỗi câu 12–20 từ. Không chép câu tác giả.
 
 ---
 
-## Buổi 26.5 — Đọc bài C1 (thử thách, có thể bỏ)
+## Phiên 26.5 — Đọc bài C1 (thử thách, có thể bỏ)
 
 **Thời lượng:** 45 phút
 
-> **Đây là nội dung C1 — thử thách, không bắt buộc.** Nếu thấy quá sức, bỏ buổi này và đọc thêm một bài B2 trong S11. Ghi rõ lựa chọn vào `so-on/doc-lap-luan.md`.
+> **Đây là nội dung C1 — thử thách, không bắt buộc.** Nếu thấy quá sức, bỏ phiên này và đọc thêm một bài B2 trong S11. Ghi rõ lựa chọn vào `so-on/doc-lap-luan.md`.
 > Dùng S16, chọn bài về văn hóa kinh doanh hoặc phản hồi công việc.
 
 ### Bước 1 — Đặt kỳ vọng đúng (5 phút)
@@ -325,7 +325,7 @@ The writer seems sceptical about ... because the article uses the phrase ...
 
 ### Bước 4 — Tóm tắt 5 câu và ghi phần chưa hiểu (13 phút)
 
-Viết 5 câu tóm tắt như buổi 26.4. Sau đó ghi riêng **danh sách phần chưa hiểu** — càng cụ thể càng tốt.
+Viết 5 câu tóm tắt như phiên 26.4. Sau đó ghi riêng **danh sách phần chưa hiểu** — càng cụ thể càng tốt.
 
 ```
 Chưa hiểu: đoạn 3, câu bắt đầu bằng "Whereas ..." — không rõ tác giả so sánh cái gì với cái gì.
@@ -351,15 +351,15 @@ Nếu không: ghi lý do và quay lại S11 cho tới khi S11 dễ hơn rõ rệ
 
 ### Ghi chú về nguồn
 
-S16 do nguồn công bố ở mức C1. **Không** đánh dấu bạn đã đạt C1 sau buổi này. Đọc được một bài C1 có hỗ trợ không phải bằng chứng trình độ C1.
+S16 do nguồn công bố ở mức C1. **Không** đánh dấu bạn đã đạt C1 sau phiên này. Đọc được một bài C1 có hỗ trợ không phải bằng chứng trình độ C1.
 
 ---
 
-## Buổi 26.6 — Ôn và kiểm tra chuyển giao
+## Phiên 26.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 50 phút
 
-> Dùng **một bài mới** trong S11, chưa đọc ở bất kỳ buổi nào.
+> Dùng **một bài mới** trong S11, chưa đọc ở bất kỳ phiên nào.
 
 ### Phần 1 — Ôn nhanh (10 phút)
 
@@ -371,7 +371,7 @@ Không nhìn tài liệu, làm **một** việc: viết ra 4 từ nối lập lu
 
 Đọc bài mới trong 8 phút, không tra từ. Sau đó viết:
 
-1. Tóm tắt 5 câu (theo khung buổi 26.4)
+1. Tóm tắt 5 câu (theo khung phiên 26.4)
 2. Hai câu thuộc về tác giả, hai câu thuộc về bạn — ghi rõ nhóm
 3. Một câu trả lời cho sếp: bài này có liên quan gì đến nhóm bạn
 
@@ -422,6 +422,6 @@ Ghi vào `so-danh-gia/module-26.md`:
 - **Không chấm điểm đọc bằng số từ đã tra.** Người tra 20 từ và hiểu sai luận điểm kém hơn người tra 3 từ và hiểu đúng.
 - Lỗi phổ biến nhất ở B2: đọc đúng từng câu nhưng gộp sai luận điểm. Sửa bằng cách hỏi "câu này là bằng chứng cho ý nào?".
 - Không sửa lỗi phong cách viết tóm tắt trước khi kiểm nội dung đúng. Đúng ý trước, đẹp sau.
-- S16 là thử thách. Nếu người học muốn bỏ buổi 26.5, đồng ý ngay và ghi lý do — không tạo cảm giác tụt lại.
-- Không dùng bài đã đọc ở buổi trước cho bài kiểm tra 26.6. Ghi tiêu đề bài kiểm tra vào `so-danh-gia/de-giu-lai.md` nếu muốn dùng lại cho đánh giá sau này.
+- S16 là thử thách. Nếu người học muốn bỏ phiên 26.5, đồng ý ngay và ghi lý do — không tạo cảm giác tụt lại.
+- Không dùng bài đã đọc ở phiên trước cho bài kiểm tra 26.6. Ghi tiêu đề bài kiểm tra vào `so-danh-gia/de-giu-lai.md` nếu muốn dùng lại cho đánh giá sau này.
 - Chủ đề S11 không phải IT — đừng đổi hết sang bài kỹ thuật. Mục tiêu của mô-đun này là đọc lập luận nói chung.

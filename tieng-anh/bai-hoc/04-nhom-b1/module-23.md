@@ -1,12 +1,12 @@
 # Mô-đun 23 — CV, giới thiệu bản thân, kinh nghiệm
 
-> Chặng 4 · Mô-đun 23 · 6 buổi
+> Chặng 4 · Mô-đun 23 · 6 phiên
 > Nguồn: S14 (British Council — You're Hired, B1–B2 do nguồn công bố); D08 (You're Hired — Episode 05, B1–B2); D09 (A CV, B2 — dùng có hỗ trợ)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link và media **chưa kiểm lại trong lần soạn này**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · link và media **chưa kiểm lại trong lần soạn này**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Hiểu cấu trúc một CV tiếng Anh và biết phần nào bắt buộc, phần nào bỏ
 2. Mô tả kinh nghiệm bằng động từ hành động cụ thể, không dùng câu chung chung
@@ -37,7 +37,7 @@ Cách xử lý khi kinh nghiệm còn ít:
 
 ## Cách học mô-đun này
 
-Mỗi buổi 40–45 phút.
+Mỗi phiên 40–45 phút.
 
 - Mở đầu bằng 5 phút ôn chủ động, không nhìn tài liệu.
 - Mỗi lượt chỉ trả lời **một** câu hỏi.
@@ -47,7 +47,7 @@ Mỗi buổi 40–45 phút.
 
 ---
 
-## Buổi 23.1 — Cấu trúc CV tiếng Anh
+## Phiên 23.1 — Cấu trúc CV tiếng Anh
 
 **Thời lượng:** 40 phút
 
@@ -100,13 +100,13 @@ Viết dàn ý CV của bạn ra giấy, chỉ có **tiêu đề và gạch đ�
 
 ---
 
-## Buổi 23.2 — Mô tả kinh nghiệm bằng động từ hành động
+## Phiên 23.2 — Mô tả kinh nghiệm bằng động từ hành động
 
 **Thời lượng:** 40 phút
 
 ### Bước 1 — Ôn chủ động (5 phút)
 
-Không nhìn tài liệu: đọc lại dàn ý CV ở buổi 23.1 bằng lời, 4 phần.
+Không nhìn tài liệu: đọc lại dàn ý CV ở phiên 23.1 bằng lời, 4 phần.
 
 ### Bước 2 — Mười động từ hành động (15 phút)
 
@@ -162,7 +162,7 @@ Viết lại 3 dòng CV của một **đồng nghiệp giả định** từ mô 
 
 ---
 
-## Buổi 23.3 — Viết phần Experience
+## Phiên 23.3 — Viết phần Experience
 
 **Thời lượng:** 45 phút
 
@@ -225,13 +225,13 @@ Rồi đưa mentor đọc. Mentor chỉ ra dòng yếu nhất, không viết l�
 
 ---
 
-## Buổi 23.4 — Tell me about yourself
+## Phiên 23.4 — Tell me about yourself
 
 **Thời lượng:** 45 phút
 
 ### Bước 1 — Ôn chủ động (5 phút)
 
-Không nhìn tài liệu: đọc mục Experience ở buổi 23.3 bằng lời, không nhìn giấy.
+Không nhìn tài liệu: đọc mục Experience ở phiên 23.3 bằng lời, không nhìn giấy.
 
 ### Bước 2 — Học từ câu trả lời mẫu (15 phút)
 
@@ -280,7 +280,7 @@ Nói 8 câu, chỉ nhìn 8 từ khóa. Ghi âm, mục tiêu 90–120 giây. Nghe
 
 ---
 
-## Buổi 23.5 — Kể thành tích có số liệu
+## Phiên 23.5 — Kể thành tích có số liệu
 
 **Thời lượng:** 40 phút
 
@@ -332,7 +332,7 @@ Mentor hỏi "How do you know that number?" với 2 trong 4 câu. Bạn trả l�
 
 ---
 
-## Buổi 23.6 — Ôn và kiểm tra chuyển giao
+## Phiên 23.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 45 phút
 
@@ -398,7 +398,7 @@ Nếu không ghi âm được: ghi rõ phần nói **chưa đánh giá**.
 
 ## Ghi chú cho mentor
 
-- **Không bịa thành tích** là quy tắc cứng của mô-đun này. Nếu phát hiện số liệu không có thật, dừng buổi và yêu cầu viết lại từ dữ kiện thật. Đừng chỉ sửa câu chữ.
+- **Không bịa thành tích** là quy tắc cứng của mô-đun này. Nếu phát hiện số liệu không có thật, dừng phiên và yêu cầu viết lại từ dữ kiện thật. Đừng chỉ sửa câu chữ.
 - Khi người học nói "em không có thành tích gì": chỉ ra rằng việc nhỏ có thật vẫn dùng được (sửa bug, viết tài liệu, dựng CI cho nhóm nhỏ). Đừng để họ phóng đại vì tưởng không đủ.
 - D09 là bài B2: dùng làm mẫu bố cục có hỗ trợ. Không yêu cầu người học đạt mức câu như bài mẫu. Không chép câu mẫu vào bài nộp.
 - D08 có nhân vật ứng tuyển quản lý bán hàng, không phải lập trình viên. Chỉ lấy kỹ năng tổ chức câu trả lời, rồi chuyển sang ví dụ IT thật của người học.

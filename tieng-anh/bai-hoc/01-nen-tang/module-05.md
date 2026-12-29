@@ -1,13 +1,13 @@
 # Mô-đun 05 — Hiện tại đơn, thói quen, câu hỏi do/does
 
-> Chặng 1 · Mô-đun 05 · 6 buổi
+> Chặng 1 · Mô-đun 05 · 6 phiên
 > Nguồn: D04, S01
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link D04 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
-> Cách dùng nguồn: D04 dùng ở buổi 05.1 và 05.3 (bài tập tương tác trên trang); S01 dùng tùy chọn ở buổi 05.5.
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · link D04 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
+> Cách dùng nguồn: D04 dùng ở phiên 05.1 và 05.3 (bài tập tương tác trên trang); S01 dùng tùy chọn ở phiên 05.5.
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Kể thói quen hằng ngày bằng hiện tại đơn, chia đúng ngôi thứ ba
 2. Nói câu phủ định với don't / doesn't
@@ -25,7 +25,7 @@ Cần mô-đun 02 (câu có be) và mô-đun 03 (giờ, thứ, at/in/on).
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút.
+Mỗi phiên 30–40 phút.
 
 Đây là mô-đun nặng nhất chặng 1 về ngữ pháp. Nhưng đừng học bảng chia động từ — học **câu về chính bạn**. Mỗi câu bạn viết phải là việc bạn thật sự làm.
 
@@ -33,7 +33,7 @@ D04 là bài tham chiếu. Đọc phần giải thích trên trang **sau khi** �
 
 ---
 
-## Buổi 05.1 — Hiện tại đơn: khẳng định và ngôi thứ ba +s
+## Phiên 05.1 — Hiện tại đơn: khẳng định và ngôi thứ ba +s
 
 **Thời lượng:** 35 phút
 
@@ -90,7 +90,7 @@ She goes to the client office on Tuesdays.
 
 Viết câu 1 trước. Xong mới viết câu 2.
 
-**Chưa chấm giờ và giới từ ở buổi này** — đó là nội dung mô-đun 03, đã học. Ở đây chỉ chấm **dạng động từ**.
+**Chưa chấm giờ và giới từ ở phiên này** — đó là nội dung mô-đun 03, đã học. Ở đây chỉ chấm **dạng động từ**.
 
 ### Bước 4 — Soát lỗi -s (3 phút)
 
@@ -112,7 +112,7 @@ Nếu bạn có câu "She work in QA" → thiếu -s. Đây là lỗi **ngữ ph
 
 ---
 
-## Buổi 05.2 — Phủ định: don't / doesn't
+## Phiên 05.2 — Phủ định: don't / doesn't
 
 **Thời lượng:** 30 phút
 
@@ -129,7 +129,7 @@ he / she / it        +  doesn't +  động từ nguyên dạng
 She works on Saturdays.     →  She doesn't work on Saturdays.
 ```
 
-Không nói "She doesn't works". Đây là lỗi số một ở buổi này. Lý do: -s đã "chuyển" sang doesn't rồi, động từ chính trở về nguyên dạng.
+Không nói "She doesn't works". Đây là lỗi số một ở phiên này. Lý do: -s đã "chuyển" sang doesn't rồi, động từ chính trở về nguyên dạng.
 
 Cách nhớ: **-s chỉ xuất hiện một lần** trong câu. Hoặc ở động từ chính, hoặc ở doesn't. Không bao giờ cả hai.
 
@@ -162,7 +162,7 @@ Viết câu 1 trước, rồi mới sang câu 2.
 
 ### Bước 4 — Đổi qua lại (3 phút)
 
-Lấy 3 câu ở buổi 05.1, đổi sang phủ định. Sau đó đổi **ngược lại** về khẳng định. Việc đổi hai chiều giúp bạn thấy -s di chuyển thế nào.
+Lấy 3 câu ở phiên 05.1, đổi sang phủ định. Sau đó đổi **ngược lại** về khẳng định. Việc đổi hai chiều giúp bạn thấy -s di chuyển thế nào.
 
 ### Sản phẩm cần nộp
 
@@ -178,7 +178,7 @@ Lấy 3 câu ở buổi 05.1, đổi sang phủ định. Sau đó đổi **ngư�
 
 ---
 
-## Buổi 05.3 — Câu hỏi Do / Does
+## Phiên 05.3 — Câu hỏi Do / Does
 
 **Thời lượng:** 40 phút
 
@@ -225,7 +225,7 @@ Who do you report to?
 How often do you deploy?
 ```
 
-Đây chính là phần còn thiếu ở buổi 02.4: lúc đó bạn chỉ hỏi được bằng be ("Where is your desk?"). Giờ bạn hỏi được về **hành động** ("Where do you work?").
+Đây chính là phần còn thiếu ở phiên 02.4: lúc đó bạn chỉ hỏi được bằng be ("Where is your desk?"). Giờ bạn hỏi được về **hành động** ("Where do you work?").
 
 ### Bước 4 — Viết 6 câu hỏi, trả lời và làm bài tập D04 (15 phút)
 
@@ -265,7 +265,7 @@ Nếu không tải được bài tập, ghi "chưa làm bài tương tác D04" v
 
 ---
 
-## Buổi 05.4 — Trạng từ tần suất
+## Phiên 05.4 — Trạng từ tần suất
 
 **Thời lượng:** 30 phút
 
@@ -335,7 +335,7 @@ Làm câu 1 trước. Xong mới sang câu 2.
 
 ---
 
-## Buổi 05.5 — Mô tả một ngày làm việc
+## Phiên 05.5 — Mô tả một ngày làm việc
 
 **Thời lượng:** 35 phút
 
@@ -386,7 +386,7 @@ Không cần đúng từng từ. Cần đúng **thì** (hiện tại đơn) và 
 
 Nếu phát được S01: nghe một đoạn ngắn, ghi lại **hai câu** nói về sinh hoạt hằng ngày.
 
-Nếu không phát được: bỏ qua bước này và ghi "Buổi 05.5 — không có audio, phần nghe chưa đánh giá". Không tự cho điểm.
+Nếu không phát được: bỏ qua bước này và ghi "Phiên 05.5 — không có audio, phần nghe chưa đánh giá". Không tự cho điểm.
 
 ### Sản phẩm cần nộp
 
@@ -403,7 +403,7 @@ Nếu không phát được: bỏ qua bước này và ghi "Buổi 05.5 — khô
 
 ---
 
-## Buổi 05.6 — Ôn và kiểm tra chuyển giao
+## Phiên 05.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 

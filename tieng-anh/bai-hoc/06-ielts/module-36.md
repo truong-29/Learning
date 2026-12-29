@@ -1,12 +1,12 @@
 # Mô-đun 36 — Luyện thi tổng hợp, ôn điểm yếu, đánh giá độ ổn định
 
-> Chặng 6 · Mô-đun 36 · 6 buổi
+> Chặng 6 · Mô-đun 36 · 6 phiên
 > Nguồn: S18 (IELTS Academic sample tasks), S19 (IELTS scoring in detail)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Làm một lượt mock Listening + Reading đúng thời lượng, ghi điểm thô và nhật ký lỗi
 2. Viết hai bài Writing trong 60 phút, đúng thứ tự và phân bổ thời gian
@@ -52,25 +52,25 @@ Một full mock đúng nghĩa gồm Listening 30 phút + Reading 60 phút + Writ
 
 Điều đó **vượt** khung 2 giờ/ngày. Vì vậy:
 
-- Mô-đun này **tách** mock thành nhiều buổi (36.1, 36.2, 36.3). Đó là **mock từng kỹ năng**, không phải một full mock liền.
+- Mô-đun này **tách** mock thành nhiều phiên (36.1, 36.2, 36.3). Đó là **mock từng kỹ năng**, không phải một full mock liền.
 - Nếu muốn một full mock liền, phải **sắp lịch riêng** ngoài khung ngày thường, và ghi rõ ngày giờ trong sổ.
-- **Không** gọi ba buổi rời là "một full mock". Ghi là "mock Listening", "mock Reading"…
+- **Không** gọi ba phiên rời là "một full mock". Ghi là "mock Listening", "mock Reading"…
 
 Đây là yêu cầu của chương trình, không phải khuyến nghị.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 55–75 phút, riêng 36.1 và 36.2 dài hơn. Sắp lịch riêng nếu cần.
+Mỗi phiên 55–75 phút, riêng 36.1 và 36.2 dài hơn. Sắp lịch riêng nếu cần.
 
 Nguyên tắc: **làm đúng điều kiện, ghi trung thực, không sửa điểm**. Một con số thấp có ích hơn một con số đẹp.
 
 ---
 
-## Buổi 36.1 — Mock Listening + Reading
+## Phiên 36.1 — Mock Listening + Reading
 
 **Thời lượng:** khoảng 100 phút, chia hai chặng nghỉ ngắn
 
-> **Trước khi bắt đầu:** kiểm tra `so-danh-gia/de-giu-lai.md`. Buổi này phải dùng đề **chưa gặp**. Nếu danh sách trống hoặc chỉ có đề đã làm, **dừng** và ghi thiếu dữ liệu — không lấy đề đã nhớ.
+> **Trước khi bắt đầu:** kiểm tra `so-danh-gia/de-giu-lai.md`. Phiên này phải dùng đề **chưa gặp**. Nếu danh sách trống hoặc chỉ có đề đã làm, **dừng** và ghi thiếu dữ liệu — không lấy đề đã nhớ.
 
 ### Bước 1 — Ghi điều kiện vào sổ (10 phút)
 
@@ -128,7 +128,7 @@ Bắt buộc ghi thêm ba dòng:
 
 ---
 
-## Buổi 36.2 — Mock Writing
+## Phiên 36.2 — Mock Writing
 
 **Thời lượng:** khoảng 75 phút
 
@@ -200,7 +200,7 @@ Nếu không có: ghi vào `so-danh-gia/module-36.md`: *"Writing chưa có đố
 
 ---
 
-## Buổi 36.3 — Mock Speaking
+## Phiên 36.3 — Mock Speaking
 
 **Thời lượng:** khoảng 50 phút
 
@@ -265,7 +265,7 @@ Bắt buộc thêm ba dòng:
 
 ---
 
-## Buổi 36.4 — Phân tích điểm yếu
+## Phiên 36.4 — Phân tích điểm yếu
 
 **Thời lượng:** 60 phút
 
@@ -328,7 +328,7 @@ Viết đúng một đoạn, khoảng 4 câu, theo mẫu nội dung sau (bằng 
 1. Kỹ năng nào có nhiều bằng chứng nhất, kỹ năng nào ít nhất
 2. Ba lỗi ưu tiên
 3. Điều **chưa** kết luận được vì thiếu dữ liệu
-4. Điều sẽ làm ở buổi 36.5
+4. Điều sẽ làm ở phiên 36.5
 
 Không viết "tôi đang ở band X". Không viết "tôi cần lên 7.0 trong Y tháng".
 
@@ -349,7 +349,7 @@ Không viết "tôi đang ở band X". Không viết "tôi cần lên 7.0 trong 
 
 ---
 
-## Buổi 36.5 — Ôn theo điểm yếu
+## Phiên 36.5 — Ôn theo điểm yếu
 
 **Thời lượng:** 70 phút
 
@@ -369,7 +369,7 @@ Bảng chọn:
 | `giới hạn từ` | Làm một bài điền từ, khoanh dòng giới hạn trước khi điền |
 | `chính tả` | Chép 15 từ đã viết sai, đúng chính tả, đọc to |
 | `nhầm False với NG` | Lấy 10 câu, chỉ phân loại T/F/NG, không cần làm bài đọc mới |
-| `trùng từ khóa` | Viết 5 câu hỏi sai vẫn chứa từ khóa đúng (bài tập của buổi 33.4) |
+| `trùng từ khóa` | Viết 5 câu hỏi sai vẫn chứa từ khóa đúng (bài tập của phiên 33.4) |
 | `hết giờ` | Làm 10 câu trong 12 phút, dừng đúng giờ |
 | Writing: Coherence | Viết 4 câu chủ đề cho 4 đoạn của một đề, không viết bài |
 | Writing: Grammar | Lấy 5 câu trong bài cũ, viết lại đúng, ghi lỗi gốc |
@@ -414,7 +414,7 @@ Vào `so-danh-gia/module-36.md`:
 
 ---
 
-## Buổi 36.6 — Đánh giá độ ổn định
+## Phiên 36.6 — Đánh giá độ ổn định
 
 **Thời lượng:** khoảng 90 phút, chia hai chặng
 
@@ -432,17 +432,17 @@ Nếu không còn đề nào qua được ba câu trên: ghi *"Thiếu đề ch�
 
 ### Bước 2 — Làm bài đánh giá (60 phút)
 
-Chọn **hai** kỹ năng để làm trong buổi này (không đủ thời gian cho cả bốn). Ưu tiên hai kỹ năng có nhiều bằng chứng nhất từ buổi 36.4, để so sánh được.
+Chọn **hai** kỹ năng để làm trong phiên này (không đủ thời gian cho cả bốn). Ưu tiên hai kỹ năng có nhiều bằng chứng nhất từ phiên 36.4, để so sánh được.
 
 Ví dụ: Reading 60 phút, hoặc Listening 30 phút + Speaking 15 phút.
 
 Ghi: số câu đúng / tổng, thời gian, điều kiện.
 
-Hai kỹ năng còn lại: sắp một buổi riêng, ghi vào sổ là `lần 2`. Khi đó vẫn gọi là "đánh giá độ ổn định, hai lần", không gọi là một full mock.
+Hai kỹ năng còn lại: sắp một phiên riêng, ghi vào sổ là `lần 2`. Khi đó vẫn gọi là "đánh giá độ ổn định, hai lần", không gọi là một full mock.
 
 ### Bước 3 — So sánh với các lần trước (15 phút)
 
-Đây là phần chính của buổi. Lập bảng:
+Đây là phần chính của phiên. Lập bảng:
 
 | Kỹ năng | Lần 1 (ngày) | Lần 2 (ngày) | Lần 3 (ngày) | Chênh lệch |
 |---|---|---|---|---|
@@ -510,7 +510,7 @@ Nếu thiếu đề chưa gặp: chặng 6 **chưa hoàn thành phần đánh gi
 
 ## Ghi chú cho mentor
 
-### Giới hạn đánh giá — phải nêu mỗi buổi
+### Giới hạn đánh giá — phải nêu mỗi phiên
 
 - **Điểm AI là ước lượng.** Mọi nhận xét phải có: bằng chứng, tiêu chí, phần không đánh giá được. Không gọi là "band".
 - **Không hứa band.** Không nói "làm xong chặng này bạn đạt 7.0". Chương trình đặt mục tiêu 7.0 overall nhưng không có căn cứ để hứa một mốc thời gian hay một kết quả.
@@ -518,7 +518,7 @@ Nếu thiếu đề chưa gặp: chặng 6 **chưa hoàn thành phần đánh gi
 - **Overall khác từng kỹ năng.** Chỉ tính overall khi cả bốn kỹ năng có bằng chứng **cùng loại**. Nếu Writing và Speaking chưa có đối chiếu độc lập, ghi `overall: chưa kết luận`.
 - **Số câu đúng không phải hằng số.** S19 ghi rõ số câu cần thiết thay đổi theo từng đề. Ghi số câu đúng là số liệu gốc; band chỉ là ước lượng có ghi chú.
 - **Bài luyện khác bài đánh giá.** Nghe lại, xem đáp án, sửa giữa bài → bài luyện. Chỉ bài một lần, đúng giờ, không trợ giúp mới là bài đánh giá.
-- **Đề mẫu khác full mock.** Ba buổi mock rời không phải một full mock liền. Nếu muốn full mock, sắp lịch riêng khoảng 2 giờ 45 phút và ghi ngày giờ.
+- **Đề mẫu khác full mock.** Ba phiên mock rời không phải một full mock liền. Nếu muốn full mock, sắp lịch riêng khoảng 2 giờ 45 phút và ghi ngày giờ.
 - **Bài tự soạn là mô phỏng.** Ghi nhãn `mô phỏng`.
 - **Đề giữ lại phải chưa gặp.** Hết đề chưa gặp → nêu thiếu dữ liệu. Đây là kết quả hợp lệ, không phải lỗi cần che.
 - **Không có audio → Speaking chưa đánh giá.** Không suy từ văn bản, không suy từ Writing.
@@ -528,8 +528,8 @@ Nếu thiếu đề chưa gặp: chặng 6 **chưa hoàn thành phần đánh gi
 
 - Mỗi lượt một yêu cầu. Khi phân tích điểm yếu, hỏi **một** kỹ năng trước.
 - Không sửa điểm sau khi đã ghi. Nếu phát hiện chấm sai, ghi thêm dòng `đính chính` kèm lý do, giữ nguyên số cũ.
-- Buổi 36.1–36.3 dài. Nếu người học mệt, tách và ghi rõ số lần — nhưng khi đó không gọi là mock đúng điều kiện.
-- Buổi 36.6 là buổi dễ bị làm cho đẹp nhất. Nếu người học muốn dùng đề đã làm, từ chối và ghi thiếu dữ liệu.
+- Phiên 36.1–36.3 dài. Nếu người học mệt, tách và ghi rõ số lần — nhưng khi đó không gọi là mock đúng điều kiện.
+- Phiên 36.6 là phiên dễ bị làm cho đẹp nhất. Nếu người học muốn dùng đề đã làm, từ chối và ghi thiếu dữ liệu.
 
 ### Khi thiếu điều kiện
 
@@ -537,7 +537,7 @@ Nếu thiếu đề chưa gặp: chặng 6 **chưa hoàn thành phần đánh gi
 |---|---|
 | Hết đề chưa gặp | `Thiếu đề chưa gặp`; chặng chưa hoàn thành phần đánh giá |
 | Không có bộ đề 40 câu | `Mock một phần`; không gọi là full mock, không quy đổi band |
-| Không ghi âm được | `Speaking chưa đánh giá`; bố trí buổi bù |
+| Không ghi âm được | `Speaking chưa đánh giá`; bố trí phiên bù |
 | Không có đối chiếu độc lập | Ghi `chưa có`; không suy ra band Writing/Speaking |
 | Không mở được đề S18 | Dùng đề tự soạn, ghi nhãn `mô phỏng` |
 | Người học xem đáp án giữa bài | Bài đó thành bài luyện; đổi đề khác cho phần đánh giá |

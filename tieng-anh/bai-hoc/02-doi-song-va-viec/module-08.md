@@ -1,12 +1,12 @@
 # Mô-đun 08 — Kể việc đã xảy ra bằng quá khứ đơn
 
-> Chặng 2 · Mô-đun 08 · 6 buổi
+> Chặng 2 · Mô-đun 08 · 6 phiên
 > Nguồn: S04 (A1–A2 grammar); S05 bài phù hợp nếu dùng được
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Kể việc đã xảy ra với động từ có quy tắc
 2. Dùng 10 động từ bất quy tắc thường gặp
@@ -25,11 +25,11 @@ Mô-đun này dựa trên:
 - Giới từ thời gian at / in / on (mô-đun 03)
 - Số và ngày tháng (mô-đun 03)
 
-Nếu chưa chắc phần hiện tại đơn, làm lại buổi 05.2 và 05.3 trước. Quá khứ đơn xây trên nền hiện tại đơn.
+Nếu chưa chắc phần hiện tại đơn, làm lại phiên 05.2 và 05.3 trước. Quá khứ đơn xây trên nền hiện tại đơn.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Không bỏ buổi 08.6.
+Mỗi phiên 30–40 phút. Không bỏ phiên 08.6.
 
 - Mô-đun này nặng về **kể chuyện**, nên phần nói quan trọng hơn phần viết.
 - Động từ bất quy tắc chỉ học theo cặp: *go → went*, *have → had*. Không học cả bảng 200 từ.
@@ -38,7 +38,7 @@ Mỗi buổi 30–40 phút. Không bỏ buổi 08.6.
 
 ---
 
-## Buổi 08.1 — Quá khứ đơn: động từ có quy tắc
+## Phiên 08.1 — Quá khứ đơn: động từ có quy tắc
 
 **Thời lượng:** 35 phút
 
@@ -101,7 +101,7 @@ Viết 3 câu mới về việc đã làm **hôm qua**, không dùng lại độ
 
 ---
 
-## Buổi 08.2 — Động từ bất quy tắc thường dùng
+## Phiên 08.2 — Động từ bất quy tắc thường dùng
 
 **Thời lượng:** 35 phút
 
@@ -163,7 +163,7 @@ Không nhìn giấy, nói 5 câu vừa viết. Ghi âm.
 
 ---
 
-## Buổi 08.3 — Phủ định và câu hỏi quá khứ
+## Phiên 08.3 — Phủ định và câu hỏi quá khứ
 
 **Thời lượng:** 30 phút
 
@@ -218,7 +218,7 @@ Chọn 3 câu hỏi vừa viết, tự trả lời ngắn. Ghi âm.
 
 ---
 
-## Buổi 08.4 — Kể một ngày đã qua
+## Phiên 08.4 — Kể một ngày đã qua
 
 **Thời lượng:** 30 phút
 
@@ -269,7 +269,7 @@ Nói đoạn 5 câu không nhìn giấy. Ghi âm.
 
 ---
 
-## Buổi 08.5 — Kể một việc đã xử lý ở công ty
+## Phiên 08.5 — Kể một việc đã xử lý ở công ty
 
 **Thời lượng:** 35 phút
 
@@ -323,7 +323,7 @@ Kể miệng một việc **khác** với đoạn đã viết, chỉ 4 câu, kh�
 
 ---
 
-## Buổi 08.6 — Ôn và kiểm tra chuyển giao
+## Phiên 08.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 

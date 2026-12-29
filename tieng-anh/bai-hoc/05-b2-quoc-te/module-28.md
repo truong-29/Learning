@@ -1,12 +1,12 @@
 # Mô-đun 28 — Viết cập nhật dài, báo cáo, giải thích sự cố
 
-> Chặng 5 · Mô-đun 28 · 6 buổi
+> Chặng 5 · Mô-đun 28 · 6 phiên
 > Nguồn: S12 (B2 writing); D11 (An email explaining an incident) là bài nâng cao
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Viết một báo cáo sự cố có đủ 4 phần: **tóm tắt, tác động, việc đã làm, bước tiếp theo**
 2. Viết phần sự kiện chỉ bằng dữ kiện, không lẫn cảm xúc và không đổ lỗi
@@ -22,7 +22,7 @@ Sau 6 buổi, bạn có thể:
 - Đã qua mô-đun 20 (trở ngại, nguyên nhân, kế hoạch) và mô-đun 16 (mô tả lỗi).
 - Cần dùng được: quá khứ đơn, hiện tại hoàn thành, bị động (`was deployed`, `has been resolved`), `because of` / `due to` / `as a result`.
 - **Chưa cần** viết văn phong học thuật. Ở B2, báo cáo tốt là báo cáo **người đọc ra quyết định được**.
-- Đây là mô-đun **viết là chính**, nhưng buổi 28.6 có phần nói để kiểm tra bạn giải thích miệng được cùng nội dung.
+- Đây là mô-đun **viết là chính**, nhưng phiên 28.6 có phần nói để kiểm tra bạn giải thích miệng được cùng nội dung.
 
 ## Nguồn dùng trong mô-đun
 
@@ -37,7 +37,7 @@ Ngày kiểm link: 2026-12-29. Đã mở được trang danh mục; **chưa mở
 
 ## Cách học mô-đun này
 
-- Mỗi buổi viết **một phần** của cùng một báo cáo, rồi ghép lại ở buổi 28.6. Không viết báo cáo mới mỗi buổi.
+- Mỗi phiên viết **một phần** của cùng một báo cáo, rồi ghép lại ở phiên 28.6. Không viết báo cáo mới mỗi phiên.
 - Chọn **một sự cố thật** bạn từng gặp ở chỗ làm (hoặc một sự cố giả định rõ ràng nếu bạn chưa gặp). Dùng cùng sự cố suốt mô-đun.
 - Viết bằng tiếng Anh, không viết tiếng Việt rồi dịch. Nếu bí từ, dùng từ đơn giản hơn — đúng nghĩa quan trọng hơn đẹp.
 - Mỗi bước một yêu cầu. Không vừa viết vừa sửa câu chữ.
@@ -45,7 +45,7 @@ Ngày kiểm link: 2026-12-29. Đã mở được trang danh mục; **chưa mở
 
 ---
 
-## Buổi 28.1 — Cấu trúc báo cáo sự cố
+## Phiên 28.1 — Cấu trúc báo cáo sự cố
 
 **Thời lượng:** 40 phút
 
@@ -115,11 +115,11 @@ A <problem> affected <who> for <duration>. It has been <resolved / contained>.
 
 ---
 
-## Buổi 28.2 — Viết phần sự kiện
+## Phiên 28.2 — Viết phần sự kiện
 
 **Thời lượng:** 40 phút
 
-> Dùng dàn ý ở buổi 28.1. Tham khảo cách viết sự kiện trong bài mẫu S12 nếu có.
+> Dùng dàn ý ở phiên 28.1. Tham khảo cách viết sự kiện trong bài mẫu S12 nếu có.
 
 ### Bước 1 — Ba quy tắc của phần sự kiện (8 phút)
 
@@ -171,11 +171,11 @@ Nếu có, viết lại câu đó.
 
 ---
 
-## Buổi 28.3 — Viết phần tác động
+## Phiên 28.3 — Viết phần tác động
 
 **Thời lượng:** 40 phút
 
-> Dùng lại sự cố ở buổi 28.1.
+> Dùng lại sự cố ở phiên 28.1.
 
 ### Bước 1 — Ba chiều của tác động (8 phút)
 
@@ -232,7 +232,7 @@ Nếu không có, thêm vào.
 
 ---
 
-## Buổi 28.4 — Viết phần việc đã làm
+## Phiên 28.4 — Viết phần việc đã làm
 
 **Thời lượng:** 40 phút
 
@@ -293,7 +293,7 @@ Nếu có, viết lại câu đó trung tính hơn.
 
 ---
 
-## Buổi 28.5 — Viết phần bước tiếp theo
+## Phiên 28.5 — Viết phần bước tiếp theo
 
 **Thời lượng:** 35 phút
 
@@ -352,7 +352,7 @@ I will send an update on 2027-01-05.
 
 ---
 
-## Buổi 28.6 — Ôn và kiểm tra chuyển giao
+## Phiên 28.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 50 phút
 

@@ -1,12 +1,12 @@
 # Mô-đun 15 — Hỏi rõ yêu cầu và xác nhận cách hiểu
 
-> Chặng 3 · Mô-đun 15 · 6 buổi
+> Chặng 3 · Mô-đun 15 · 6 phiên
 > Nguồn: S06, D03
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Dùng 6 khung câu hỏi làm rõ yêu cầu
 2. Xác nhận lại cách hiểu bằng 5 khung câu
@@ -30,17 +30,17 @@ Nếu bạn chưa quen câu hỏi *Do you mean...?*, đọc lại 12.4 trước.
 
 ## Cách học mô-đun này
 
-Mỗi buổi 30–40 phút. Làm theo thứ tự.
+Mỗi phiên 30–40 phút. Làm theo thứ tự.
 
 **Về nguồn S06:** mở [freeCodeCamp — A2 English for Developers](https://www.freecodecamp.org/learn/a2-english-for-developers), chọn các hội thoại về nhận task, hỏi lại, xác nhận yêu cầu. Trang tải nội dung động nên tài liệu này không ghi URL từng task.
 
-**Về nguồn D03:** [Checking understanding](https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding) — A1, có video và transcript. Dùng ở buổi 15.1 và 15.4. Đây là nguồn trình độ A1, nhưng nội dung bài tập ở mô-đun này ở mức A2 vì gắn với yêu cầu công việc.
+**Về nguồn D03:** [Checking understanding](https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding) — A1, có video và transcript. Dùng ở phiên 15.1 và 15.4. Đây là nguồn trình độ A1, nhưng nội dung bài tập ở mô-đun này ở mức A2 vì gắn với yêu cầu công việc.
 
 **Vì sao mô-đun này quan trọng:** hỏi lại không phải là điểm yếu. Hỏi lại đúng chỗ là kỹ năng khiến ít lỗi xảy ra hơn. Trong bài này, hỏi lại được **cộng điểm**, không bị trừ.
 
 ---
 
-## Buổi 15.1 — Sáu câu hỏi làm rõ
+## Phiên 15.1 — Sáu câu hỏi làm rõ
 
 **Thời lượng:** 35 phút
 
@@ -63,7 +63,7 @@ Sáu cách hỏi làm rõ, xếp từ đơn giản đến chi tiết:
 
 Mở D03 và xem phần video hoặc transcript. Chú ý cách người nói xác nhận lại ý trước khi trả lời.
 
-Nếu không mở được: đọc đoạn hội thoại mẫu dưới đây và ghi vào `so-on/loi-nghe.md`: "Buổi 15.1 — không mở được D03, phần nghe chưa đánh giá."
+Nếu không mở được: đọc đoạn hội thoại mẫu dưới đây và ghi vào `so-on/loi-nghe.md`: "Phiên 15.1 — không mở được D03, phần nghe chưa đánh giá."
 
 ```
 A: Can you update the report?
@@ -102,7 +102,7 @@ Viết 2 câu hỏi làm rõ cho một yêu cầu **do bạn tự nghĩ ra** (m�
 
 ---
 
-## Buổi 15.2 — Xác nhận cách hiểu
+## Phiên 15.2 — Xác nhận cách hiểu
 
 **Thời lượng:** 35 phút
 
@@ -156,7 +156,7 @@ Nghe (hoặc đọc) một yêu cầu có **ba** việc và viết câu xác nh�
 
 ---
 
-## Buổi 15.3 — Hỏi lại yêu cầu mơ hồ
+## Phiên 15.3 — Hỏi lại yêu cầu mơ hồ
 
 **Thời lượng:** 40 phút
 
@@ -208,11 +208,11 @@ Nghĩ một yêu cầu mơ hồ **bạn từng nhận trong công việc thật*
 
 ---
 
-## Buổi 15.4 — Nghe yêu cầu rồi tóm tắt lại
+## Phiên 15.4 — Nghe yêu cầu rồi tóm tắt lại
 
 **Thời lượng:** 40 phút
 
-> **Cần audio:** Buổi này cần audio để đo kỹ năng nghe. Nếu không có audio, làm phần thay thế ở Bước 4 và ghi rõ "chưa đánh giá" phần nghe.
+> **Cần audio:** Phiên này cần audio để đo kỹ năng nghe. Nếu không có audio, làm phần thay thế ở Bước 4 và ghi rõ "chưa đánh giá" phần nghe.
 
 ### Bước 1 — Nghe lần đầu (10 phút)
 
@@ -254,7 +254,7 @@ Nếu không phát được media:
 
 1. Nhờ người khác đọc to một yêu cầu công việc ngắn, bạn ghi lại
 2. Hoặc đọc một yêu cầu bằng văn bản rồi tóm tắt 3 câu — nhưng ghi rõ đây là bài **đọc**, không phải nghe
-3. Ghi vào `so-on/loi-nghe.md`: "Buổi 15.4 — không có audio, phần nghe chưa đánh giá"
+3. Ghi vào `so-on/loi-nghe.md`: "Phiên 15.4 — không có audio, phần nghe chưa đánh giá"
 
 **Không** coi việc đọc transcript là đã nghe.
 
@@ -272,7 +272,7 @@ Nếu không phát được media:
 
 ---
 
-## Buổi 15.5 — Đóng vai: nhận task mơ hồ
+## Phiên 15.5 — Đóng vai: nhận task mơ hồ
 
 **Thời lượng:** 40 phút
 
@@ -321,7 +321,7 @@ Nghe lại. Ghi ra giấy: lượt nào bạn thấy khó nói nhất.
 
 ---
 
-## Buổi 15.6 — Ôn và kiểm tra chuyển giao
+## Phiên 15.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 40 phút
 

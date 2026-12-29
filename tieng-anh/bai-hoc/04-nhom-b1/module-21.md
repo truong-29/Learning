@@ -1,12 +1,12 @@
 # Mô-đun 21 — Ý kiến, đồng ý/không đồng ý, giải thích lý do
 
-> Chặng 4 · Mô-đun 21 · 6 buổi
+> Chặng 4 · Mô-đun 21 · 6 phiên
 > Nguồn: S07 (freeCodeCamp — B1 English for Developers, B1 do nguồn công bố); S09 (British Council — B1 speaking, B1 do nguồn công bố)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link và media **chưa kiểm lại trong lần soạn này**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · link và media **chưa kiểm lại trong lần soạn này**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Nêu ý kiến trong cuộc họp bằng 3 cách khác nhau, có mức chắc chắn khác nhau
 2. Đồng ý và nêu lý do đồng ý, không chỉ nói "I agree"
@@ -24,7 +24,7 @@ Sau 6 buổi, bạn có thể:
 
 ## Cách học mô-đun này
 
-Mỗi buổi 40 phút.
+Mỗi phiên 40 phút.
 
 - Mở đầu bằng 5 phút ôn chủ động, không nhìn tài liệu.
 - Mỗi lượt chỉ trả lời **một** câu hỏi.
@@ -34,7 +34,7 @@ Mỗi buổi 40 phút.
 
 ---
 
-## Buổi 21.1 — Nêu ý kiến
+## Phiên 21.1 — Nêu ý kiến
 
 **Thời lượng:** 40 phút
 
@@ -90,7 +90,7 @@ Nói 3 trong 6 câu, không nhìn giấy. Ghi âm.
 
 ---
 
-## Buổi 21.2 — Đồng ý có lý do
+## Phiên 21.2 — Đồng ý có lý do
 
 **Thời lượng:** 40 phút
 
@@ -147,7 +147,7 @@ Mentor nêu một ý kiến **bạn thật sự không đồng ý**. Bạn vẫn
 
 ---
 
-## Buổi 21.3 — Không đồng ý lịch sự
+## Phiên 21.3 — Không đồng ý lịch sự
 
 **Thời lượng:** 40 phút
 
@@ -206,7 +206,7 @@ Nói 2 câu trong 5 câu trên, giọng bình tĩnh, không nhìn giấy. Ghi â
 
 ---
 
-## Buổi 21.4 — Giải thích lý do
+## Phiên 21.4 — Giải thích lý do
 
 **Thời lượng:** 40 phút
 
@@ -256,7 +256,7 @@ Mentor hỏi: "Why did you choose that?" Bạn trả lời 3 câu liên tục c�
 
 ---
 
-## Buổi 21.5 — Thảo luận một lựa chọn kỹ thuật
+## Phiên 21.5 — Thảo luận một lựa chọn kỹ thuật
 
 **Thời lượng:** 45 phút
 
@@ -316,7 +316,7 @@ Nghe bản ghi âm. Ghi ra 1 chỗ bạn phản hồi chưa rõ và 1 chỗ làm
 
 ---
 
-## Buổi 21.6 — Ôn và kiểm tra chuyển giao
+## Phiên 21.6 — Ôn và kiểm tra chuyển giao
 
 **Thời lượng:** 45 phút
 

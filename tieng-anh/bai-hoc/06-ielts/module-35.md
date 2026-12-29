@@ -1,12 +1,12 @@
 # Mô-đun 35 — Speaking Part 1/2/3, tương tác và phát triển ý
 
-> Chặng 6 · Mô-đun 35 · 6 buổi
+> Chặng 6 · Mô-đun 35 · 6 phiên
 > Nguồn: S18 (IELTS Speaking sample tasks), S19 (IELTS scoring in detail); S09 (B1 speaking) và S13 (B2 speaking) bổ sung
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · media **chưa kiểm playback**
+> Trạng thái soạn: đã soạn đủ 6 phiên · đã review lời giải thích · media **chưa kiểm playback**
 
 ## Mục tiêu mô-đun
 
-Sau 6 buổi, bạn có thể:
+Sau 6 phiên, bạn có thể:
 
 1. Trả lời 8 câu hỏi Part 1 tự nhiên, mỗi câu 2–3 câu, không đọc như học thuộc
 2. Nói liền 2 phút theo cue card Part 2, có mở–thân–kết
@@ -19,7 +19,7 @@ Sau 6 buổi, bạn có thể:
 
 ## Kiến thức nền
 
-Buổi 31.5 đã cho bạn bảng ba phần và bốn tiêu chí. Mô-đun này là nơi nói thật.
+Phiên 31.5 đã cho bạn bảng ba phần và bốn tiêu chí. Mô-đun này là nơi nói thật.
 
 Ba điều cần nhớ:
 
@@ -85,15 +85,15 @@ Mọi nhận xét là **ước lượng**. Ba phần bắt buộc:
 
 ## Cách học mô-đun này
 
-Mỗi buổi 45–55 phút. **Mỗi buổi phải có ít nhất một bản ghi âm.** Không có ghi âm thì buổi đó chỉ là luyện, không phải bằng chứng.
+Mỗi phiên 45–55 phút. **Mỗi phiên phải có ít nhất một bản ghi âm.** Không có ghi âm thì phiên đó chỉ là luyện, không phải bằng chứng.
 
-Chuẩn bị trước buổi 35.1: kiểm tra thiết bị ghi âm, tạo thư mục lưu, đặt tên tệp theo mẫu `35.1-part1-lan1.m4a`.
+Chuẩn bị trước phiên 35.1: kiểm tra thiết bị ghi âm, tạo thư mục lưu, đặt tên tệp theo mẫu `35.1-part1-lan1.m4a`.
 
 Nguyên tắc luyện: **nói trước, nghe lại sau, không sửa giữa lúc nói**. Sửa giữa lúc nói sẽ tạo thói quen dừng lại — chính là lỗi Fluency.
 
 ---
 
-## Buổi 35.1 — Part 1: câu hỏi quen thuộc
+## Phiên 35.1 — Part 1: câu hỏi quen thuộc
 
 **Thời lượng:** 50 phút
 
@@ -137,7 +137,7 @@ Nghe lại **một** lần. Ghi ba dòng, mỗi dòng một việc:
 2. Câu nào bạn trả lời quá ngắn, dưới 2 câu?
 3. Chỗ nào bạn nghe lại thấy ngữ pháp sai nhưng vẫn hiểu được?
 
-**Không** tự chấm điểm. **Không** nhận xét phát âm ở bước này nếu bạn không đủ tự tin — để buổi 35.5.
+**Không** tự chấm điểm. **Không** nhận xét phát âm ở bước này nếu bạn không đủ tự tin — để phiên 35.5.
 
 ### Sản phẩm cần nộp
 
@@ -154,13 +154,13 @@ Nghe lại **một** lần. Ghi ba dòng, mỗi dòng một việc:
 
 ### Nếu không ghi âm được
 
-Ghi vào `so-danh-gia/module-35.md`: *"Buổi 35.1 — không có bản ghi âm. Phần Speaking **chưa đánh giá**."*
+Ghi vào `so-danh-gia/module-35.md`: *"Phiên 35.1 — không có bản ghi âm. Phần Speaking **chưa đánh giá**."*
 
-Không thay bằng việc viết câu trả lời ra giấy. Viết ra giấy là bài tập viết, không phải bằng chứng nói. Bố trí buổi bù có ghi âm.
+Không thay bằng việc viết câu trả lời ra giấy. Viết ra giấy là bài tập viết, không phải bằng chứng nói. Bố trí phiên bù có ghi âm.
 
 ---
 
-## Buổi 35.2 — Part 2: nói 2 phút theo cue card
+## Phiên 35.2 — Part 2: nói 2 phút theo cue card
 
 **Thời lượng:** 55 phút
 
@@ -227,11 +227,11 @@ Nghe lại. Ghi bốn con số:
 
 ### Nếu nói chưa đủ 90 giây
 
-Đây là kết quả bình thường ở lần đầu. Ghi lại con số, **không** làm lại ngay trong buổi. Làm lại ngay sẽ khiến bạn học thuộc bài vừa nói — và mất dữ liệu thật. Buổi 35.6 sẽ có cue card khác.
+Đây là kết quả bình thường ở lần đầu. Ghi lại con số, **không** làm lại ngay trong phiên. Làm lại ngay sẽ khiến bạn học thuộc bài vừa nói — và mất dữ liệu thật. Phiên 35.6 sẽ có cue card khác.
 
 ---
 
-## Buổi 35.3 — Part 3: phát triển ý và so sánh
+## Phiên 35.3 — Part 3: phát triển ý và so sánh
 
 **Thời lượng:** 55 phút
 
@@ -290,7 +290,7 @@ Câu nào chỉ có một dấu ✓ là câu mỏng. Ghi lại câu số mấy.
 
 ---
 
-## Buổi 35.4 — Tương tác có câu hỏi tiếp nối
+## Phiên 35.4 — Tương tác có câu hỏi tiếp nối
 
 **Thời lượng:** 50 phút
 
@@ -353,7 +353,7 @@ Con số 4 là quan trọng: nói "không biết" rồi **triển khai** là k�
 
 ---
 
-## Buổi 35.5 — Tiêu chí chấm và tự chấm
+## Phiên 35.5 — Tiêu chí chấm và tự chấm
 
 **Thời lượng:** 60 phút
 
@@ -365,7 +365,7 @@ Ghi lại: với mỗi tiêu chí, **một** điều bạn làm được và **m
 
 ### Bước 2 — Nghe lại một bản ghi âm cũ (10 phút)
 
-Chọn bản ghi âm ở buổi 35.2 (Part 2) hoặc 35.3 (Part 3). Nghe **hai** lần:
+Chọn bản ghi âm ở phiên 35.2 (Part 2) hoặc 35.3 (Part 3). Nghe **hai** lần:
 
 - Lần 1: chỉ nghe, không ghi
 - Lần 2: nghe và ghi lại thời điểm (giây thứ mấy) của chỗ ngập ngừng, chỗ sai ngữ pháp, chỗ phát âm khó nghe
@@ -418,7 +418,7 @@ Rồi viết vào `so-danh-gia/module-35.md`:
 
 ---
 
-## Buổi 35.6 — Ôn và kiểm tra: mock Part 1 + 2 + 3
+## Phiên 35.6 — Ôn và kiểm tra: mock Part 1 + 2 + 3
 
 **Thời lượng:** 55 phút
 
@@ -433,7 +433,7 @@ Không nhìn sổ:
 
 ### Bước 2 — Chuẩn bị đề mock (5 phút)
 
-Cần: 5 câu Part 1, 1 cue card Part 2, 4 câu Part 3. Tất cả **chưa dùng** ở các buổi trước.
+Cần: 5 câu Part 1, 1 cue card Part 2, 4 câu Part 3. Tất cả **chưa dùng** ở các phiên trước.
 
 Nếu lấy từ S18: mở file "Speaking sample tasks" và chọn phần chưa xem. Ghi rõ nguồn: `S18`.
 
@@ -453,7 +453,7 @@ Nếu có người đóng giám khảo: tốt nhất. Nếu không: ghi âm câu
 
 ### Bước 4 — Nghe lại và tự chấm (15 phút)
 
-Dùng mẫu ba dòng của buổi 35.5 cho cả bốn tiêu chí.
+Dùng mẫu ba dòng của phiên 35.5 cho cả bốn tiêu chí.
 
 Thêm ba dòng bắt buộc ở cuối `so-danh-gia/module-35.md`:
 
@@ -485,13 +485,13 @@ Và một câu: *"Nếu phải sửa một điều duy nhất, tôi sửa: ___."
 - Mỗi nhận xét ghi rõ phần không đánh giá được
 - Mock Part 1 + 2 + 3 hoàn thành, ghi âm liên tục
 
-**Nếu không có bản ghi âm nào:** mô-đun **chưa hoàn thành**. Ghi `Speaking: chưa đánh giá` và bố trí buổi bù. Không thay bằng nhận xét trên văn bản.
+**Nếu không có bản ghi âm nào:** mô-đun **chưa hoàn thành**. Ghi `Speaking: chưa đánh giá` và bố trí phiên bù. Không thay bằng nhận xét trên văn bản.
 
 ---
 
 ## Ghi chú cho mentor
 
-### Giới hạn đánh giá — phải nêu mỗi buổi
+### Giới hạn đánh giá — phải nêu mỗi phiên
 
 - **Không có ghi âm → không chấm Pronunciation và Fluency.** Đây là quy tắc cứng, không thương lượng.
 - **Transcript (kể cả do STT tạo) không phải bằng chứng nói.** Chỉ được nhận xét nội dung và ngữ pháp của bản chép, ghi rõ mức tin cậy.
@@ -506,15 +506,15 @@ Và một câu: *"Nếu phải sửa một điều duy nhất, tôi sửa: ___."
 ### Nhịp dạy
 
 - Mỗi lượt một yêu cầu. Khi nhận xét, chọn **một** tiêu chí để nói trước.
-- Không sửa lỗi phát âm bằng văn bản. Nếu cần, nói bằng lời trong buổi hoặc đề nghị người học tự nghe lại đoạn đó — vì chính họ nghe được, không phải bạn.
+- Không sửa lỗi phát âm bằng văn bản. Nếu cần, nói bằng lời trong phiên hoặc đề nghị người học tự nghe lại đoạn đó — vì chính họ nghe được, không phải bạn.
 - Không đưa câu trả lời mẫu. Nếu người học bí, gợi ý bằng câu hỏi mở.
-- Không bắt nói lại ngay khi vừa nghe lại bài kém. Ghi nhận, để buổi sau làm đề mới.
+- Không bắt nói lại ngay khi vừa nghe lại bài kém. Ghi nhận, để phiên sau làm đề mới.
 
 ### Khi thiếu điều kiện
 
 | Tình huống | Ghi thế nào |
 |---|---|
-| Không ghi âm được | `Speaking chưa đánh giá`; bố trí buổi bù; không suy từ viết |
+| Không ghi âm được | `Speaking chưa đánh giá`; bố trí phiên bù; không suy từ viết |
 | Chỉ có transcript | Nhận xét nội dung/ngữ pháp bản chép; Pronunciation và Fluency `chưa đánh giá` |
 | Bản ghi âm nhiễu | Ghi rõ tiêu chí nào bị ảnh hưởng; không chấm Pronunciation nếu không nghe rõ âm |
 | Không có người đóng giám khảo | Dùng câu hỏi ghi sẵn; ghi rõ cách tổ chức trong sổ |
