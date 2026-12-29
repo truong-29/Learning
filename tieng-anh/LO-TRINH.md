@@ -40,7 +40,7 @@ Số giờ tính từ thời lượng thực tế ghi trong từng phiên, khôn
 
 **Mục tiêu:** tự giới thiệu tên; nhận diện tên khi nghe.
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 01.1 | Bảng chữ cái, âm khó với người Việt (th, r, s/z, ending sounds) | Đọc 26 chữ, ghi âm |
 | 01.2 | Đánh vần tên; hỏi "How do you spell...?" | Đánh vần tên mình, hỏi tên người khác |
@@ -56,7 +56,7 @@ Số giờ tính từ thời lượng thực tế ghi trong từng phiên, khôn
 
 **Mục tiêu:** hỏi đáp thông tin cá nhân và công việc bằng câu ngắn.
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 02.1 | I/you/he/she/it/we/they + am/is/are | 7 câu với 7 đại từ |
 | 02.2 | Phủ định: I'm not, he isn't | 4 câu phủ định |
@@ -72,7 +72,7 @@ Số giờ tính từ thời lượng thực tế ghi trong từng phiên, khôn
 
 **Mục tiêu:** ghi đúng thông tin một cuộc hẹn; chủ động xin nhắc lại.
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 03.1 | Số 1–100, số điện thoại | Đọc 5 số điện thoại |
 | 03.2 | Giờ: o'clock, half past, quarter to | Nói 6 mốc giờ |
@@ -88,7 +88,7 @@ Số giờ tính từ thời lượng thực tế ghi trong từng phiên, khôn
 
 **Mục tiêu:** mô tả đồ vật và người trong ngữ cảnh quen thuộc.
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 04.1 | Danh từ đếm được / không đếm được | Phân loại 15 từ |
 | 04.2 | Số nhiều: +s, +es, bất quy tắc | 10 cặp số ít–nhiều |
@@ -104,7 +104,7 @@ Số giờ tính từ thời lượng thực tế ghi trong từng phiên, khôn
 
 **Mục tiêu:** mô tả ngày làm việc; hỏi lịch người khác.
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 05.1 | Hiện tại đơn: khẳng định, ngôi thứ 3 +s | 8 câu về thói quen |
 | 05.2 | Phủ định: don't/doesn't | 6 câu |
@@ -120,7 +120,7 @@ Số giờ tính từ thời lượng thực tế ghi trong từng phiên, khôn
 
 **Mục tiêu:** thực hiện hội thoại mới ngắn có hỏi và trả lời.
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 06.1 | Giới từ nơi chốn: in/on/at/next to | Mô tả vị trí 5 vật |
 | 06.2 | there is / there are | 6 câu mô tả phòng |
@@ -146,7 +146,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 07 — Hoạt động đang diễn ra, khả năng, trách nhiệm
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 07.1 | Hiện tại tiếp diễn: đang làm gì | 6 câu về việc đang làm |
 | 07.2 | Hiện tại tiếp diễn vs hiện tại đơn | 8 câu chọn đúng thì |
@@ -160,7 +160,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 08 — Kể việc đã xảy ra bằng quá khứ đơn
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 08.1 | Quá khứ đơn: động từ có quy tắc | 8 câu |
 | 08.2 | Bất quy tắc thường dùng: went, did, had, was | 10 động từ + câu |
@@ -174,7 +174,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 09 — Dự định, thời gian, hẹn gặp
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 09.1 | be going to: dự định | 6 câu |
 | 09.2 | will vs be going to | 8 câu chọn |
@@ -188,7 +188,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 10 — So sánh, số lượng, mô tả, chọn phương án
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 10.1 | So sánh hơn: -er, more | 8 câu |
 | 10.2 | So sánh nhất | 6 câu |
@@ -202,7 +202,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 11 — Tin nhắn và email ngắn
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 11.1 | Cấu trúc email: subject, greeting, body, closing (D07) | Phân tích 2 email mẫu |
 | 11.2 | Mở và kết thư theo quan hệ người nhận | 4 cặp mở/kết |
@@ -216,7 +216,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 12 — Ngày đầu ở công ty, tương tác cơ bản
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 12.1 | Tự giới thiệu trong môi trường mới | Đoạn 4 câu |
 | 12.2 | Hỏi về quy trình, công cụ | 5 câu hỏi |
@@ -236,7 +236,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 13 — Vai trò, nhóm và dự án hiện tại
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 13.1 | Từ vựng vai trò: developer, tester, PM, BA | 10 vai trò + mô tả |
 | 13.2 | Mô tả sản phẩm/dự án đang làm | Đoạn 5 câu |
@@ -249,7 +249,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 14 — Cập nhật việc đã làm, đang làm, sắp làm
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 14.1 | Cấu trúc cập nhật: done / doing / next | Mẫu 3 phần |
 | 14.2 | Quá khứ đơn cho việc đã xong | 6 câu |
@@ -262,7 +262,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 15 — Hỏi rõ yêu cầu và xác nhận cách hiểu
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 15.1 | Câu hỏi làm rõ: Do you mean...? | 6 câu |
 | 15.2 | Xác nhận: So, you want me to...? | 5 câu |
@@ -275,7 +275,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 16 — Mô tả lỗi, kết quả mong đợi và thực tế
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 16.1 | Từ vựng lỗi: bug, error, crash, fail, expected/actual | 12 từ |
 | 16.2 | Mô tả hiện tượng | 5 câu |
@@ -289,7 +289,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 17 — Đọc hướng dẫn và tài liệu kỹ thuật ngắn
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 17.1 | Cấu trúc tài liệu: prerequisites, steps, warnings | Nhận diện 3 phần |
 | 17.2 | Đọc và làm theo hướng dẫn 5 bước | Tóm tắt 5 bước |
@@ -302,7 +302,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 18 — Nhờ giúp và giải thích cho đồng nghiệp
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 18.1 | Nhờ giúp lịch sự: Could you...? | 6 câu |
 | 18.2 | Giải thích vấn đề cho người khác | Đoạn 5 câu |
@@ -322,7 +322,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 19 — Kể kinh nghiệm và tiến trình đến hiện tại
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 19.1 | Hiện tại hoàn thành: I have worked... | 6 câu |
 | 19.2 | Phân biệt quá khứ đơn vs hiện tại hoàn thành | 8 câu chọn |
@@ -335,7 +335,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 20 — Trở ngại, nguyên nhân, kế hoạch, ước lượng
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 20.1 | Từ chỉ trở ngại: blocked, delayed, risk | 10 từ |
 | 20.2 | Nêu nguyên nhân: because, due to | 6 câu |
@@ -348,7 +348,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 21 — Ý kiến, đồng ý/không đồng ý, giải thích lý do
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 21.1 | Nêu ý kiến: I think, In my view | 6 câu |
 | 21.2 | Đồng ý: I agree, That's a good point | 5 câu |
@@ -361,7 +361,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 22 — Họp ngắn và tóm tắt đầu việc
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 22.1 | Từ vựng họp: agenda, action item, deadline | 10 từ |
 | 22.2 | Nghe họp ngắn, ghi việc | 3 action items |
@@ -374,7 +374,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 23 — CV, giới thiệu bản thân, kinh nghiệm
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 23.1 | Cấu trúc CV tiếng Anh (D09 có hỗ trợ) | Dàn ý CV |
 | 23.2 | Mô tả kinh nghiệm: động từ hành động | 10 động từ |
@@ -388,7 +388,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 24 — Mô phỏng một tuần làm việc
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 24.1 | Thứ 2: nhận task, hỏi rõ | Hội thoại 6 lượt |
 | 24.2 | Thứ 3: cập nhật tiến độ | Bản cập nhật |
@@ -408,7 +408,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 25 — Nghe thuyết trình, phỏng vấn, nhiều người nói
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 25.1 | Nghe thuyết trình: cấu trúc | Tóm tắt 3 ý chính |
 | 25.2 | Nghe phỏng vấn | Tóm tắt 4 ý |
@@ -421,7 +421,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 26 — Đọc lập luận, bằng chứng, quan điểm
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 26.1 | Nhận diện luận điểm chính | 3 bài ngắn |
 | 26.2 | Nhận diện bằng chứng | 1 bảng luận điểm–bằng chứng |
@@ -434,7 +434,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 27 — Đề xuất, so sánh lựa chọn, bất đồng lịch sự
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 27.1 | Cấu trúc đề xuất: situation, options, recommendation | Dàn ý |
 | 27.2 | So sánh ưu/nhược điểm | Bảng 3 tiêu chí |
@@ -447,7 +447,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 28 — Viết cập nhật dài, báo cáo, giải thích sự cố
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 28.1 | Cấu trúc báo cáo: summary, impact, action, next | Dàn ý |
 | 28.2 | Viết phần sự kiện | 5 câu |
@@ -460,7 +460,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 29 — Phỏng vấn công việc quốc tế
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 29.1 | CV hoàn chỉnh | 1 CV |
 | 29.2 | Email ứng tuyển | 1 email |
@@ -474,7 +474,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 30 — Mô phỏng công việc và phát hiện lỗ hổng
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 30.1 | Mô phỏng: nhận dự án mới | Hội thoại 10 lượt |
 | 30.2 | Mô phỏng: họp khủng hoảng | Hội thoại 10 lượt |
@@ -495,7 +495,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 31 — Cấu trúc, dạng bài, đánh giá đầu chặng
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 31.1 | Cấu trúc 4 kỹ năng, thời lượng | Bảng tóm tắt |
 | 31.2 | Các dạng câu hỏi Listening | Liệt kê 6 dạng |
@@ -509,7 +509,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 32 — Listening: thông tin, diễn đạt lại, distractor
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 32.1 | Dạng điền thông tin | 1 bài có kiểm soát thời gian |
 | 32.2 | Diễn đạt lại (paraphrase) | 10 cặp câu |
@@ -522,7 +522,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 33 — Academic Reading: dạng câu hỏi, dẫn chứng, thời gian
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 33.1 | True/False/Not Given | 1 bài |
 | 33.2 | Matching headings | 1 bài |
@@ -535,7 +535,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 34 — Academic Writing Task 1 và Task 2
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 34.1 | Task 1: mô tả biểu đồ, xu hướng | 1 bài |
 | 34.2 | Task 1: so sánh, quy trình | 1 bài |
@@ -549,7 +549,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 35 — Speaking Part 1/2/3
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 35.1 | Part 1: câu hỏi quen thuộc | 8 câu trả lời, ghi âm |
 | 35.2 | Part 2: nói 2 phút theo cue card | 1 bài ghi âm |
@@ -563,7 +563,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 ## Mô-đun 36 — Luyện thi tổng hợp, ôn điểm yếu, đánh giá độ ổn định
 
-| Buổi | Nội dung | Sản phẩm |
+| Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 36.1 | Full mock Listening + Reading | Điểm + nhật ký lỗi |
 | 36.2 | Full mock Writing | 2 bài theo thời gian |

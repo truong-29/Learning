@@ -6,7 +6,7 @@
 ## Bắt đầu từ đâu
 
 1. Đọc `MUC-TIEU.md` — mục tiêu và điều chưa chốt.
-2. Đọc `LO-TRINH.md` — 6 chặng, 36 mô-đun, ~186 buổi.
+2. Đọc `LO-TRINH.md` — 6 chặng, 36 mô-đun, **216 phiên**, 152 giờ.
 3. Đọc `LICH-HOC.md` — cách chia 2 giờ/ngày.
 4. Mở `PROGRESS.md` — trạng thái hiện tại (chưa đánh giá).
 5. Nói với mentor: **"Bắt đầu buổi làm quen"**.
@@ -34,16 +34,26 @@ tieng-anh/
 
 ## Chặng học
 
-| Chặng | Tên | Mô-đun | Số buổi |
-|---|---|---|---|
-| 1 | Từ mất gốc đến câu cơ bản | 01–06 | 30 |
-| 2 | Đời sống và công việc đơn giản | 07–12 | 30 |
-| 3 | Tiếng Anh IT mức A2, cầu B1 | 13–18 | 30 |
-| 4 | Giao tiếp nhóm mức B1 | 19–24 | 30 |
-| 5 | B2, làm việc quốc tế | 25–30 | 30 |
-| 6 | IELTS Academic 7.0 | 31–36 | 36 |
+| Chặng | Tên | Mô-đun | Phiên | Giờ |
+|---|---|---|---:|---:|
+| 1 | Từ mất gốc đến câu cơ bản | 01–06 | 36 | 20,8 |
+| 2 | Đời sống và công việc đơn giản | 07–12 | 36 | 20,8 |
+| 3 | Tiếng Anh IT mức A2, cầu B1 | 13–18 | 36 | 22,7 |
+| 4 | Giao tiếp nhóm mức B1 | 19–24 | 36 | 25,8 |
+| 5 | B2, làm việc quốc tế | 25–30 | 36 | 26,6 |
+| 6 | IELTS Academic 7.0 | 31–36 | 36 | 35,4 |
 
-Tổng: **36 mô-đun, ~186 buổi**. Mỗi buổi 30–45 phút.
+Tổng: **36 mô-đun, 216 phiên, 152 giờ**. Mỗi phiên 30–75 phút, trung bình 42 phút.
+
+**Ba đơn vị khác nhau** — đừng lẫn:
+
+| Đơn vị | Nghĩa | Thời lượng |
+|---|---|---|
+| **Phiên** | Đơn vị học nhỏ nhất, có mục tiêu + sản phẩm riêng | 30–75 phút |
+| **Buổi** | 1–3 phiên ghép trong cùng ngày | 60–120 phút |
+| **Ngày học** | Một ngày có học | ~120 phút |
+
+Học ~2 giờ/ngày = ghép **2–3 phiên**, không kéo dài phiên. Xem `LICH-HOC.md`.
 
 ## Dùng nguồn và audio
 
@@ -81,7 +91,7 @@ Không suy ra tiến độ từ số bài đã làm. Không gán mức CEFR cho 
 - Chưa kiểm playback audio trên máy này
 - Chưa có ngày thi
 - Chưa chọn sách/bộ đề trả phí
-- Chưa có buổi học nào
+- Chưa có phiên học nào
 
 ## Nguồn gốc chương trình
 

@@ -10,7 +10,7 @@
 | Trình độ bốn kỹ năng | **Chưa đánh giá** |
 | Chặng đang học | Chưa bắt đầu |
 | Mô-đun đang học | — |
-| Buổi đã hoàn thành | 0 |
+| Phiên đã hoàn thành | 0 |
 | Ngày bắt đầu | Chưa chốt |
 
 ## Tiến độ theo chặng
@@ -50,7 +50,7 @@ Không ghi "đã hiểu" khi mới đọc transcript. Không ghi "đã nói đư
 
 | Ngày | Chặng/Mô-đun | Việc đã làm | Bằng chứng | Ghi chú |
 |---|---|---|---|---|
-| — | — | — | — | Chưa có buổi học nào |
+| — | — | — | — | Chưa có phiên học nào |
 
 ## Điều kiện đánh dấu hoàn thành
 
