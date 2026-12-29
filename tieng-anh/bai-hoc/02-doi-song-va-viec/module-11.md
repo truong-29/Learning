@@ -2,7 +2,7 @@
 
 > Chặng 2 · Mô-đun 11 · 6 buổi
 > Nguồn: S08 (English for emails); D07 (Email Unit 4 — Starting and finishing emails)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link đã kiểm (xem `NGUON-TAI-LIEU.md`) · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link D07 lấy từ `NGUON-TAI-LIEU.md`, **chưa mở lại trong lần soạn này** · media chưa kiểm playback
 
 ## Mục tiêu mô-đun
 
@@ -115,6 +115,7 @@ Không nhìn bài, nói tên 4 phần của một email và nói mỗi phần c�
 - Chỉ đúng 4 phần ở cả hai email
 - Giải thích được khác biệt *Hi* / *Dear* theo quan hệ
 - Nhận ra email cho khách hàng trang trọng hơn
+- Nói lại được 4 phần mà không nhìn bài (nghe lại ghi âm)
 
 ---
 
@@ -137,6 +138,7 @@ Ghi chú quan trọng:
 - **Dear Ms. Brown** — dùng *Ms.* khi không biết người đó đã kết hôn hay chưa. An toàn nhất với phụ nữ.
 - **Dear Sir or Madam** chỉ dùng khi thật sự không biết tên. Nếu biết tên thì dùng tên.
 - **Cheers** chỉ dùng với người thân, không dùng với khách hàng.
+- **Yours faithfully** đi với *Dear Sir or Madam*; **Yours sincerely** đi với *Dear Mr. / Ms. + tên*. Đây là cặp cố định trong tiếng Anh thư tín.
 
 ### Bước 2 — Bốn cặp mở / kết (10 phút)
 
@@ -266,6 +268,8 @@ Truong
 ```
 
 Đọc to. Nhận xét: có **một** giờ đề nghị, không đưa 5 lựa chọn.
+
+Ghi chú: **I'd like to** = *I would like to* — cách nói "tôi muốn" lịch sự, dùng được với khách hàng. Cấu trúc: **I'd like to** + động từ nguyên mẫu.
 
 ### Bước 3 — Viết 1 email hoàn chỉnh (12 phút)
 

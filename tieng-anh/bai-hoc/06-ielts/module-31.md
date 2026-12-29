@@ -33,7 +33,7 @@ Ba điều cần chấp nhận trước khi vào chặng:
 
 | Cặp cần phân biệt | Nghĩa | Cách ghi đúng |
 |---|---|---|
-| **Overall** vs **từng kỹ năng** | Overall là trung bình bốn kỹ năng, làm tròn. Một kỹ năng mạnh không kéo overall lên tùy ý | Ghi `L 6.0 · R 6.5 · W 5.5 · S 6.0`, không chỉ ghi "6.0" |
+| **Overall** vs **từng kỹ năng** | Overall là trung bình bốn kỹ năng, làm tròn. Một kỹ năng mạnh không kéo overall lên tùy ý | Ghi bốn dòng riêng `Listening:` `Reading:` `Writing:` `Speaking:`, không gộp thành một con số duy nhất |
 | **Bài luyện** vs **bài đánh giá** | Bài luyện được xem đáp án, tra từ, làm lại. Bài đánh giá phải làm một lần, đúng giờ, không trợ giúp | Ghi rõ nhãn `luyện` hoặc `đánh giá` ở đầu mỗi biên bản |
 | **Đề mẫu** (sample task) vs **full mock** | Sample task là một phần nhỏ, một dạng bài. Full mock là cả kỹ năng, đủ thời lượng, đủ số phần | Không gọi bốn sample task rời là "một full mock" |
 | **Bài tự soạn** (mô phỏng) vs **đề đã chuẩn hóa** | Bài tự soạn dùng để luyện, không có độ khó đã hiệu chuẩn | Ghi nhãn `mô phỏng`; không dùng để báo đạt mức điểm |

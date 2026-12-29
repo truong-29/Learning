@@ -61,9 +61,9 @@ Số và giờ cần đọc **thành tiếng**, không chỉ viết ra giấy. V
 
 | Số | Trọng âm | Số | Trọng âm |
 |---|---|---|---|
-| **thir**teen (13) | nhấn âm **cuối** | **thir**ty (30) | nhấn âm **đầu** |
-| **four**teen (14) | nhấn âm **cuối** | **for**ty (40) | nhấn âm **đầu** |
-| **fif**teen (15) | nhấn âm **cuối** | **fif**ty (50) | nhấn âm **đầu** |
+| thir**teen** (13) | nhấn âm **cuối** | **thir**ty (30) | nhấn âm **đầu** |
+| four**teen** (14) | nhấn âm **cuối** | **for**ty (40) | nhấn âm **đầu** |
+| fif**teen** (15) | nhấn âm **cuối** | **fif**ty (50) | nhấn âm **đầu** |
 
 Quy tắc: số **-teen** nhấn sau, số **-ty** nhấn trước. Đọc to từng cặp, ghi âm, nghe lại xem có phân biệt được không.
 
@@ -222,8 +222,8 @@ Thứ:    Monday  Tuesday  Wednesday  Thursday
 
 | Từ | Lỗi hay gặp |
 |---|---|
-| Wednesday | viết sai, đọc thiếu âm /z/ ở giữa ("Wens-day") |
-| February | đọc mất âm /r/ đầu ("Feb-yoo-ary") |
+| Wednesday | hay đọc thừa âm /d/ ("Wed-nes-day"). Cách đọc đúng là "**WENZ**-day" |
+| February | hay đọc mất âm /r/ ở giữa ("Feb-yoo-ary"). Cách đọc đúng là "**FEB**-roo-ary" |
 | Thursday | lẫn với Tuesday khi nghe |
 
 Tháng và thứ **luôn viết hoa** chữ đầu trong tiếng Anh. Đây là khác biệt với tiếng Việt.

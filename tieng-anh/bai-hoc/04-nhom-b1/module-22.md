@@ -380,6 +380,21 @@ Ghi vào `so-danh-gia/module-22.md`:
 | Có câu nêu phần chưa quyết | | |
 | Hỏi lại khi chưa rõ | | |
 
+### Sản phẩm cần nộp
+
+- Bảng 4 đầu việc đã điền từ cuộc họp mới
+- Ghi chú 2 lỗi nghe
+- Bản ghi âm tóm tắt 5 câu
+- Câu hỏi lại cho đầu việc có hạn mơ hồ
+- Bảng tự đánh giá đã điền
+
+### Tiêu chí nhận xét
+
+- Ghi đúng 4 đầu việc, có người và thời hạn
+- Không tự đặt hạn cho chỗ mơ hồ
+- Tóm tắt 5 câu đúng thứ tự, có phần chưa quyết
+- Nếu không có audio: ghi "chưa đánh giá", không lấp bằng điểm viết
+
 ### Điều kiện qua mô-đun 22
 
 - Nghe cuộc họp mới và ghi đúng 4 đầu việc, có người và thời hạn

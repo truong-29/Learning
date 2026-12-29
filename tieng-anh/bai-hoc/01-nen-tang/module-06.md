@@ -148,7 +148,7 @@ Mô tả **phòng làm việc thật** của bạn bằng 6 câu. Yêu cầu:
 
 - ít nhất **3 câu** dùng **There are** (số nhiều)
 - ít nhất **2 câu** dùng **There is**
-- ít nhất **1 câu** phủ định (There isn't / There aren't)
+- trong 6 câu đó, ít nhất **1 câu** ở dạng phủ định (There isn't / There aren't)
 - mỗi câu có ít nhất một giới từ nơi chốn (từ buổi 06.1)
 
 Mẫu:
@@ -242,7 +242,7 @@ Mẫu:
 
 ```
 Can I have access to the test environment, please?
-I need the API document before Thursday because I start the integration then.
+I need the API document for the integration work.
 ```
 
 Viết câu 1 trước, rồi mới sang câu 2.
@@ -497,7 +497,7 @@ Ghi vào `so-danh-gia/module-06.md`:
 
 Đây là **biến thể bắt buộc** để kết luận chuyển chặng. Làm lại Phần 2 với dữ liệu khác:
 
-- **Đổi người:** đồng nghiệp là người nước ngoài, tên khó (ví dụ **SIOBHÁN**, **KRZYSZTOF**)
+- **Đổi người:** đồng nghiệp là người nước ngoài, tên khó đánh vần (ví dụ **SIOBHAN**, **KRZYSZTOF**)
 - **Đổi nội dung:** hỏi về **phòng server** thay vì phòng họp
 - **Đổi yêu cầu:** lượt 7 phải hỏi **giờ** chứ không hỏi đường
 - **Đổi thời điểm:** 7h tối thay vì 9h sáng (phải đổi lời chào)

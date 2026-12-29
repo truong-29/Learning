@@ -2,7 +2,7 @@
 
 > Chặng 4 · Mô-đun 23 · 6 buổi
 > Nguồn: S14 (British Council — You're Hired, B1–B2 do nguồn công bố); D08 (You're Hired — Episode 05, B1–B2); D09 (A CV, B2 — dùng có hỗ trợ)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link đã mở trang nguồn · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link và media **chưa kiểm lại trong lần soạn này**
 
 ## Mục tiêu mô-đun
 
@@ -370,6 +370,20 @@ Ghi vào `so-danh-gia/module-23.md`:
 | Tự giới thiệu 8 câu, không nhìn giấy | | |
 | Trả lời được 2 câu hỏi tiếp nối | | |
 | Toàn bộ nội dung là kinh nghiệm thật | | |
+
+### Sản phẩm cần nộp
+
+- Bản nháp CV tiếng Anh có phần Experience
+- Bản ghi âm tự giới thiệu 8 câu
+- Bản ghi âm 2 câu trả lời tiếp nối
+- Bảng tự đánh giá đã điền
+
+### Tiêu chí nhận xét
+
+- CV đủ 4 phần bắt buộc, Experience dùng động từ hành động
+- Mọi số liệu kiểm lại được
+- Tự giới thiệu 8 câu không nhìn giấy
+- Không có thông tin bịa
 
 ### Điều kiện qua mô-đun 23
 

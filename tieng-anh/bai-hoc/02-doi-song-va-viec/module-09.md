@@ -79,7 +79,7 @@ Viết 6 câu về dự định của bạn: 3 câu cho **tuần này**, 3 câu 
 
 ### Bước 4 — Nói và ghi âm (5 phút)
 
-Nói 6 câu đó, ghi âm. Chú ý đọc **going to** liền thành một cụm, không ngắt thành *go-ing to*.
+Nói 6 câu đó, ghi âm. Chú ý đọc **going to** liền thành một cụm, không ngắt rời thành *go-ing to*.
 
 ### Sản phẩm cần nộp
 
@@ -298,6 +298,8 @@ to check the API changes with you.
 ```
 
 Đọc to. Nhận xét: tin nhắn công việc **ngắn**, không cần mở đầu dài.
+
+Ghi chú: **I'd like to** = *I would like to*, nghĩa là "tôi muốn" ở mức lịch sự. Dùng **would like to** + động từ nguyên mẫu, giống cấu trúc **Would ... work for you?** đã học ở buổi 09.3.
 
 ### Bước 3 — Viết 3 tin nhắn (12 phút)
 

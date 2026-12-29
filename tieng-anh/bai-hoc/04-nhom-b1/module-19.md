@@ -385,6 +385,19 @@ Ghi vào `so-danh-gia/module-19.md`:
 | Nói không nhìn giấy | | |
 | Trả lời được 2 câu hỏi tiếp nối | | |
 
+### Sản phẩm cần nộp
+
+- Bản ghi âm 8 câu kể dự án mới
+- Bản ghi âm 2 câu trả lời tiếp nối
+- Bảng tự đánh giá đã điền
+
+### Tiêu chí nhận xét
+
+- Đủ 8 câu, có đủ 4 phần
+- Số câu hiện tại hoàn thành và quá khứ đơn đúng yêu cầu, dùng đúng chỗ
+- Trả lời 2 câu tiếp nối mà không đổi sai thì
+- Nếu không ghi âm: ghi "chưa đánh giá", không đánh dấu đạt
+
 ### Điều kiện qua mô-đun 19
 
 - Kể được dự án mới trong 8 câu liên tục

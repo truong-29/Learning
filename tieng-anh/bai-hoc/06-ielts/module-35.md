@@ -66,6 +66,15 @@ Chấm: người nghe có hiểu không, trọng âm từ có đúng chỗ khôn
 
 Hệ quả: nếu thiếu Pronunciation và Fluency, bạn chỉ có nhận xét **hai** trong bốn tiêu chí. Khi đó **không có** điểm Speaking. Ghi `Speaking: chưa đánh giá` — không ghi "khoảng 6.0".
 
+### Bốn thứ phải phân biệt trong mô-đun này
+
+| Cặp | Ghi đúng thế nào |
+|---|---|
+| Overall vs từng kỹ năng | Chỉ ghi `Speaking` riêng. Không ghi "overall" khi chỉ có một kỹ năng |
+| Bài luyện vs bài đánh giá | Nói lại nhiều lần, sửa, ghi lại → `luyện`. Một lượt liền, không cắt → `đánh giá` |
+| Đề mẫu vs full mock | Part 2 một mình không phải mock Speaking. Mock phải đủ Part 1 + 2 + 3, 11–14 phút |
+| Mô phỏng vs đề chuẩn hóa | Câu hỏi tự soạn ghi nhãn `mô phỏng` |
+
 ### Về điểm AI chấm Speaking
 
 Mọi nhận xét là **ước lượng**. Ba phần bắt buộc:

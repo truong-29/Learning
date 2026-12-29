@@ -67,7 +67,7 @@ He updated the ticket after the meeting.
 I worked from home last Friday.
 ```
 
-Đọc to 6 câu. Đuôi **-ed** có ba cách đọc: /t/ (checked), /d/ (fixed), /ɪd/ (tested, updated). Chưa cần đọc chính xác ngay — chỉ cần đừng bỏ đuôi.
+Đọc to 6 câu. Đuôi **-ed** có ba cách đọc: /t/ (checked, fixed), /d/ (deployed, planned), /ɪd/ (tested, updated). Chưa cần đọc chính xác ngay — chỉ cần đừng bỏ đuôi.
 
 ### Bước 3 — Viết 8 câu (10 phút)
 

@@ -343,6 +343,20 @@ Ghi vào `so-danh-gia/module-20.md`:
 | Nêu rõ cần ai giúp | | |
 | Viết được email ngắn cho đối tác | | |
 
+### Sản phẩm cần nộp
+
+- Bản ghi âm 8 câu cập nhật
+- Bản viết 6 dòng gửi đối tác
+- Bản ghi âm 2 câu trả lời tiếp nối
+- Bảng tự đánh giá đã điền
+
+### Tiêu chí nhận xét
+
+- Đủ 5 phần trong bản cập nhật
+- Nguyên nhân đúng cấu trúc, có mức chắc chắn
+- Đề nghị giúp cụ thể, có người và thời điểm
+- Email ngắn gọn, lịch sự, nêu rõ cần gì và khi nào
+
 ### Điều kiện qua mô-đun 20
 
 - Cập nhật 8 câu nói liên tục, đủ 5 phần

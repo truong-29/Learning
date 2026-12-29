@@ -2,7 +2,7 @@
 
 > Chặng 4 · Mô-đun 21 · 6 buổi
 > Nguồn: S07 (freeCodeCamp — B1 English for Developers, B1 do nguồn công bố); S09 (British Council — B1 speaking, B1 do nguồn công bố)
-> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link S09 đã mở trang danh mục · media chưa kiểm playback
+> Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link và media **chưa kiểm lại trong lần soạn này**
 
 ## Mục tiêu mô-đun
 
@@ -354,6 +354,19 @@ Ghi vào `so-danh-gia/module-21.md`:
 | Phản hồi ý người khác trước khi phản biện | | |
 | Nêu được điều kiện đổi ý | | |
 | Tóm tắt cuộc trao đổi | | |
+
+### Sản phẩm cần nộp
+
+- Bản ghi âm 11 câu ở Phần 2
+- Bảng tự đánh giá đã điền
+
+### Tiêu chí nhận xét
+
+- Nêu ý kiến có lý do và hệ quả
+- Không đồng ý đủ ba bước, có căn cứ
+- Nêu được điều kiện đổi ý cụ thể
+- Tóm tắt đúng, không thêm ý mới
+- Nếu không ghi âm: ghi "chưa đánh giá"
 
 ### Điều kiện qua mô-đun 21
 

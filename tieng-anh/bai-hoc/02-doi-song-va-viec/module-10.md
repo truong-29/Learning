@@ -49,7 +49,7 @@ Mỗi buổi 30–40 phút. Không bỏ buổi 10.6.
 | Tính từ ngắn (1 âm tiết) | thêm **-er** | fast → faster, small → smaller |
 | Tính từ ngắn tận cùng phụ âm + nguyên âm + phụ âm | gấp đôi phụ âm, thêm **-er** | big → bigger, hot → hotter |
 | Tính từ tận cùng **y** | đổi y thành i, thêm **-er** | easy → easier, heavy → heavier |
-| Tính từ dài (2 âm tiết trở lên) | thêm **more** phía trước | expensive → more expensive, reliable → more reliable |
+| Tính từ dài (2 âm tiết trở lên, không tận cùng **y**) | thêm **more** phía trước | expensive → more expensive, reliable → more reliable |
 
 Ghi chú: tính từ 2 âm tiết tận cùng bằng **-y** vẫn theo nhóm **-er** (easy → easier, happy → happier). Chỉ các tính từ dài khác mới dùng **more**.
 
@@ -247,7 +247,7 @@ Nói 4 câu về dự án của bạn, dùng 4 từ khác nhau trong bảng. Ghi
 We are comparing MySQL and PostgreSQL for the new service.
 MySQL is faster for simple read queries.
 PostgreSQL is more reliable for complex data types.
-MySQL needs less setup time for our team.
+MySQL is easier to set up for our team.
 Both work, but PostgreSQL fits our project better.
 ```
 
@@ -291,14 +291,14 @@ Nói đoạn 5 câu không nhìn giấy. Ghi âm.
 ```
 I chose Docker because it is easier to deploy.
 We picked PostgreSQL because it is more reliable.
-I prefer this library because it has better documentation.
+I like this library because it has better documentation.
 We didn't choose that tool because it needs a paid license.
 ```
 
 Ghi chú:
 
 - **because** + một lý do cụ thể
-- **prefer** + danh từ, hoặc **prefer A to B**
+- **better** là dạng so sánh của **good** (đã học ở buổi 10.1)
 - Khi từ chối, nói lý do khách quan, không chê người khác
 
 ### Bước 2 — Bốn cách nói thêm khi bị hỏi lại (8 phút)
@@ -306,7 +306,7 @@ Ghi chú:
 ```
 The main reason is speed.
 It also fits our current stack.
-Another point is the team already knows it.
+Another point is that the team already knows it.
 The cost is lower for us.
 ```
 

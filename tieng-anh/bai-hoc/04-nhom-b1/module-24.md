@@ -394,6 +394,20 @@ Ghi vào `so-danh-gia/chang-4.md`:
 | Xử lý được câu hỏi biến thể chưa luyện | | |
 | Làm rõ được ít nhất 1 hiểu nhầm trong chuỗi nhiệm vụ | | |
 
+### Sản phẩm cần nộp
+
+- Bản ghi âm 5 nhiệm vụ
+- Bản tổng kết tuần 8 dòng
+- Bảng tự đánh giá chặng 4 đã điền
+
+### Tiêu chí nhận xét
+
+- Đủ 5 nhiệm vụ, đúng thứ tự
+- Có ít nhất 1 lần làm rõ hiểu nhầm
+- Trả lời được câu hỏi biến thể chưa luyện
+- Không có thông tin bịa ở bất kỳ nhiệm vụ nào
+- Nếu không ghi âm: ghi "chưa đánh giá", không tự cấp nhận qua chặng
+
 ### Điều kiện qua chặng 4
 
 Qua chặng khi **đồng thời** đạt:

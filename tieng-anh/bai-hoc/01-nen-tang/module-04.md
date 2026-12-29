@@ -245,7 +245,7 @@ Chép ra giấy, điền **a / an / –** (dấu – nghĩa là không cần m�
 12. I need ___ new laptop.
 ```
 
-**Gợi ý, không phải đáp án:** với mỗi câu, đọc to từ ngay sau chỗ trống rồi tự hỏi "âm đầu là nguyên âm hay phụ âm?". Với câu 3 và 6, tự hỏi thêm: danh từ này đếm được không?
+**Gợi ý, không phải đáp án:** với mỗi câu, đọc to từ ngay sau chỗ trống rồi tự hỏi "âm đầu là nguyên âm hay phụ âm?". Với câu 3 và 6, hỏi thêm: danh từ này đếm được không, và nó đang ở số ít hay số nhiều?
 
 Bài **không in đáp án**. Làm xong cả 12 câu rồi mới đối chiếu `../dap-an/`.
 
@@ -381,7 +381,7 @@ Lưu ý "That's" = "That is" — dạng viết tắt hay dùng khi nói.
 
 ### Bước 3 — Mô tả 4 đồ vật quanh mình (10 phút)
 
-Nhìn quanh bàn làm việc. Chọn **4 đồ vật**: 2 vật ở gần (trong tầm tay), 2 vật ở xa.
+Nhìn quanh bàn làm việc. Chọn **4 đồ vật**: 2 ở gần (trong tầm tay), 2 ở xa. Trong đó phải có **một vật số ít ở gần**, **một nhóm vật ở gần**, **một vật số ít ở xa**, **một nhóm vật ở xa**.
 
 Với mỗi đồ vật, viết **một câu** dùng this/that/these/those, và nói to câu đó khi chỉ tay vào vật thật.
 
@@ -392,7 +392,7 @@ This is my mouse.
 Those are the monitors on the other desk.
 ```
 
-Yêu cầu: dùng đủ **cả bốn** từ, mỗi từ một lần. Nghĩa là phải chọn được ít nhất một vật số nhiều ở gần và một vật số nhiều ở xa.
+Yêu cầu: dùng đủ **cả bốn** từ, mỗi từ đúng một lần.
 
 Làm vật 1 trước, xong mới sang vật 2.
 

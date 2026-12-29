@@ -66,6 +66,15 @@ Hai phần:
 
 Lỗi hay gặp: viết toàn câu đơn ngắn cho an toàn → range thấp. Hoặc viết câu rất dài, sai cấu trúc → accuracy thấp. Cả hai đều mất điểm.
 
+### Bốn thứ phải phân biệt trong mô-đun này
+
+| Cặp | Ghi đúng thế nào |
+|---|---|
+| Overall vs từng kỹ năng | Chỉ ghi `Writing` riêng. Không ghi "overall 6.5" khi chỉ có bài viết |
+| Bài luyện vs bài đánh giá | Có từ điển, có sửa giữa bài → `luyện`. Một lần, đúng giờ, không trợ giúp → `đánh giá` |
+| Đề mẫu vs full mock | Một Task 2 không phải bài Writing 60 phút hai task |
+| Mô phỏng vs đề chuẩn hóa | Đề tự soạn ghi nhãn `mô phỏng` |
+
 ### Vì sao không có bài mẫu trong mô-đun này
 
 Một bài mẫu hoàn chỉnh dễ trở thành thứ để chép. Khi vào phòng thi gặp đề khác, bài học thuộc không dùng được, và người chấm nhận ra giọng văn không tự nhiên.
@@ -81,6 +90,12 @@ Trong suốt mô-đun, mọi nhận xét — của mentor hay của công cụ A
 3. **Phần không đánh giá được:** ví dụ không biết bài có bị tính là lạc đề một phần hay không, hoặc không đủ căn cứ phân biệt 6.0 với 6.5
 
 Thiếu phần 3 thì chưa dùng được để quyết định gì.
+
+Ba thứ luôn ghi `chưa đánh giá` trong mô-đun này, dù bài viết tốt đến đâu:
+
+1. **Điểm chính thức** — không có. Chỉ có nhận xét.
+2. **Mức chắc chắn giữa hai mức liền nhau** — ví dụ 6.0 và 6.5. Người chấm không có đủ căn cứ để tách hai mức đó từ một bài.
+3. **Điểm Speaking** — hoàn toàn ngoài phạm vi. Viết tốt không nói gì về nói.
 
 ## Cách học mô-đun này
 
@@ -427,12 +442,25 @@ Dùng đúng mẫu ba dòng của buổi 34.5 cho cả bốn tiêu chí. Không 
 
 Thêm một dòng cuối: *"Nếu phải sửa một điều duy nhất, tôi sửa: ___."*
 
+### Bước 4 — Ghi vào sổ và chọn việc ôn tiếp (10 phút)
+
+Ghi vào `so-danh-gia/module-34.md` ba dòng bắt buộc:
+
+- `Số bài viết mới trong mô-đun:` ...
+- `Số bài có nhận xét bốn tiêu chí:` ...
+- `Phần không đánh giá được:` ...
+
+Rồi mở lại ba bài trước (34.1, 34.2, 34.4). Tìm **một** lỗi xuất hiện ở cả ba bài — đó là lỗi lặp lại, đáng ôn hơn cả lỗi mới. Ghi một dòng: lỗi đó là gì, thuộc tiêu chí nào, và một bài tập sửa cụ thể cho mô-đun 36.
+
+Nếu không tìm được lỗi nào lặp lại ở cả ba bài, ghi đúng như vậy — đó cũng là thông tin dùng được.
+
 ### Sản phẩm cần nộp
 
 - Bốn câu ôn
 - Bài Task 2 mới + số từ + thời gian
 - Bảng bốn tiêu chí có bằng chứng
 - Một điều sẽ sửa
+- Ba dòng ghi sổ + một lỗi lặp lại và bài tập sửa
 
 ### Tiêu chí nhận xét
 
@@ -440,6 +468,7 @@ Thêm một dòng cuối: *"Nếu phải sửa một điều duy nhất, tôi s�
 - Viết đúng 40 phút, không viết thêm sau giờ
 - Mỗi tiêu chí có trích dẫn
 - Có ghi rõ phần không đánh giá được
+- Có ghi ba dòng sổ và một lỗi lặp lại kèm bài tập sửa
 - Không có band nào ghi như điểm chính thức
 
 ### Điều kiện qua mô-đun 34

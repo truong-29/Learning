@@ -426,6 +426,7 @@ Nếu không có audio suốt mô-đun: ghi `Listening chưa đánh giá`, hoàn
 ### Giới hạn đánh giá — phải nêu mỗi buổi
 
 - **Điểm AI là ước lượng.** Số câu đúng là dữ kiện; mọi nhận xét về "mức độ nghe" là suy luận có căn cứ, không phải band.
+- **Mỗi nhận xét phải có phần không đánh giá được.** Ví dụ: không đánh giá được khả năng nghe trong môi trường có tạp âm, không đánh giá được vì bản ghi âm không rõ, hoặc không đủ bài để nói về một dạng cụ thể.
 - **Không hứa band.** Không nói "làm xong mô-đun này bạn lên 6.5 Listening". Chương trình không có căn cứ cho câu đó.
 - **Số câu đúng không phải hằng số.** S19 ghi rõ số câu cần thiết thay đổi theo từng đề. Không dùng một bảng quy đổi cố định.
 - **Bài dưới 40 câu không quy đổi band.** Sample task là một phần của kỹ năng, không phải cả bài.
