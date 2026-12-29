@@ -45,7 +45,7 @@ Nếu đề bài yêu cầu điền dạng so sánh hơn, quy tắc bài dạy:
 
 | # | Câu gốc | Đáp án | Giải thích |
 |---:|---|---|---|
-| 1 | We don't have ___ time before the release. | **much** *(mục tiêu luyện)* · **any** *(chấp nhận)* | Cả hai đúng ngữ pháp nhưng **khác nghĩa**: "not much time" = không có nhiều (vẫn có ít); "not any time" = không có chút nào. Ghi rõ nghĩa bạn chọn |
+| 1 | We don't have ___ time before the release. | **much** *(mục tiêu luyện)* · **any** *(chấp nhận)* | Cả hai đúng ngữ pháp. *not much time* = **không nhiều** thời gian (không khẳng định còn bao nhiêu — có thể rất ít hoặc bằng không); *not any time* = **không có chút nào**. Ghi rõ nghĩa bạn chọn |
 | 2 | There are ___ issues in the backlog. | **many** (hoặc **a lot of**) | "issues" đếm được số nhiều, câu khẳng định. "a lot of" tự nhiên hơn trong khẳng định |
 | 3 | Do you have ___ questions? | **any** | Câu hỏi, đếm được số nhiều |
 | 4 | I need ___ information about the new API. | **some** | Câu khẳng định, không đếm được |

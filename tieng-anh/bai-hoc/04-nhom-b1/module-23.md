@@ -43,7 +43,7 @@ Mỗi phiên 40–45 phút.
 - Mỗi lượt chỉ trả lời **một** câu hỏi.
 - Mọi con số trong bài nộp phải có nguồn thật. Mentor có quyền hỏi "số này từ đâu?" với bất kỳ số nào.
 - D09 là bài B2: dùng làm **mẫu tham khảo có hỗ trợ**, không phải chuẩn bắt buộc. Không chép nguyên câu trong bài mẫu.
-- Bài viết lưu ở `bai-luyen/`, không sửa trong trang này.
+- Bài viết lưu ở `bai-lam/23/<ngày>-<phan>.md`, không sửa trong trang này.
 
 ---
 
@@ -186,7 +186,11 @@ Quy tắc:
 - 3–5 gạch đầu dòng cho mỗi công việc. Nhiều hơn thì loãng.
 - Việc quan trọng nhất đặt đầu.
 - Mỗi dòng bắt đầu bằng động từ, không có "I".
-- Thì: việc ở công việc **đã nghỉ** dùng quá khứ đơn; việc ở công việc **hiện tại** có thể dùng hiện tại đơn hoặc hiện tại hoàn thành.
+- Thì: việc ở công việc **đã nghỉ** dùng quá khứ đơn. Việc ở công việc **hiện tại** dùng hiện tại đơn hoặc hiện tại hoàn thành — **nhưng quá khứ đơn cũng đúng** khi bạn kể **một thành tích đã hoàn thành**:
+  - *Reduced build time from 12 to 4 minutes.* ← thành tích đã xong, đúng dù bạn còn làm ở đó
+  - *Maintain the payment service and review pull requests.* ← việc đang làm, hiện tại đơn
+
+Việc còn tiếp tục **không** buộc mọi câu phải ở hiện tại/perfect. Chọn thì theo **việc đó đã xong hay còn đang làm**, không theo việc bạn còn ở công ty hay không.
 
 ### Bước 3 — Viết mục Experience (20 phút)
 
@@ -312,7 +316,7 @@ Viết 4 câu thành tích thật, mỗi câu theo cấu trúc: **việc đã l�
 Điều kiện:
 
 - Mỗi câu ghi rõ bên cạnh: số liệu này kiểm lại bằng gì.
-- Có ít nhất 1 câu dùng "about" hoặc "roughly" vì số không chính xác.
+- **Nếu** một số bạn không biết chính xác, dùng *about* / *roughly* / *I don't have the exact number*. **Nếu bạn biết chính xác**, ghi số thật — **không** cần biến nó thành ước lượng.
 - Không câu nào có số bạn không giải thích được nguồn.
 
 ### Bước 4 — Trả lời khi bị hỏi lại (5 phút)
@@ -350,7 +354,19 @@ Không nhìn tài liệu, trả lời bằng lời:
 
 Làm theo thứ tự, mỗi phần xong mới sang phần sau:
 
-1. **Nộp bản nháp CV** (đã viết ở nhà, từ kinh nghiệm thật). Mentor kiểm 3 điểm: phần bắt buộc, động từ hành động, số liệu kiểm được.
+1. **Nộp bản nháp CV** — lắp từ các phần đã làm ở phiên trước:
+
+   | Phần CV | Lấy từ đâu | Đã làm chưa |
+   |---|---|---|
+   | Header (tên, liên hệ) | Tự viết — 3 dòng | Chưa giao riêng; viết ngay trong bước này (3 phút) |
+   | Summary (2–3 câu) | Dùng lại 8 câu tự giới thiệu ở 23.4, rút còn 2–3 câu | Đã có ở 23.4 |
+   | Experience | Mục đã viết ở 23.3 | Đã có |
+   | Skills | Liệt kê 8–12 từ khóa công nghệ thật | Chưa giao riêng; viết ngay (2 phút) |
+   | Education | 1–2 dòng | Chưa giao riêng; viết ngay (1 phút) |
+
+   **Bước lắp này nằm trong Phần 2 (25 phút)**, không phải bài về nhà. Nếu bạn chưa có phần nào, viết tối thiểu ngay tại chỗ — không cần hoàn hảo.
+
+   Mentor kiểm 3 điểm: phần bắt buộc, động từ hành động, số liệu kiểm được.
 2. **Nói phần tự giới thiệu 8 câu**, không nhìn giấy. Ghi âm.
 3. Mentor hỏi tiếp 2 câu, mỗi lượt trả lời một câu:
    - "You mentioned ______. Can you tell me more about your part in it?"

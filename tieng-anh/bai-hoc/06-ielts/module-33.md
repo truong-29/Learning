@@ -29,10 +29,15 @@ Ba điều cần nhớ:
 
 ### Nguyên tắc dẫn chứng
 
-Trước khi chọn bất kỳ đáp án nào, phải chỉ được **một câu trong bài** làm căn cứ. Nếu không chỉ được, hai khả năng:
+Cách dẫn chứng **khác nhau theo dạng câu**:
 
-1. Bạn chưa đọc tới chỗ đó → đọc lại
-2. Bài thật sự không nói → với dạng T/F/NG, đó chính là `Not Given`
+- **True / False** cần **đoạn thông tin hỗ trợ hoặc mâu thuẫn**. Chép số dòng, hoặc trích 3–5 từ. Nếu không chỉ được đoạn nào, quay lại đọc.
+- **Not Given** thì **không có "câu chứng minh mệnh đề"** — vì bài không khẳng định cũng không phủ định nó. Với NG, ghi hai thứ:
+  1. **Phần mệnh đề chưa được xác lập** (ví dụ: *câu hỏi hỏi lịch mở cửa Chủ nhật; bài chỉ nói giờ mở cửa các ngày thường*)
+  2. **Phạm vi đã kiểm** (đã đọc những đoạn nào, tìm những từ khóa nào)
+- Được phép dẫn chứng **nhiều câu** hoặc **ý chính cả đoạn** khi đáp án cần kết hợp thông tin. Không bắt buộc mỗi đáp án chỉ một câu.
+
+**Không bắt bỏ trống khi thiếu câu trích.** Thiếu câu trích không phải lý do để không trả lời — nhất là với NG. Việc "bắt buộc có một câu trích rồi mới được ghi đáp án" là **drill luyện dẫn chứng**, tách khỏi cách làm mock. Khi làm mock, cứ chọn phương án tốt nhất và ghi mức tin cậy.
 
 Đây là lý do mô-đun này gọi là "dẫn chứng" chứ không phải "kỹ năng đọc nhanh".
 
@@ -44,9 +49,11 @@ Trong mô-đun này: ghi **số câu đúng / tổng**, không quy đổi band k
 
 ## Cách học mô-đun này
 
-Mỗi phiên 50–60 phút, riêng phiên 33.5 là 60 phút làm bài liền. Chuẩn bị: bút chì hoặc bút highlight, giấy ghi dẫn chứng.
+Mỗi phiên 50–60 phút, **riêng phiên 33.5 là 90 phút** (60 phút làm bài liền + 30 phút chấm và đối chiếu kế hoạch). Chuẩn bị: bút chì hoặc bút highlight, giấy ghi dẫn chứng.
 
 Nguyên tắc luyện: **đọc câu hỏi trước, đọc bài sau, gạch dẫn chứng khi đọc**. Không đọc hết bài rồi mới xem câu hỏi — sẽ hết thời gian.
+
+**Skim/scan là hợp lệ.** Skim để nắm ý chính từng đoạn, scan để **định vị** chỗ có thông tin (số, tên, thuật ngữ), rồi **đọc kỹ câu đó để xác nhận nghĩa**. Cái sai không phải là quét từ — cái sai là dừng ở khớp mặt chữ mà không hiểu câu. Cũng đừng tuyệt đối hóa "phải đọc câu hỏi trước": có dạng (matching headings) đọc lướt bài trước lại hiệu quả hơn.
 
 ---
 
@@ -58,15 +65,15 @@ Nguyên tắc luyện: **đọc câu hỏi trước, đọc bài sau, gạch d�
 
 | Nhãn | Nghĩa chính xác | Dấu hiệu |
 |---|---|---|
-| **True** | Bài nói **cùng** một điều với câu hỏi | Có câu trong bài khẳng định điều đó |
-| **False** | Bài nói **ngược lại** điều câu hỏi nói | Có câu trong bài phủ định hoặc nói khác |
-| **Not Given** | Bài **không nói** điều đó, dù chỉ một phần | Tìm không ra câu nào liên quan trực tiếp |
+| **True** | Bài nói **cùng** một điều với câu hỏi | Có đoạn trong bài khẳng định điều đó |
+| **False** | Bài nói **ngược lại** điều câu hỏi nói | Có đoạn trong bài phủ định hoặc nói khác |
+| **Not Given** | Bài **không nói** điều đó, dù chỉ một phần | Không tìm được chỗ nào xác lập mệnh đề, sau khi đã kiểm phạm vi |
 
 Ba điều dễ sai:
 
 - `Not Given` **không** phải "tôi không biết". Nó là "bài không nói".
 - `False` cần bằng chứng **ngược lại**, không chỉ là "không thấy giống".
-- Câu hỏi có từ tuyệt đối (`all`, `only`, `always`, `never`, `the first`) rất hay là `False`, nhưng **không** phải luôn luôn. Vẫn phải tìm câu trong bài.
+- Câu hỏi có từ tuyệt đối (`all`, `only`, `always`, `never`, `the first`) rất hay là `False`, nhưng **không** phải luôn luôn. Vẫn phải tìm đoạn trong bài.
 
 ### Bước 2 — Làm một bài T/F/NG (20 phút)
 
@@ -76,40 +83,46 @@ Với **mỗi** câu, làm đúng thứ tự sau:
 
 1. Gạch chân từ khóa trong câu hỏi
 2. Tìm đoạn liên quan trong bài
-3. Chép số dòng hoặc trích 3–5 từ của câu dẫn chứng ra giấy
+3. Chép số dòng hoặc trích 3–5 từ của đoạn dẫn chứng ra giấy — với NG, ghi **phần mệnh đề chưa được xác lập** và **phạm vi đã kiểm** thay cho câu trích
 4. **Rồi mới** ghi T / F / NG
 
-Nếu bước 3 trống, không được ghi đáp án. Để trống và đánh dấu `?`.
+Đây là **drill luyện dẫn chứng**: trong chế độ này, bước 3 trống thì chưa ghi đáp án, đánh dấu `?` để biết mình đã đoán. Nhưng khi làm **mock** (phiên 33.5, 33.6), cứ chọn phương án tốt nhất và ghi **mức tin cậy** — không bỏ trống, không tự trừ điểm câu đúng vì đã đoán.
 
 ### Bước 3 — Chấm và phân loại (15 phút)
 
-Chấm bằng answer key. Với mỗi câu sai, gán một trong ba loại:
+Chấm bằng answer key. Với mỗi câu sai, gán một trong ba loại dưới đây — hoặc ghi `loại khác` kèm mô tả. **Câu đúng không cần gán lỗi**, và **không có câu sai nào cũng là kết quả hợp lệ** (khi đó ghi *"không phát hiện lỗi trong phạm vi đã chấm"*).
 
 | Loại lỗi | Nghĩa |
 |---|---|
 | `suy luận ngoài bài` | Dùng hiểu biết thật, không dùng câu trong bài |
 | `nhầm False với NG` | Bài không nói nhưng bạn coi là ngược lại |
 | `trùng từ khóa` | Thấy từ giống là chọn, không đọc hết câu |
+| `loại khác` | Hiểu nhầm câu hỏi, hết giờ, chọn sai giới hạn từ… (mô tả một dòng) |
 
-Ghi vào file riêng `so-on/loi-doc.md` (không dùng chung với lỗi nghe). Nếu chưa có, tạo mới.
+Ghi vào file riêng `so-on/loi-doc.md` (không dùng chung với lỗi nghe). Nếu chưa có, tạo mới. Số lượng ưu tiên là **tối đa**: ghi hết những gì quan sát được, không cần đủ ba loại.
 
 ### Bước 4 — Kiểm tra lại các câu Not Given (10 phút)
 
-Lấy tất cả câu bạn chọn `Not Given`. Với mỗi câu, viết một dòng: *"Tôi đã tìm ở đoạn nào và không thấy gì."*
+Lấy tất cả câu bạn chọn `Not Given`. Với mỗi câu, viết hai dòng:
+
+1. *"Mệnh đề chưa được xác lập là: ..."* (chỉ đúng phần chi tiết/quan hệ mà bài không nói)
+2. *"Đã kiểm: đoạn ... , tìm các từ khóa ..."*
+
+Ví dụ với đoạn tự soạn *"The office opens at nine"* và nhận định *"The office is closed on Sundays"*: bài xác lập **giờ mở cửa**, không xác lập **lịch Chủ nhật** → chọn NG và giải thích đúng như trên, **không** bỏ trống vì thiếu câu trích.
 
 Nếu bạn không nhớ đã tìm ở đâu, nghĩa là bạn đoán. Ghi `đoán` vào dòng đó — trung thực hơn là sửa lại cho đẹp.
 
 ### Sản phẩm cần nộp
 
-- Bài làm có dẫn chứng cho từng câu (hoặc dấu `?` nếu trống)
-- Bảng phân loại lỗi
-- Danh sách câu NG + nơi đã tìm
+- Bài làm có dẫn chứng cho từng câu, hoặc dấu `?` nếu làm ở chế độ drill dẫn chứng
+- Bảng phân loại lỗi (có thể không có lỗi)
+- Danh sách câu NG + mệnh đề chưa xác lập + phạm vi đã kiểm
 
 ### Tiêu chí nhận xét
 
-- Mỗi đáp án có dẫn chứng hoặc được đánh dấu `?`
+- Mỗi đáp án có dẫn chứng, hoặc `?` khi làm drill dẫn chứng
 - Không câu nào chọn dựa vào hiểu biết ngoài bài
-- Phân biệt được lỗi `nhầm False với NG`
+- Phân biệt được lỗi `nhầm False với NG` **nếu có câu sai loại đó**; không có cũng đạt
 - Số câu `đoán` được ghi trung thực
 
 ---
@@ -130,9 +143,19 @@ Ba vị trí hay chứa ý chính:
 
 Ghi ba vị trí này vào sổ. Đây là giả thuyết để kiểm, không phải quy tắc tuyệt đối.
 
-### Bước 2 — Đọc heading trước, đọc đoạn sau (15 phút)
+### Bước 2 — Làm task Matching Headings **chính thức** (15 phút)
 
-Chọn sample task `Matching Headings` trên S18.
+**S18 không có task Matching Headings trên player.** Nhưng file PDF chính thức của IELTS **có** task này, kèm đáp án — nên bạn **không** phải làm đề tự soạn.
+
+> **Passage ID dùng trong sổ đề: `S4-RC1`** — bài *The Physics of Traffic Behavior* (S4, trang 15–18). Cùng một ID này dùng cho 33.2, 33.3 và nhánh dùng lại bài ở 33.4. Đừng ghi thành nhiều bài khác nhau.
+
+Mở **S4 — IELTS Academic Reading Sample Tasks 2023** (`https://ielts.org/cdn/Sample-tests/ielts-academic-reading-sample-tasks-2023.pdf`), phần **Matching Headings, trang 15–18**:
+
+1. Trang **15**: đề bài + danh sách heading `i–viii` cho bài *The Physics of Traffic Behavior*, 5 đoạn `A–E`. **Section B là ví dụ** — đề đã điền sẵn heading `i`, không tính điểm. Bốn câu phải làm là **Section A, C, D, E**.
+2. Trang **16–17**: toàn văn bài đọc — dùng làm bài đọc.
+3. Trang **18**: answer key.
+
+Làm 4 câu trong **15 phút**, bấm giờ. Không mở trang 18 trong lúc làm.
 
 Làm theo thứ tự:
 
@@ -145,17 +168,21 @@ Bước 3 là bước quan trọng nhất và hay bị bỏ qua.
 
 ### Bước 3 — Xử lý heading thừa (10 phút)
 
-Đề Matching headings thường có **nhiều heading hơn số đoạn**. Đếm số heading và số đoạn, ghi hai con số.
+Đếm cho đúng trước khi làm: đề có **8 heading (`i–viii`)** và **5 đoạn (`A–E`)**. **Section B là ví dụ** và đã dùng heading **`i`** — không tính điểm. Vậy bạn chọn **4 heading** cho **4 câu** còn lại: **Section A, C, D, E**. Số heading **không được dùng ở đâu cả** là **8 − 4 − 1 = 3**.
 
-Với mỗi heading bạn không dùng, viết một dòng lý do: *"Không dùng vì đoạn nào cũng không nói điều này"* hoặc *"Heading này đúng một chi tiết nhưng không phải ý chính."*
+Ghi ba con số ra giấy **trước** khi làm: **8 heading · 4 câu phải chọn · 3 heading thừa**. Cuối giờ, số heading bạn không dùng phải đúng **3** — nếu ra 2 hoặc 4, bạn đã dùng nhầm heading của ví dụ hoặc bỏ sót một đoạn.
+
+> **Chỗ dễ mất điểm nhất:** ví dụ nằm ở **Section B**, không phải Section A. **Section A vẫn là câu 1 phải làm.** Bỏ Section A vì tưởng đó là ví dụ thì bạn mất một câu và ra **4 heading thừa** thay vì 3 — dấu hiệu để tự phát hiện.
+
+Với mỗi heading không dùng, viết một dòng lý do: *"Không dùng vì đoạn nào cũng không nói điều này"* hoặc *"Heading này đúng một chi tiết nhưng không phải ý chính."*
 
 ### Bước 4 — Chấm và tìm lỗi (15 phút)
 
-Chấm bằng answer key. Với mỗi câu sai, trả lời một câu: bạn chọn vì **ý chính** hay vì **một từ trùng**?
+Chấm bằng **key trang 18** của chính file PDF đó. Với mỗi câu sai, trả lời một câu: bạn chọn vì **ý chính** hay vì **một từ trùng**?
 
 Ghi vào `so-on/loi-doc.md` theo bảng:
 
-| Đoạn | Heading đúng | Bạn chọn | Chọn vì ý chính hay vì từ trùng |
+| Câu | Heading đúng | Bạn chọn | Chọn vì ý chính hay vì từ trùng |
 |---|---|---|---|
 | … | … | … | … |
 
@@ -163,7 +190,7 @@ Ghi vào `so-on/loi-doc.md` theo bảng:
 
 - Ba vị trí câu chủ đề (ghi chú)
 - Câu tóm tắt cho mỗi đoạn
-- Số heading / số đoạn
+- Số heading / số câu đã chọn
 - Lý do loại các heading thừa
 - Bảng lỗi
 
@@ -173,8 +200,10 @@ Ghi vào `so-on/loi-doc.md` theo bảng:
 - Phân biệt được "ý chính" và "chi tiết"
 - Giải thích được vì sao heading thừa bị loại
 - Ghi trung thực câu nào chọn vì từ trùng
+- Chấm bằng key của chính task chính thức, không tự đặt đáp án
 
 ---
+
 
 ## Phiên 33.3 — Matching information
 
@@ -192,7 +221,26 @@ Ghi vào `so-on/loi-doc.md` theo bảng:
 
 ### Bước 2 — Quét có chiến lược (20 phút)
 
-Chọn sample task `Matching Information` trên S18. Bấm giờ 20 phút.
+**S18 không có task Matching Information.** Dùng lại **bài đọc chính thức** của phiên 33.2 — *The Physics of Traffic Behavior*, các đoạn `A–E` ở **trang 16–17** của S4 — và làm **5 câu hỏi dưới đây** do chương trình soạn, nhãn `mô phỏng`.
+
+> **Passage ID: `S4-RC1`** — đúng ID đã ghi ở 33.2. Đây **không** phải bài mới.
+
+> **Cùng passage, khác dạng câu hỏi.** Đây **không** phải một bài đọc mới — tính là **một** input. Ghi đúng như vậy vào sổ đề.
+
+**Câu hỏi — gắn với các đoạn A–E, nhãn `mô phỏng`:**
+
+```
+Which section mentions:
+1. a comparison between traffic and the movement of a gas?
+2. an explanation that already existed in engineering literature?
+3. the idea of controlling each vehicle from a central point?
+4. a reason why the faster traffic slows down first?
+5. congestion that appears without any outside cause?
+
+NB You may use any letter more than once.
+```
+
+**Ghi rõ:** câu hỏi do chương trình soạn, **không** phải đề IELTS hiệu chuẩn. Nhưng **mọi câu đều có đáp án và dẫn chứng** trong `dap-an/module-33.md` — mở sau khi làm xong. Không có câu nào phải đoán ý người soạn.
 
 Quy trình cho mỗi câu:
 
@@ -209,13 +257,15 @@ Quy trình cho mỗi câu:
 Với câu không tìm được, làm đúng hai việc:
 
 1. Ghi lại từ bạn đã quét (để biết mình tìm sai hướng ở đâu)
-2. Để trống hoặc đánh dấu `?`, **không** chọn đại
+2. **Chọn chữ cái khả dĩ nhất** và ghi mức tin cậy `đoán` bên cạnh — bỏ trống là mất chắc một điểm
 
-Sau khi hết giờ, được phép quay lại tìm. Nhưng ghi rõ câu nào tìm được **sau khi hết giờ** — đó là dữ liệu về tốc độ, không phải về hiểu bài.
+Sau khi hết giờ, được phép quay lại tìm. Nhưng ghi rõ câu nào tìm được **sau khi hết giờ** — đó là dữ liệu về tốc độ, không phải về hiểu bài. Câu đúng nhờ đoán vẫn tính đúng, không trừ điểm.
 
 ### Bước 4 — Chấm và ghi nhận (10 phút)
 
-Chấm bằng answer key. Ghi vào `so-on/loi-doc.md`:
+Chấm bằng `dap-an/module-33.md`. Mỗi câu trong key có **chữ cái đoạn + dẫn chứng ngắn**; nếu đáp án của bạn khác chữ cái nhưng dẫn chứng của bạn đúng cùng một câu trong bài, ghi rõ và đối chiếu — key có thể có nhiều hơn một đoạn hợp lệ khi thông tin nằm ở hai chỗ.
+
+Ghi vào `so-on/loi-doc.md`:
 
 - Số câu đúng / tổng
 - Số câu tìm được sau khi hết giờ
@@ -231,11 +281,13 @@ Chấm bằng answer key. Ghi vào `so-on/loi-doc.md`:
 ### Tiêu chí nhận xét
 
 - Mỗi đáp án có số dòng
-- Có ghi rõ câu nào để trống thay vì đoán
+- Có ghi rõ câu nào chỉ là đoán (mức tin cậy), không tự trừ điểm câu đúng vì đã đoán
 - Phân biệt được "tìm chậm" với "không hiểu bài"
 - Đọc đúng ghi chú `NB` nếu đề có
+- Ghi đúng đây là **cùng passage** với 33.2, không phải bài mới
 
 ---
+
 
 ## Phiên 33.4 — Đối chiếu dẫn chứng thay vì đoán từ khóa
 
@@ -253,13 +305,20 @@ Kết luận cần tự rút ra: từ khóa trùng không bảo đảm đáp án
 
 ### Bước 2 — Làm bài theo quy tắc dẫn chứng bắt buộc (25 phút)
 
-Chọn một sample task Reading **chưa làm** trên S18. Có thể là dạng bất kỳ.
+**Input của bước này là một đoạn đọc bạn đã gặp** — đúng mục đích của phiên: luyện **cách đối chiếu dẫn chứng**, không phải luyện đề mới.
 
-Luật của phiên này, không thương lượng:
+- **Nhánh 1 — dùng lại bài đã đọc:** đoạn `A–E` của *The Physics of Traffic Behavior* (S4, trang 16–17), **passage ID `S4-RC1`** — cùng ID với 33.2 và 33.3. Ghi rõ: **cùng passage, khác dạng câu hỏi**, không phải đề mới.
+- **Nhánh 2 — R6:** **R6 — Matching Features**, passage **RC4 — development of rockets** (S18), **ID riêng `RC4`**; task này có **4 câu** và key chính thức. Vì là passage khác, nó **là** một input mới — nhưng chỉ 4 câu, không phải full Reading.
 
-- Mỗi câu trả lời phải có **số dòng** hoặc **trích 3–5 từ**
-- Không có dẫn chứng thì **không được ghi đáp án** — ghi `?`
+**Không bấm 60 phút ở bước này.** Bước 2 chỉ có **25 phút**, và đây là **drill 25 phút** — làm 4–6 câu trong 25 phút, không phải một bài đọc 60 phút. Muốn làm full 60 phút 3 bài thì đó là **33.5**, phiên riêng.
+
+Luật của **drill này** (chế độ luyện dẫn chứng), không thương lượng **trong 25 phút luyện**:
+
+- Mỗi câu trả lời phải có **số dòng** hoặc **trích 3–5 từ**; với NG, ghi **mệnh đề chưa được xác lập** + **phạm vi đã kiểm**
+- Không có dẫn chứng thì chưa ghi đáp án — đánh dấu `?`
 - Không mở answer key trong 25 phút
+
+Đây là **cách luyện trong 25 phút**, không phải cách làm mock. Khi làm mock thật (33.5, 33.6), cứ chọn phương án tốt nhất, ghi mức tin cậy, và chấm bình thường.
 
 ### Bước 3 — Kiểm chứng dẫn chứng (15 phút)
 
@@ -319,16 +378,23 @@ Tự điều chỉnh theo kinh nghiệm của bạn ở bốn phiên trước. G
 
 ### Bước 2 — Làm bài liền 60 phút (60 phút)
 
-Chọn một bộ đề Reading **đủ 3 bài, 40 câu, chưa làm**. Đây là điều kiện quan trọng: nếu chỉ có một sample task, **không** gọi đây là bài quản lý thời gian — ghi rõ là bài luyện một phần.
+Dùng **một bộ đề Reading đủ 3 bài, 40 câu, chưa làm**. Ứng viên đã xác định trong `so-danh-gia/KE-HOACH-TAI-NGUYEN.md`, mục *"Nguồn cho 33.5"*:
 
-Trong 60 phút:
+1. **S18 — IELTS practice experience, Academic Reading** (`assessmentRunId=131013388`). Trang chính thức công bố **3 text / 40 câu**. Đây là lựa chọn đầu.
+2. **IELTS Ready** nếu đã đăng nhập — nhưng để dành cho 36.1/36.6.
+
+**Điều kiện quan trọng:** nếu chỉ có một sample task, **không** gọi đây là bài quản lý thời gian — ghi rõ là bài luyện một phần.
+
+> **Không thay bằng R6 Matching Features.** Key chính thức của R6 chỉ có **bốn câu (7–10)** — đã mở PDF xác nhận. Bốn câu không phải 40 câu; một task không phải ba bài.
+
+Trong 60 phút (**đánh giá** = làm trong thời gian đã công bố, không trợ giúp ngoài, **được tự xem lại và tự sửa trong giờ**):
 
 - Bấm giờ
 - Không tra từ điển
 - Không mở đáp án
 - Ghi giờ bắt đầu và kết thúc từng bài (nếu kịp)
 
-Nếu hết 60 phút mà chưa xong: **dừng**, ghi số câu còn trống. Đó là dữ liệu thật, đừng làm tiếp cho đẹp.
+Nếu hết 60 phút mà chưa xong: **dừng**, ghi số câu còn trống. Đó là dữ liệu thật, đừng làm tiếp cho đẹp. Cấm duy nhất một việc: **sửa bài sau khi hết giờ để thay điểm gốc**.
 
 ### Bước 3 — Chấm và đối chiếu kế hoạch (15 phút)
 
@@ -341,7 +407,7 @@ Chấm. Rồi trả lời bốn câu:
 
 ### Bước 4 — Ghi vào sổ (5 phút)
 
-Ghi vào `so-on/de-luyen.md`: tên bộ đề, ngày, số câu đúng / 40, thời gian thực tế, và nhãn `đánh giá` (vì làm một lần, không trợ giúp).
+Ghi vào **sổ đề chung** `so-on/de-luyen.md`: tên bộ đề, passage ID, ngày, số câu đúng / 40, thời gian thực tế, trạng thái `đã đánh giá` (vì làm một lần, không trợ giúp). Bốn trạng thái **một chiều**: `dự trữ/chưa lộ → đã nhìn → đã luyện → đã đánh giá`; đã lộ thì **không** quay lại "chưa gặp". Trùng nhận diện theo **bài đọc**, không theo dạng câu hỏi: bài T/F/NG và bài điền từ trên cùng một passage là **một** input.
 
 Nếu đủ 40 câu và muốn ước lượng band: ghi "ước lượng theo bảng trung bình S19" và ghi chú rằng con số có thể lệch theo đề. Không ghi như điểm thật.
 
@@ -384,29 +450,33 @@ Không nhìn sổ, trả lời:
 
 Chọn một sample task Reading **chưa làm**. Ưu tiên dạng bạn yếu nhất theo `so-on/loi-doc.md`.
 
-Luật:
+Điều kiện làm bài:
 
 - Bấm giờ
-- Mỗi câu có số dòng dẫn chứng hoặc `?`
+- Ghi số dòng dẫn chứng cho câu chắc; với câu không chắc, **cứ chọn phương án tốt nhất** và ghi mức tin cậy `đoán` ở cột riêng
 - Không mở đáp án trong lúc làm
+
+Đây là **mock**, không phải drill dẫn chứng: không bắt bỏ trống khi thiếu câu trích, và **không trừ điểm câu đúng vì đã đoán**. Cột mức tin cậy để phân tích sau, không phải để trừ điểm.
 
 ### Bước 3 — Chấm và tự đánh giá (10 phút)
 
-Chấm. Ghi vào `so-danh-gia/module-33.md`:
+Chấm. Giữ **ba bản tách biệt**: `bản lượt đầu (trong giờ)` · `lượt làm thêm (nếu có)` · `bản sau key/đã chữa`. Điểm và số câu đúng lấy từ **bản lượt đầu**; bản chữa vẫn lưu, **không** dùng thay điểm. Chấm nhầm thì bổ sung **đính chính có lý do**, không âm thầm sửa lịch sử.
+
+Ghi vào `so-danh-gia/module-33.md`:
 
 | Tiêu chí | Đạt / Chưa đạt | Bằng chứng |
 |---|---|---|
 | Phân biệt T/F/NG | | |
 | Làm được Matching headings | | |
 | Làm được Matching information | | |
-| Có dẫn chứng cho mọi câu | | |
+| Có dẫn chứng cho câu chắc; câu đoán ghi mức tin cậy | | |
 | Chia được thời gian 3 bài | | |
 | Ghi trung thực câu đoán | | |
 
 Thêm ba dòng bắt buộc:
 
 - `Số câu đúng / tổng:` ...
-- `Số câu chọn mà không có dẫn chứng:` ...
+- `Số câu chọn chỉ vì đoán (mức tin cậy thấp):` ...
 - `Phần chưa đánh giá:` (ví dụ: quản lý thời gian 3 bài nếu chưa có bộ đề đủ)
 
 ### Bước 4 — Chọn việc ôn tiếp (5 phút)
@@ -423,15 +493,15 @@ Dựa vào bảng lỗi trong `so-on/loi-doc.md`, chọn **một** dạng để 
 ### Tiêu chí nhận xét
 
 - Bài mới thực sự chưa làm
-- Mọi câu có dẫn chứng hoặc `?`
-- Số câu "không có dẫn chứng" được ghi, dù xấu
+- Mọi câu chắc có dẫn chứng; câu đoán ghi mức tin cậy (không bắt bỏ trống)
+- Số câu đoán được ghi trung thực, dù xấu
 - Không có band nào ghi như điểm chính thức
 
 ### Điều kiện qua mô-đun 33
 
 - Ít nhất 5 bài đọc mới qua các phiên
-- Bài cuối có dẫn chứng cho mọi câu
-- `so-on/loi-doc.md` có ít nhất 3 loại lỗi được gọi tên
+- Bài cuối có dẫn chứng cho câu chắc; câu không chắc ghi mức tin cậy thay vì bỏ trống
+- `so-on/loi-doc.md` ghi **tất cả** loại lỗi đã quan sát được, có thể là 0 hoặc 1 loại — không bắt đủ 3 loại mới qua mô-đun
 - Có kế hoạch thời gian bằng văn bản (dù chưa có bộ đề đủ 3 bài)
 
 ---
@@ -441,12 +511,18 @@ Dựa vào bảng lỗi trong `so-on/loi-doc.md`, chọn **một** dạng để 
 ### Giới hạn đánh giá — phải nêu mỗi phiên
 
 - **Điểm AI là ước lượng.** Số câu đúng là dữ kiện; nhận xét về "khả năng đọc" là suy luận. Không gọi là band.
-- **Mỗi nhận xét phải có phần không đánh giá được.** Ví dụ: không đánh giá được tốc độ đọc thật vì bài sample ngắn, hoặc không đánh giá được vì mới có một dạng bài.
+- **Ghi phần không đánh giá được khi thật sự có.** Ví dụ: không đánh giá được tốc độ đọc thật vì bài sample ngắn, hoặc không đánh giá được vì mới có một dạng bài.
 - **Không hứa band.** Không nói "đọc xong mô-đun này bạn được 6.5 Reading".
 - **Số câu đúng không phải hằng số.** S19 ghi rõ số câu cần thiết thay đổi theo từng đề. Không dùng bảng quy đổi cố định.
 - **Sample task khác full test.** Một sample task không phải 40 câu, không phải 3 bài. Không quy đổi band từ một task.
-- **Bài luyện khác bài đánh giá.** Đọc lại, tra từ, mở đáp án giữa bài → bài đó là luyện, không dùng làm bằng chứng.
+- **Bài luyện khác bài đánh giá.** Bốn mức, đừng gộp:
+  - **Bài đánh giá:** làm một lần, đúng giờ, **không trợ giúp bên ngoài**. **Được tự xem lại và tự sửa trong thời gian quy định** — kể cả **quay lại đọc passage** để tìm hoặc kiểm chứng một câu, miễn còn giờ và không tra từ/mở key. Việc này **không** làm mất tư cách đánh giá.
+  - **Bài luyện:** tra từ điển, mở đáp án/key, hoặc nhận trợ giúp (người/AI) **trong lúc làm**.
+  - **Làm lại đề đã gặp ở phiên trước:** là **ôn/luyện trên đề đã lộ**, không phải bằng chứng trên đề chưa gặp. Ghi đúng trạng thái trong sổ đề, đừng gọi là đánh giá mới.
+  - **Bản chữa sau giờ:** lưu **riêng**, không thay bản đánh giá trong giờ và không thay điểm gốc.
 - **Đề đã xem đáp án không dùng lại.** Hết đề chưa gặp thì ghi thiếu dữ liệu.
+
+> **Đừng lẫn với Listening:** "nghe một lần" là luật riêng của bài đánh giá Listening (mô-đun 32). Reading **được** đọc lại passage trong cùng lượt làm bài — đọc lại văn bản để kiểm chứng là kỹ năng đọc đúng, không phải gian lận.
 - **Bài tự soạn là mô phỏng.** Nếu mentor tự viết bài đọc, ghi nhãn `mô phỏng`; độ khó không đã hiệu chuẩn.
 - **Không suy kỹ năng khác.** Điểm Reading không nói gì về Listening, Writing, Speaking.
 

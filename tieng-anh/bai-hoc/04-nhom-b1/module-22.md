@@ -106,11 +106,33 @@ Kẻ bảng sau ra giấy **trước khi nghe**. Không kẻ sau.
 | 2 | | | |
 | 3 | | | |
 
-### Bước 3 — Nghe lần một (10 phút)
+### Bước 3 — Chọn đúng đoạn, rồi nghe lần một (10 phút)
 
-Mở audio cuộc họp ngắn (S07, chọn đoạn hội thoại công việc có phân công việc). Nghe **một lần**, không dừng, không nhìn transcript.
+**Đừng chọn ngẫu nhiên một bài trong S07** rồi giả định nó có đúng 3 đầu việc. Kiểm **trước khi** cho người học nghe:
 
-Chỉ ghi được gì thì ghi. Không cần đủ. Đừng cố viết cả câu — viết từ khóa.
+| Kiểm | Đạt khi |
+|---|---|
+| Có **phân công việc** rõ | có câu dạng *"Can you…"*, *"I'll take…"*, *"X will own that"* |
+| Đếm được **3 đầu việc** | đúng 3, không phải 2 hay 5 — hoặc ghi lại số thật |
+| Có **ít nhất 1 mốc thời hạn** | *by Thursday*, *before the release*, *end of day* |
+
+Nếu đoạn không đạt cả ba: **đổi đoạn khác**. Ghi mã/tên đoạn đã chọn vào `so-on/nguon-da-dung.md`.
+
+**Nếu không tìm được đoạn phù hợp**, dùng đầu vào tự soạn dưới đây và ghi rõ nguồn là `mô phỏng`:
+
+```
+Mai: The release is Thursday. I need three things.
+     Nam, can you check the payment logs by Wednesday?
+Nam: Sure.
+Mai: Linh, the API docs are outdated. Can you update them before the release?
+Linh: I'll do it by Wednesday night.
+Mai: And someone needs to tell support about the downtime.
+Nam: I'll take that — I'll message them tomorrow morning.
+```
+
+Đoạn này có **đúng 3 đầu việc**, mỗi việc có người và mốc thời gian.
+
+Nghe **một lần**, không dừng, không nhìn transcript. Chỉ ghi được gì thì ghi. Đừng cố viết cả câu — viết từ khóa.
 
 ### Bước 4 — Nghe lần hai (10 phút)
 
@@ -134,24 +156,41 @@ Mở transcript (nếu có). Đối chiếu với bảng của bạn. Ghi vào `
 
 ### Phương án không có audio
 
-Nếu không phát được audio:
+Nếu không phát được audio gốc:
 
-1. Nhờ một người đọc to 6 câu phân công việc (tự soạn, có người và thời hạn), bạn ghi bảng.
-2. Hoặc dùng công cụ đọc văn bản trên máy đọc 6 câu đó.
-3. Ghi rõ: "Phiên 22.2 — không có audio, phần nghe chưa đánh giá."
+1. Nhờ một người đọc to 6 câu phân công việc (**tự soạn**, có người và thời hạn), bạn ghi bảng.
+2. Hoặc dùng công cụ TTS đọc 6 câu đó.
+3. Ghi đúng **ba trục** ở bảng dưới — **không** ghi gộp thành "phần nghe chưa đánh giá" nếu bạn thật sự đã nghe nội dung mới:
+   - Có thật sự nghe? **có** (người/TTS đọc)
+   - Nội dung có mới? **mới** (nếu bạn chưa biết 6 câu đó)
+   - Nguồn có chuẩn hoá? **mô phỏng / TTS** — không phải đề hiệu chuẩn
+
+Khi đó: **có bằng chứng nghe hiểu của bài mô phỏng**, **không** suy ra band IELTS. Ghi `Listening: nghe hiểu mô phỏng, không quy band`.
+
+Chỉ ghi `Listening: chưa đánh giá` khi bạn **không** nghe được gì (không có người đọc, TTS lỗi).
+
+**Ba trục tách rời** — ghi riêng, không gộp thành một kết luận:
+
+| Trục | Câu hỏi | Cách ghi |
+|---|---|---|
+| Có thật sự nghe? | Audio được phát, bạn nghe, chưa đọc transcript trước | nghe / không nghe |
+| Nội dung có mới? | Chưa gặp bài/đoạn/transcript đó | mới / đã quen |
+| Nguồn có chuẩn hoá? | Đề hiệu chuẩn / bài tự soạn / TTS | ghi nguồn thật |
+
+Người khác hoặc TTS đọc **nội dung bạn chưa biết** → có bằng chứng nghe hiểu của bài mô phỏng đó, **không** suy ra band IELTS. Nếu đã đọc script trước → chỉ còn là **diễn tập với nội dung quen**. Có file audio nhưng bạn không nghe được (máy lỗi, agent không xử lý được âm) → **không** được tự chấm âm hay tự cho điểm nghe.
 
 **Không** coi việc đọc transcript là đã nghe.
 
 ### Sản phẩm cần nộp
 
-- Bảng 3 dòng đã điền
+- Bảng 3 dòng đã điền (ghi vào `bai-lam/22.2/<ngày>-lan1.md`)
 - Ghi chú lỗi nghe trong `so-on/loi-nghe.md`
 
 ### Tiêu chí nhận xét
 
 - Ghi đúng ít nhất 2/3 đầu việc
 - Ghi đúng ít nhất 1 người phụ trách
-- Ghi được ít nhất 1 lỗi nghe và lý do
+- Ghi **mọi** chỗ nghe nhầm quan sát được, kèm lý do — **có thể là 0**
 - Nếu không có audio: ghi "chưa đánh giá", không tự cho điểm
 
 ---
@@ -170,8 +209,9 @@ Thời hạn trong họp tiếng Anh thường nói **gián tiếp**:
 
 | Cách nói | Nghĩa thật |
 |---|---|
-| by end of day (EOD) | trước khi hết ngày làm việc hôm nay |
-| by Thursday | trước thứ Năm |
+| by end of day (EOD) | **không muộn hơn** lúc hết ngày làm việc hôm nay |
+| by Thursday | **không muộn hơn** thứ Năm — nộp đúng thứ Năm vẫn đạt |
+| before Thursday | **trước** thứ Năm — muộn nhất là thứ Tư |
 | before the release | trước lần phát hành, không phải một ngày cố định |
 | sometime next week | tuần sau, chưa chốt ngày |
 | as soon as possible (ASAP) | không có hạn thật — **phải hỏi lại** |
@@ -179,6 +219,8 @@ Thời hạn trong họp tiếng Anh thường nói **gián tiếp**:
 | right after this call | ngay sau cuộc gọi |
 
 Nguyên tắc: gặp "ASAP", "sometime", "when you get a chance" thì **ghi vào bảng là "chưa rõ"** và hỏi lại. Đừng tự đặt hạn.
+
+**`by` khác `before`:** *by Thursday* cho phép nộp **trong** thứ Năm; *before Thursday* thì không. Khi ghi vào bảng, giữ đúng từ người nói dùng — đừng đổi *by* thành *before* khi tóm tắt.
 
 Cách hỏi lại lịch sự:
 
@@ -236,12 +278,12 @@ Một bản tóm tắt họp dùng được có 5 câu theo đúng thứ tự:
 ```
 1. Mục đích: We met to discuss ______.
 2. Đã quyết: We decided to ______.
-3. Chưa quyết: We did not decide on ______.
+3. Chưa quyết: We did not decide on ______. / Everything on the agenda was decided.
 4. Đầu việc: ______ will ______ by ______.
 5. Bước tiếp: We'll review this again on ______.
 ```
 
-Câu 3 là câu quan trọng nhất và hay bị bỏ. Người nghe cần biết cái gì **còn mở**, nếu không họ sẽ tưởng đã xong.
+Câu 3 là câu quan trọng nhất và hay bị bỏ. Người nghe cần biết cái gì **còn mở**, nếu không họ sẽ tưởng đã xong. Nhưng nếu cuộc họp **thật sự đã quyết hết**, đừng bịa ra một điểm chưa quyết cho đủ khung — nói rõ *"Everything on the agenda was decided"* là câu trả lời đúng.
 
 Cụm nối dùng được:
 
@@ -271,7 +313,7 @@ Nói 5 câu, chỉ nhìn 5 từ khóa. Ghi âm, thời lượng mục tiêu 60�
 ### Tiêu chí nhận xét
 
 - Đúng 5 câu, đúng thứ tự chức năng
-- Có câu nêu phần chưa quyết
+- Câu 3 nêu đúng thực tế: phần còn mở **nếu có**, hoặc nói rõ là đã quyết hết — không bịa điểm chưa quyết cho đủ khung
 - Đầu việc có người và hạn
 - Không lẫn ý kiến cá nhân vào
 
@@ -354,15 +396,41 @@ Không nhìn tài liệu, trả lời bằng lời:
 
 ### Phần 2 — Kiểm tra chuyển giao (25 phút)
 
-**Cuộc họp mới, chưa nghe:** một cuộc họp 2–3 phút về việc chuẩn bị bản phát hành, có 4 đầu việc được phân công, trong đó có 1 hạn mơ hồ và 1 người phụ trách bị nhắc bằng tên khó nghe.
+**Cuộc họp mới, chưa nghe.** Dùng **một trong hai** đầu vào sau — ghi rõ đã dùng cái nào:
+
+**(a) Nguồn thật:** một bài trong S07 có **đúng 4 đầu việc** phân công, trong đó **có ít nhất 1 mốc mơ hồ** (*soon*, *next week*, *when you can*). Kiểm trước khi nghe: đếm được 4 đầu việc, có 1 mốc mơ hồ, có 1 tên khó nghe. Không đạt thì đổi bài.
+
+**(b) Đầu vào tự soạn** (dùng khi không tìm được bài đạt yêu cầu) — ghi nguồn là `mô phỏng`:
+
+```
+Dung: OK, release is next Tuesday. Four things.
+      1. Bao, can you run the full regression by Monday?
+      2. Trang, the changelog needs updating — sometime this week is fine.
+      3. Someone should brief the support team. Khrys, can you do that?
+      4. And we need a rollback plan. Bao, you own that too, by Friday.
+```
+
+Đầu vào này có **đúng 4 đầu việc**, **1 mốc mơ hồ** (*sometime this week*), **1 tên khó** (*Khrys* — đọc như "Chris").
+
+**Quy tắc chấm:** dữ kiện **không** có trong đầu vào thì được ghi *"not stated"*. Không bịa deadline, không bịa người phụ trách.
 
 Làm theo thứ tự, mỗi bước xong mới sang bước sau:
 
-1. Nghe **một lần**, ghi bảng 4 dòng (việc / ai / khi nào / mức rõ).
-2. Nghe lại lần hai, bổ sung. **Chưa mở transcript.**
-3. Kiểm transcript, sửa bảng. Ghi 2 lỗi nghe.
+1. Nghe **một lần**, ghi bảng 4 dòng (việc / ai / khi nào / mức rõ). **Đây là bản lượt đầu (trong giờ).**
+2. Nghe lại lần hai, bổ sung — ghi thành **lượt nghe thêm**, đánh dấu phần thêm bằng mực khác. **Chưa mở transcript.**
+3. Kiểm transcript, sửa bảng → đây là **bản sau key/đã chữa**, lưu riêng, không xoá bản 1 và 2. Ghi **mọi** chỗ nghe nhầm quan sát được kèm lý do — **có thể là 0**.
 4. Nói bản tóm tắt 5 câu, ghi âm.
 5. Viết 1 câu hỏi lại cho đầu việc có hạn mơ hồ.
+
+**Ba bản bằng chứng, không gộp:**
+
+| Bản | Là gì | Dùng để |
+|---|---|---|
+| Bản lượt đầu (trong giờ) | bảng ghi sau lần nghe thứ nhất, chưa bổ sung | **chấm điểm đánh giá** |
+| Lượt nghe/làm thêm (nếu có) | bảng bổ sung ở lần nghe thứ hai | xem tiến bộ trong giờ |
+| Bản sau key/đã chữa | bảng sửa theo transcript | bằng chứng học, **không** thay điểm |
+
+Điểm đánh giá lấy từ **bản 1**. Nếu sau đó phát hiện chấm nhầm: bổ sung một dòng **đính chính có lý do** (ngày, chỗ sai, căn cứ) — không âm thầm sửa lịch sử.
 
 Không có audio: nhờ người đọc 8 câu phân công việc, làm bước 1, 3, 4, 5; ghi rõ "phần nghe chưa đánh giá".
 
@@ -377,13 +445,13 @@ Ghi vào `so-danh-gia/module-22.md`:
 | Ghi đúng người phụ trách | | |
 | Ghi đúng thời hạn, không tự đặt hạn | | |
 | Tóm tắt 5 câu đúng thứ tự | | |
-| Có câu nêu phần chưa quyết | | |
+| Câu 3 nêu đúng thực tế (phần còn mở nếu có, hoặc đã quyết hết) | | |
 | Hỏi lại khi chưa rõ | | |
 
 ### Sản phẩm cần nộp
 
 - Bảng 4 đầu việc đã điền từ cuộc họp mới
-- Ghi chú 2 lỗi nghe
+- Ghi chú **mọi** chỗ nghe nhầm quan sát được (có thể là 0), mỗi chỗ kèm lý do
 - Bản ghi âm tóm tắt 5 câu
 - Câu hỏi lại cho đầu việc có hạn mơ hồ
 - Bảng tự đánh giá đã điền
@@ -392,14 +460,14 @@ Ghi vào `so-danh-gia/module-22.md`:
 
 - Ghi đúng 4 đầu việc, có người và thời hạn
 - Không tự đặt hạn cho chỗ mơ hồ
-- Tóm tắt 5 câu đúng thứ tự, có phần chưa quyết
+- Tóm tắt 5 câu đúng thứ tự, câu 3 nêu đúng thực tế (phần còn mở nếu có, hoặc đã quyết hết)
 - Nếu không có audio: ghi "chưa đánh giá", không lấp bằng điểm viết
 
 ### Điều kiện qua mô-đun 22
 
 - Nghe cuộc họp mới và ghi đúng 4 đầu việc, có người và thời hạn
-- Tóm tắt 5 câu đúng thứ tự, có câu nêu phần chưa quyết
-- Hỏi lại được ít nhất 1 chỗ mơ hồ
+- Tóm tắt 5 câu đúng thứ tự, câu 3 nêu đúng thực tế
+- Hỏi lại được **mọi** chỗ mơ hồ quan sát được — có thể là 0 nếu cuộc họp đã rõ; khi đó ghi *"không có chỗ nào cần hỏi lại"*
 - Nếu không có audio: **không** đánh dấu đạt tiêu chí nghe. Ghi "chưa đánh giá" và bố trí phiên đánh giá lại có audio.
 
 Không dùng điểm viết bảng hay điểm tóm tắt để lấp phần nghe còn thiếu.

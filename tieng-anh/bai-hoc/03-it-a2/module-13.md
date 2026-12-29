@@ -44,7 +44,13 @@ Mỗi phiên 30–40 phút. Làm theo thứ tự.
 
 ### Bước 1 — Đọc bảng vai trò (10 phút)
 
-Đọc to 12 tên vai trò dưới đây. Chú ý trọng âm: *de**ve**loper*, *en**gi**neer*, *a**nal**yst*.
+Đọc to 12 tên vai trò dưới đây. Chú ý trọng âm: *de**ve**loper* (âm 2), *engi**neer*** (âm cuối), ***an**alyst* (âm đầu).
+
+> Ba từ này lệch nhau, nên đừng áp một mẹo chung. Tra Cambridge Dictionary khi cần.
+
+**Về *engineer*:** Cambridge ghi trọng âm **chính ở âm cuối** cho **cả UK và US** — UK `/ˌen.dʒɪˈnɪər/`, US `/ˌen.dʒəˈnɪr/`. Dấu `ˌ` ở âm đầu là trọng âm **phụ**, không phải trọng âm chính. Đừng đọc thành "EN-gi-neer".
+
+**Về biến thể:** một cách đọc được từ điển công nhận thì không sai. Nhưng đừng tự tạo "ngoại lệ" mà nguồn không ghi.
 
 | Tiếng Anh | Nghĩa tiếng Việt |
 |---|---|
@@ -76,7 +82,7 @@ Chú ý: chủ ngữ số ít nên động từ thêm **-s** (*writes*, *checks*
 
 Viết một câu tiếng Anh cho mỗi vai trò **chưa có** trong hai câu mẫu ở Bước 2. Mỗi câu nêu một việc chính người đó làm.
 
-Viết vào `bai-luyen/13-vai-tro.md`. Ghi theo dạng bảng: vai trò | câu tiếng Anh.
+Viết vào `bai-lam/13.1/<ngày>-lan1.md`. Ghi theo dạng bảng: vai trò | câu tiếng Anh.
 
 ### Sản phẩm cần nộp
 
@@ -118,7 +124,7 @@ My team works on the payment page.
 Chọn **một** trong hai:
 
 - **(a)** Dự án thật của bạn — chỉ nêu loại sản phẩm và phần bạn làm, không nêu tên khách hàng, mã nguồn hay dữ liệu thật
-- **(b)** Dự án mô phỏng: *một web app quản lý đơn hàng cho cửa hàng nhỏ; nhóm 5 người; đang làm phần đăng nhập và trang đơn hàng*
+- **(b)** Dự án mô phỏng: *một web app quản lý đơn hàng cho cửa hàng nhỏ; nhóm 5 người; đang làm phần đăng nhập và trang đơn hàng; **sprint hiện tại kết thúc thứ Sáu 16/01***
 
 Ghi lựa chọn của bạn ra giấy trước khi viết.
 
@@ -132,7 +138,7 @@ Viết 5 câu theo thứ tự sau, mỗi câu một ý:
 4. Nhóm bạn đang làm phần nào
 5. Sprint hiện tại kết thúc khi nào
 
-Viết vào `bai-luyen/13-du-an.md`. Không tra từ điển ở bước này — viết bằng vốn từ đang có.
+Viết vào `bai-lam/13.2/<ngày>-lan1.md`. Không tra từ điển ở bước này — viết bằng vốn từ đang có.
 
 ### Sản phẩm cần nộp
 
@@ -142,7 +148,7 @@ Viết vào `bai-luyen/13-du-an.md`. Không tra từ điển ở bước này �
 
 - Đủ 5 câu, đúng thứ tự 5 ý
 - Dùng *is* cho câu 1, *can* cho câu 3, *work on* cho câu 4
-- Câu 5 nêu được một mốc thời gian
+- Câu 5 nêu được mốc kết thúc sprint. **Nếu bạn dùng dự án thật và không biết ngày đó**, ghi *"the sprint ends on a date I don't know yet"* — câu đó vẫn đạt, không bịa ngày
 - Không lộ thông tin nội bộ: không tên khách hàng, không đường dẫn nội bộ, không mã nguồn
 
 ### Biến thể kiểm tra chuyển giao
@@ -183,9 +189,11 @@ Vẽ sơ đồ nhóm bạn trên giấy: các ô là người hoặc vai trò, m
 
 Sau đó viết 5 câu tiếng Anh mô tả sơ đồ đó, mỗi câu một quan hệ.
 
-Dùng tình huống mô phỏng nếu không tiện kể nhóm thật: *một squad 6 người gồm 1 PM, 1 tech lead, 3 developer, 1 tester; bạn là backend developer, báo cáo cho tech lead*.
+Dùng tình huống mô phỏng nếu không tiện kể nhóm thật: *một squad 6 người gồm 1 PM, 1 tech lead, 3 developer, 1 tester; bạn là backend developer, báo cáo cho tech lead. Sprint hiện tại kết thúc **thứ Sáu 16/01**.*
 
-Viết vào `bai-luyen/13-nhom.md`, kèm ảnh chụp hoặc mô tả sơ đồ bằng chữ.
+> **Nếu bạn dùng nhóm thật và không biết ngày kết thúc sprint:** được ghi *"the sprint ends on a date I don't know yet"* hoặc *"we haven't fixed the sprint end date"*. **Không** bịa một ngày. Bài này chấm **cấu trúc câu**, không chấm việc bạn có nhớ lịch công ty.
+
+Viết vào `bai-lam/13.3/<ngày>-lan1.md`, kèm ảnh chụp hoặc mô tả sơ đồ bằng chữ.
 
 ### Sản phẩm cần nộp
 
@@ -220,7 +228,7 @@ Một đoạn giới thiệu vai trò đủ ý thường có 6 phần:
 
 ### Bước 2 — Viết 6 câu (15 phút)
 
-Viết 6 câu, mỗi câu ứng với một ý ở Bước 1. Viết vào `bai-luyen/13-gioi-thieu.md`.
+Viết 6 câu, mỗi câu ứng với một ý ở Bước 1. Viết vào `bai-lam/13.4/<ngày>-lan1.md`.
 
 Không chép lại câu mẫu ở các phiên trước — viết câu của bạn.
 
@@ -270,7 +278,7 @@ Nghĩ tới một đồng nghiệp thật hoặc giả định. Viết 5 câu h�
 
 Mỗi câu hỏi phải hỏi về **một** thông tin. Không ghép hai câu hỏi vào một câu.
 
-Viết vào `bai-luyen/13-hoi-vai-tro.md`.
+Viết vào `bai-lam/13.5/<ngày>-lan1.md`.
 
 ### Bước 3 — Tự trả lời (10 phút)
 

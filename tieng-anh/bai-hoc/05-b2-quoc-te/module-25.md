@@ -14,7 +14,7 @@ Sau 6 phiên, bạn có thể:
 4. Ghi chú khi nghe theo một hệ thống cố định, đọc lại sau một ngày vẫn hiểu
 5. Nêu được câu hỏi còn lại sau khi nghe — tức là biết chính xác mình chưa hiểu chỗ nào
 
-**Điều kiện qua mô-đun:** nghe một bài **mới** (chưa luyện) và tóm tắt đúng 3/4 ý chính, không đọc transcript trước khi nghe.
+**Điều kiện qua mô-đun:** nghe một bài **mới** (chưa luyện) và tóm tắt đúng **3/3** ý chính (phiên 25.6 giao 3 ý), không đọc transcript trước khi nghe.
 
 **Trọng tâm của mô-đun này là nghe.** Đọc transcript không phải bằng chứng nghe. Nếu không phát được audio, ghi rõ phần nghe **chưa đánh giá**, không tự cho điểm.
 
@@ -92,23 +92,25 @@ The speaker ends by ...
 
 Mở transcript. Đối chiếu 3 câu bạn viết với nội dung thật.
 
-Ghi vào `so-on/loi-nghe.md` đúng **một** dòng theo mẫu:
+Ghi vào `so-on/loi-nghe.md` **mọi** chỗ nghe nhầm quan sát được — **có thể là 0**. Mỗi chỗ một dòng theo mẫu:
 
 ```
 25.1 | bài: <tên bài> | nghe đúng: ... | nghe sai: ... | nguyên nhân: (âm / tốc độ / từ mới / mất tập trung)
 ```
 
+Nếu không phát hiện chỗ nào, ghi một dòng *"không phát hiện chỗ nghe nhầm trong phạm vi đã kiểm"* — đó là kết quả hợp lệ, không phải thiếu bài.
+
 ### Sản phẩm cần nộp
 
 - Danh sách cụm chuyển ý nghe được (dạng vạch + từ khóa)
 - 3 câu tóm tắt ý chính
-- 1 dòng ghi lỗi nghe
+- Ghi **mọi** chỗ nghe nhầm quan sát được, mỗi chỗ kèm nguyên nhân — **có thể là 0** (khi đó ghi *"không phát hiện chỗ nghe nhầm trong phạm vi đã kiểm"*)
 
 ### Tiêu chí nhận xét
 
 - Bắt được ít nhất 2 cụm chuyển ý
 - 3 câu tóm tắt đúng hướng nội dung, không cần đúng từng từ
-- Ghi lỗi có **nguyên nhân**, không chỉ ghi "nghe không được"
+- Mỗi chỗ nghe nhầm ghi được đều có **nguyên nhân**, không chỉ "nghe không được"; không có chỗ nào cũng là kết quả hợp lệ
 
 ### Nếu không phát được audio
 
@@ -158,7 +160,7 @@ The person interviewed explains that ...
 - Dự đoán ban đầu (1 câu)
 - 4 cặp ý–chi tiết
 - 1 câu hoàn chỉnh
-- Dòng ghi lỗi nghe
+- Ghi **mọi** chỗ nghe nhầm quan sát được kèm nguyên nhân — có thể là 0
 
 ### Tiêu chí nhận xét
 
@@ -218,15 +220,22 @@ Mở transcript, kiểm việc gán ý cho từng người. Đây là chỗ dễ
 
 ### Sản phẩm cần nộp
 
-- Bảng 3 cột có ý chính mỗi người
+- Bảng có **số cột = số người nói thật** trong bài (2 hoặc 3), mỗi cột một ý chính
 - 1 câu nêu quan hệ giữa các ý
-- Dòng ghi lỗi nghe
+- Ghi **mọi** lỗi gán nhầm người quan sát được — có thể là 0
 
 ### Tiêu chí nhận xét
 
-- Gán đúng người cho ít nhất 2/3 ý
+Chấm theo **số người thật** của bài, không theo một con số cố định:
+
+| Bài có | Số cột | Ngưỡng gán đúng |
+|---|---:|---|
+| 2 người | 2 | ít nhất **2/2** ý |
+| 3 người | 3 | ít nhất **2/3** ý |
+
 - Câu quan hệ ý đúng hướng, không cần đúng từng từ
-- Ghi được ít nhất một lỗi gán nhầm người (nếu có)
+- Nếu bài có **nhiều hơn 3 người**: ghi rõ số người, dùng bấy nhiêu cột, và ngưỡng là **ít nhất 2/3 số ý** — không ép về 3 cột
+- Ghi **mọi** lỗi gán nhầm người quan sát được — có thể là 0
 
 ---
 
@@ -286,7 +295,7 @@ Nếu không đủ: ghi rõ thiếu phần nào (ý chính? số liệu? tên?).
 
 - Trang ghi chú có cấu trúc, không phải đoạn văn liền
 - Mỗi ý chính có ít nhất một chi tiết
-- Có ít nhất 1 chỗ đánh dấu `?` — nghĩa là bạn biết mình chưa hiểu chỗ nào
+- Đánh dấu `?` ở **mọi** chỗ chưa hiểu — **có thể là 0** nếu bài dễ với bạn. Ghi *"không có chỗ nào cần đánh dấu"*; đây là kết quả hợp lệ, không phải thiếu cố gắng
 
 ### Nếu không phát được audio
 
@@ -383,11 +392,21 @@ Mỗi lượt chỉ làm một việc: viết xong 3 ý chính rồi mới sang 
 
 Mở transcript. Kiểm từng ý.
 
+Giữ **ba bản tách biệt**, không gộp:
+
+| Bản | Là gì | Dùng để |
+|---|---|---|
+| Bản lượt đầu (trong giờ) | 3 ý + chi tiết viết ngay sau lần nghe một lượt, chưa sửa | **chấm điểm đánh giá** |
+| Lượt nghe/làm thêm (nếu có) | bản ghi lại sau lần nghe thêm | xem tiến bộ trong giờ |
+| Bản sau key/đã chữa | bản sửa theo transcript | bằng chứng học, **không** thay điểm |
+
+Điểm đánh giá lấy từ **bản lượt đầu**. Bản chữa vẫn lưu, không xoá. Nếu sau đó phát hiện chấm nhầm: bổ sung **đính chính có lý do** (ngày, chỗ sai, căn cứ), không âm thầm sửa lịch sử.
+
 Ghi vào `so-danh-gia/module-25.md`:
 
 | Tiêu chí | Đạt / Chưa đạt | Bằng chứng |
 |---|---|---|
-| Tóm tắt đúng 3/4 ý chính | | |
+| Tóm tắt đúng **3/3** ý chính (đề giao 3 ý) | | |
 | Ghi được chi tiết cho mỗi ý | | |
 | Phân biệt người nói khi có nhiều người | | (ghi "chưa đánh giá" nếu bài không có) |
 | Ghi chú đọc lại được sau 1 ngày | | |
@@ -402,14 +421,14 @@ Ghi vào `so-danh-gia/module-25.md`:
 
 ### Tiêu chí nhận xét
 
-- Tóm tắt đúng 3/4 ý chính khi chỉ nghe một lần
+- Tóm tắt đúng **3/3** ý chính khi chỉ nghe một lần (đề giao 3 ý, không phải 4)
 - Mỗi ý có chi tiết khớp với bài
 - Câu hỏi cụ thể, không phải "I don't understand"
 - Không mở transcript trước khi ghi xong
 
 ### Điều kiện qua mô-đun 25
 
-- Nghe bài **mới** và tóm tắt đúng 3/4 ý chính
+- Nghe bài **mới** và tóm tắt đúng **3/3** ý chính
 - Có ít nhất một chi tiết đúng cho mỗi ý
 - Có 2 câu hỏi cụ thể
 

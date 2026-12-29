@@ -55,15 +55,21 @@ Hiện tại tiếp diễn dùng khi việc **đang xảy ra ngay lúc nói**.
 - Phủ định: thêm **not** sau be → I'm not working.
 - Câu hỏi: đưa be lên trước → Are you working?
 
-Ba quy tắc thêm **-ing**:
+Ba mẫu thêm **-ing** — áp cho **bộ từ của bài này**, không phải công thức cho mọi từ tiếng Anh:
 
-| Quy tắc | Ví dụ |
-|---|---|
-| Đa số: thêm ing | work → working, test → testing |
-| Bỏ **e** cuối | write → writing, make → making |
-| Gấp đôi phụ âm cuối | run → running, stop → stopping, sit → sitting |
+| Mẫu | Ví dụ | Phạm vi |
+|---|---|---|
+| Đa số: thêm **-ing** | work → working, test → testing, review → reviewing | Áp rộng |
+| Bỏ **e** cuối | write → writing, make → making, update → updating | Chỉ khi **e** là âm câm cuối |
+| Gấp đôi phụ âm cuối | run → running, stop → stopping, plan → planning | Chỉ khi từ có **một âm tiết** (hoặc trọng âm ở âm cuối) và tận cùng là **1 nguyên âm + 1 phụ âm** |
 
-Lưu ý: **deploy → deploying** — không gấp đôi phụ âm, vì từ tận cùng bằng **-oy** (nguyên âm + y), không phải mẫu phụ âm + nguyên âm + phụ âm.
+**Ba từ hay bị xử lý sai:**
+
+- **deploy → deploying** — không gấp đôi. Tận cùng là *-oy*: một nguyên âm + *y*, không phải mẫu phụ âm-nguyên âm-phụ âm.
+- **open → opening** — không gấp đôi. Trọng âm ở âm **đầu** (/ˈəʊ.pən/), nên phụ âm cuối không gấp đôi. (So sánh: *begin → beginning* — trọng âm âm cuối, có gấp đôi.)
+- **play → playing** — không gấp đôi, vì tận cùng là nguyên âm + *y*.
+
+Gặp từ ngoài bộ này: **tra từ điển** thay vì đoán theo mẫu.
 
 ### Bước 2 — Mẫu câu trong công việc (12 phút)
 
@@ -217,7 +223,26 @@ Viết 6 câu: **3 câu can** (việc bạn làm được) và **3 câu can't** 
 
 Viết 3 câu hỏi `Can you ...?` để hỏi đồng nghiệp về công cụ hoặc quy trình, rồi tự trả lời ngắn `Yes, I can.` hoặc `No, I can't.`
 
-> **Cần audio:** Phiên này cần nghe để phân biệt **can** và **can't**. Khi nói nhanh, *can* đọc rất nhẹ, còn *can't* có âm cuối rõ. Nếu chưa có audio, ghi phần này **chưa đánh giá** và nhờ mentor đọc 6 cặp câu để bạn phân biệt.
+> **Cần audio:** Phiên này cần nghe để phân biệt **can** và **can't**. Nếu chưa có audio, ghi phần này **chưa đánh giá** và nhờ mentor đọc 6 cặp câu để bạn phân biệt.
+
+**Ba dấu hiệu, dùng cùng nhau — đừng chỉ nghe âm /t/:**
+
+| Dấu hiệu | *can* | *can't* |
+|---|---|---|
+| Độ mạnh của từ | **yếu**, gần như dính vào động từ sau ("I c'n do it") | **mạnh**, có trọng âm riêng |
+| Nguyên âm | /ə/ hoặc /æ/ rất ngắn, không nhấn | /ɑː/ (UK) hoặc /æ/ (US), **nhấn rõ** |
+| Âm cuối | **/n/** — *can* không có /t/ nên **không có gì để mất** | **/nt/**; /t/ có thể nghe rõ, **nhưng cũng có thể bị nuốt** trong lời nói nhanh (giọng Mỹ: "I can' do it") |
+
+Vì vậy **không thể lấy việc nghe thấy /t/ làm phép thử duy nhất**. Trong câu phủ định nói nhanh, /t/ có thể bị nuốt; khi đó phải dựa vào **trọng âm và ngữ cảnh**. Và đừng đi tìm /t/ trong *can* — từ đó kết thúc bằng /n/.
+
+Ví dụ cùng một câu, hai nghĩa:
+
+```
+I can do it.     → làm được (can yếu, không nhấn)
+I can't do it.   → không làm được (can't mạnh, nhấn)
+```
+
+Nghe không chắc thì **hỏi lại** — đây là kỹ năng đúng, không phải điểm yếu: *Sorry, can you or can't you?*
 
 ### Sản phẩm cần nộp
 
@@ -394,6 +419,20 @@ Ghi vào `so-danh-gia/module-07.md`:
 | Dùng have to / don't have to đúng nghĩa | | |
 | Nhờ hỗ trợ rõ ràng, lịch sự | | |
 | Nghe phân biệt can / can't | | (ghi "chưa đánh giá" nếu không có audio) |
+
+### Sản phẩm cần nộp
+
+- Bản ghi âm hội thoại **5 lượt** ở Phần 2
+- Bảng tự đánh giá ở Phần 3 đã điền, có bằng chứng từng dòng
+
+### Tiêu chí nhận xét
+
+- Hội thoại đủ **5 lượt người nói**, có câu tự tạo (không chép mẫu)
+- Dùng đúng **be + V-ing** cho việc đang làm
+- Phân biệt được hiện tại đơn (thói quen) và hiện tại tiếp diễn (đang xảy ra)
+- Dùng **can / can't** đúng cấu trúc; **have to / don't have to** đúng nghĩa
+- Câu nhờ hỗ trợ nêu rõ **việc gì**, không chỉ *help me*
+- Nếu không có audio: phần nghe can/can't ghi **chưa đánh giá**
 
 ### Điều kiện qua mô-đun 07
 

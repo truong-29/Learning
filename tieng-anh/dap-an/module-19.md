@@ -17,24 +17,40 @@
 | 7 | I ______ that error message many times since January. (saw / have seen) | **have seen** | "since January" = từ mốc đến nay |
 | 8 | The meeting ______ at nine and finished at ten. (started / has started) | **started** | Chuỗi sự kiện đã xong, có mốc giờ cụ thể |
 
-**Quy tắc gọn:**
+**Quy tắc gọn — nhưng không phải mẹo từ khóa:**
 
-- Có mốc thời gian **đã qua, xác định** (yesterday, in 2022, last sprint) → quá khứ đơn.
-- Có **for / since / ever / many times** hoặc **kết quả ở hiện tại** → hiện tại hoàn thành.
+- Mốc thời gian **đã đóng** (yesterday, in 2022, last sprint) → quá khứ đơn.
+- Giai đoạn **còn mở tới hiện tại** (since January, so far) **và** bạn đang nói kết quả/kinh nghiệm → hiện tại hoàn thành.
+- `for` **không** tự quyết định thì. *For three years* có thể đi với cả hai thì, tùy khoảng đó còn mở hay đã đóng.
+- `ever` **không** tự quyết định thì. Hỏi về giai đoạn đã kết thúc → *Did you ever…?*; hỏi kinh nghiệm đến nay → *Have you ever…?*
 
-## Phiên 19.2 · Bước 4 — Sửa 3 câu sai
+**Biến thể chấp nhận ở các câu có ngữ cảnh mở:**
+
+| Câu | Đáp án in đậm (mục tiêu) | Biến thể đúng | Điều kiện |
+|---|---|---|---|
+| 3 | **have worked** | **worked** | Nếu khoảng ba năm đó **đã đóng** (ví dụ: "I worked with Docker for about three years, then we switched to Podman"). Đề không nói còn làm hay không → cả hai chấp nhận nếu bạn nêu ngữ cảnh |
+| 5 | **Have … worked** | **Did … work** | Nếu hỏi về một giai đoạn đã kết thúc (công ty cũ). Ghi rõ ngữ cảnh |
+
+Câu 3 và 5 trong đề **thiếu ngữ cảnh** để chỉ có một đáp án. Khi chấm: nhận cả hai nếu người học nêu được ngữ cảnh. Ghi vào sổ là **"đề mở ngữ cảnh"**, không phải lỗi người học.
+
+## Phiên 19.2 · Bước 4 — Sửa câu (2 câu sai thật + 1 câu tùy ngữ cảnh)
 
 Đề bài — **nguyên văn 3 câu**:
 
-| # | Câu gốc (sai) | Câu sửa | Lý do |
+| # | Câu gốc | Kết luận | Câu sửa / cách xử lý |
 |---:|---|---|---|
-| 1 | I have joined this company in 2021. | I **joined** this company in 2021. | "in 2021" là mốc đã qua → quá khứ đơn, không dùng hiện tại hoàn thành |
-| 2 | Did you ever work with Terraform? | **Have** you ever **worked** with Terraform? | "ever" hỏi kinh nghiệm đến nay → hiện tại hoàn thành |
-| 3 | We are working on this feature since last Monday. | We **have been working** on this feature since last Monday. | "since last Monday" + còn tiếp diễn → hiện tại hoàn thành tiếp diễn |
+| 1 | I have joined this company in 2021. | **Sai** | I **joined** this company in 2021. — "in 2021" là mốc đã đóng, không dùng hiện tại hoàn thành |
+| 2 | We are working on this feature since last Monday. | **Sai** | We **have been working** on this feature since last Monday. *(hoặc: We **have worked** on this feature since last Monday.)* |
+| 3 | Did you ever work with Terraform? | **Tùy ngữ cảnh — không tự động sai** | Giữ nguyên nếu hỏi về giai đoạn đã kết thúc. Đổi thành *Have you ever worked with Terraform?* nếu hỏi kinh nghiệm đến nay |
 
-**Lưu ý câu 2:** "Did you ever work with Terraform?" **không sai tuyệt đối** — nếu hỏi về một giai đoạn đã kết thúc trong quá khứ thì đúng. Nhưng trong ngữ cảnh phỏng vấn/hỏi kinh nghiệm hiện tại, "Have you ever worked...?" mới đúng ý. Ghi rõ ngữ cảnh bạn chọn.
+**Vì sao câu 3 không nằm trong bảng "sai":** *Did you ever work with Terraform?* là câu tiếng Anh đúng. Nó chỉ khác **phạm vi thời gian** so với dạng *Have you ever…?*:
 
-**Lưu ý câu 3:** dạng "have been working" (hiện tại hoàn thành tiếp diễn) là đáp án đúng nhất; "have worked" cũng chấp nhận được nhưng nhấn mạnh kết quả hơn là tính liên tục.
+- *Did you ever work with Terraform?* — "hồi đó, ở chỗ cũ, bạn có từng dùng không?" (giai đoạn đã đóng)
+- *Have you ever worked with Terraform?* — "tính đến giờ, bạn đã từng dùng chưa?" (kinh nghiệm đến nay)
+
+Trong phỏng vấn, dạng thứ hai tự nhiên hơn. Nhưng nếu người học viết dạng thứ nhất, ghi **"khác ngữ cảnh"**, không ghi "sai ngữ pháp".
+
+**Vì sao câu 2 dùng *have been working*:** xem giải thích ngắn trong `bai-hoc/04-nhom-b1/module-19.md` phiên 19.2 Bước 4 — cấu trúc *have/has + been + V-ing* được giới thiệu ngay trước khi cần dùng. Cả *have been working* (nhấn liên tục) và *have worked* (nhấn kết quả) đều đúng.
 
 ## Phiên 19.3 · Bước 3 — Điền for / since (6 câu)
 
@@ -50,6 +66,8 @@
 | 6 | We have not changed the database schema ______ the last release. | **since** | "the last release" = mốc |
 
 **Quy tắc:** **for + khoảng** (two years, twenty minutes) · **since + mốc** (2021, last June, the last release).
+
+**Nhưng `for` không quyết định thì.** Cả 6 câu trên đều đã ở hiện tại hoàn thành, nên chỉ cần chọn giới từ. Nếu gặp câu *I worked there **for** three years before moving here*, đó là **quá khứ đơn đúng** — khoảng thời gian đã đóng. Đừng sửa thành *have worked* chỉ vì thấy *for*.
 
 ## Phiên 19.1, 19.4–19.6 — bài mở
 

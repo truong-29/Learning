@@ -81,18 +81,25 @@ Lượt 2 (bạn): xác nhận lại việc bằng 1 câu
 Lượt 3 (mentor): xác nhận, bổ sung chi tiết
 Lượt 4 (bạn): hỏi 2 điều còn chưa rõ
 Lượt 5 (mentor): trả lời 1 điều, điều còn lại nói "I'll check"
-Lượt 6 (bạn): chốt lại việc, hạn, người quyết trong 2 câu
+Lượt 6 (bạn): chốt lại việc, trạng thái hạn, người quyết trong 2 câu
 ```
 
-Lượt 6 bắt buộc phải chốt được hạn cụ thể. "Sometime next week" không phải hạn — phải hỏi thành "Would Wednesday work, or do you need it earlier?"
+Lượt 6 phải **chốt được trạng thái của hạn**. Có **hai** cách đạt, tùy đối tác trả lời gì ở lượt 5:
+
+- Nếu đối tác đã nêu ngày cụ thể → chốt lại ngày đó.
+- Nếu đối tác nói *"I'll check"* → **không** bịa ngày. Chốt **trạng thái chưa xác nhận + người + mốc theo dõi**: *"So the date isn't confirmed yet — you'll check with the client and confirm by tomorrow noon, right?"*
+
+**Không đạt** chỉ khi bạn tự đặt một ngày mà đối tác không nói, hoặc bỏ qua hạn hoàn toàn.
 
 ### Bước 4 — Nghe lại và ghi lỗi (10 phút)
 
 Nghe bản ghi âm. Ghi vào `so-on/loi-lap-lai.md`:
 
 - Bạn có bỏ sót điều nào trong 5 điều ở Bước 2 không?
-- Lượt 6 có chốt được hạn cụ thể không?
+- Lượt 6 có chốt được **hạn cụ thể hoặc trạng thái chưa xác nhận + người + mốc theo dõi** không?
 - Có chỗ nào bạn nói "yes" nhưng thực ra chưa hiểu không?
+
+Ba câu này là **tự kiểm**, không phải điều kiện đạt. Nếu cả ba đều ổn, ghi *"đã kiểm, không phát hiện vấn đề"*.
 
 ### Sản phẩm cần nộp
 
@@ -104,7 +111,7 @@ Nghe bản ghi âm. Ghi vào `so-on/loi-lap-lai.md`:
 - Đủ 6 lượt, mỗi lượt một chức năng
 - Có ít nhất 1 câu xác nhận lại việc đã hiểu
 - Có ít nhất 2 câu hỏi làm rõ
-- Lượt 6 chốt được hạn cụ thể
+- Lượt 6 chốt được **hạn cụ thể, hoặc** trạng thái *chưa xác nhận + người + mốc theo dõi* nếu đối tác chưa chốt
 
 ---
 
@@ -219,7 +226,7 @@ Mentor hỏi 2 câu, mỗi lượt một câu:
 - "What have you already tried?"
 - "What happens if nobody can help before Friday?"
 
-Câu thứ hai kiểm tra khả năng xử lý biến thể. Câu trả lời phải có phương án, không được nói "I don't know".
+Câu thứ hai kiểm tra khả năng xử lý biến thể. Câu trả lời phải có **phương án**, nhưng **được phép** nói *"I don't know yet — I'll confirm by 3 p.m. today"*. Đó là câu trả lời đúng: thừa nhận chưa biết + cam kết mốc xác nhận. **Không** bắt bịa phương án khi chưa có dữ kiện.
 
 ### Sản phẩm cần nộp
 
@@ -246,7 +253,19 @@ Không nhìn tài liệu: nói lại báo cáo trở ngại hôm qua trong 4 câ
 
 ### Bước 2 — Chuẩn bị cho cuộc họp (10 phút)
 
-Cuộc họp hôm nay có một chủ đề: nhóm phải chọn giữa **sửa lỗi xuất file ngay** và **phát hành trước rồi sửa sau**.
+**Gói dữ kiện được giao** (đây là dữ kiện giả lập của bài, không phải bịa kinh nghiệm thật — bạn được phép dùng):
+
+| Mốc | Sự kiện |
+|---|---|
+| Thứ Hai | Phát hiện lỗi xuất CSV với file > 50 MB |
+| Thứ Ba | Thử 2 cách, cả hai không xong |
+| Thứ Tư | Họp nhóm quyết định hướng |
+| Thứ Năm | Release dự kiến |
+| Thứ Sáu | Hạn khách hàng |
+
+Cuộc họp hôm nay (thứ Tư) có một chủ đề: nhóm phải chọn giữa **sửa lỗi xuất file ngay** và **phát hành trước rồi sửa sau**.
+
+**Phân biệt:** dùng gói dữ kiện giả lập ở trên là **đúng yêu cầu**. Bịa thêm sự kiện (ví dụ "khách hàng đã đồng ý hoãn") là **sai** — vì bài không cho dữ kiện đó.
 
 Chuẩn bị 3 dòng ra giấy:
 
@@ -271,7 +290,7 @@ Lượt 7 (bạn): trả lời điều kiện đổi ý
 Lượt 8 (bạn, điều hành): chốt quyết định + đầu việc + kết thúc
 ```
 
-Lượt 8 phải có: quyết định, 2 đầu việc có người và hạn, và một câu nêu phần còn mở.
+Lượt 8 phải có: quyết định, 2 đầu việc có người và hạn, và một câu nêu phần còn mở **nếu có**. Nếu cuộc họp đã chốt hết, nói rõ *"Everything is decided"* — không bịa một điểm còn mở cho đủ khung.
 
 ### Bước 4 — Nghe lại (10 phút)
 
@@ -279,7 +298,7 @@ Nghe bản ghi âm. Kiểm 3 điểm:
 
 1. Bạn có ghi nhận ý người khác trước khi phản biện không?
 2. Lượt 7 có nêu điều kiện cụ thể không?
-3. Lượt 8 có đủ quyết định, đầu việc, phần còn mở không?
+3. Lượt 8 có đủ quyết định, đầu việc, và phần còn mở **nếu có** không?
 
 ### Sản phẩm cần nộp
 
@@ -292,7 +311,7 @@ Nghe bản ghi âm. Kiểm 3 điểm:
 - Đủ 8 lượt, đúng chức năng
 - Có ghi nhận ý người khác
 - Lượt 7 nêu điều kiện đổi ý cụ thể
-- Lượt 8 chốt đủ 3 phần
+- Lượt 8 chốt đủ: quyết định + đầu việc + phần còn mở **nếu có** (không bịa điểm chưa giải quyết khi cuộc họp đã rõ)
 
 ---
 
@@ -366,17 +385,37 @@ Không nhìn tài liệu, trả lời bằng lời:
 
 Bạn là thành viên nhóm phát triển của một công ty có khách hàng ở ba nước. Hôm nay thứ Hai, nhóm nhận yêu cầu thêm chức năng **đặt lại mật khẩu qua email** cho ứng dụng khách hàng. Nhóm 4 người. Hạn công bố là thứ Sáu tuần sau. Có một hệ thống email cũ mà không ai trong nhóm từng dùng.
 
+**Gói dữ kiện giả lập được giao** — dùng đúng các mốc này, không tự bịa thêm:
+
+| Ngày | Sự kiện đã xảy ra |
+|---|---|
+| Thứ Hai | Nhận yêu cầu; chưa ai xem hệ thống email cũ |
+| Thứ Ba (cuối ngày) | Đã đọc xong tài liệu hệ thống cũ; **2/3 luồng đặt lại mật khẩu chạy được ở môi trường test**; luồng "tài khoản bị khóa" chưa xử lý |
+| Thứ Tư | Phát hiện hệ thống cũ không có API cho trường hợp tài khoản bị khóa |
+| Thứ Năm | Quyết định dùng dịch vụ email bên ngoài cho trường hợp đó |
+| Thứ Sáu (tuần này) | Release; còn 1 lỗi nhỏ về định dạng email |
+
+**Phân biệt ba loại dữ kiện** — đây là điểm chấm của bài:
+
+1. **Dữ kiện giả lập được giao** (bảng trên): dùng thoải mái, đó là đầu vào của bài.
+2. **Đề xuất cho tương lai** (*"I'll add the missing flow next week"*): được phép — đó là kế hoạch, không phải bịa thành tích.
+3. **Khai gian kinh nghiệm thật** (*"I've done this at three companies"* khi bạn chưa từng): **không** được.
+
+**Mốc thời gian:** hạn công bố là **thứ Sáu tuần sau**; release trong bảng là **thứ Sáu tuần này** — tức sớm hơn hạn **một tuần**. Khi báo cáo, nói rõ "released this Friday, one week before the deadline" thay vì để người nghe tự đoán.
+
 Làm **5 nhiệm vụ liên tiếp**, theo đúng thứ tự. Mỗi nhiệm vụ nói xong mới sang nhiệm vụ sau. Không viết trước câu trả lời.
 
 **Nhiệm vụ 1 — Hỏi rõ (6 lượt).** Mentor giao việc với thông tin thiếu. Bạn hỏi cho rõ phạm vi, đầu ra, hạn, người quyết, việc phụ thuộc, rồi chốt lại trong 2 câu. Ghi âm.
 
 **Nhiệm vụ 2 — Cập nhật tiến độ.** Nói bản cập nhật 5 câu cho cuối ngày thứ Ba: đã xong gì, đang làm gì với mức hoàn thành cụ thể, rủi ro gì. Ghi âm.
 
-**Nhiệm vụ 3 — Báo cáo trở ngại.** Hệ thống email cũ không có tài liệu. Nói 6 câu: trở ngại, ảnh hưởng tới hạn, nguyên nhân kèm mức chắc chắn, đề nghị có người và thời điểm, phương án dự phòng. Ghi âm.
+**Nhiệm vụ 3 — Báo cáo trở ngại.** Theo đúng gói dữ kiện: tài liệu chung của hệ thống cũ **đã đọc xong từ thứ Ba**, nhưng hệ thống **không có API** cho luồng *tài khoản bị khóa* (phát hiện thứ Tư) — đó là trở ngại. Nói 6 câu: trở ngại, ảnh hưởng tới hạn, nguyên nhân kèm mức chắc chắn, đề nghị có người và thời điểm, phương án dự phòng. Ghi âm.
 
 **Nhiệm vụ 4 — Họp, nêu ý kiến (8 lượt).** Mentor đề nghị dùng một dịch vụ email bên ngoài. Bạn thảo luận 8 lượt: ghi nhận, nêu lo ngại, nêu ý kiến có lý do, trả lời câu hỏi điều kiện, chốt quyết định và đầu việc. Ghi âm.
 
 **Nhiệm vụ 5 — Tổng kết tuần.** Viết 8 dòng và nói 90 giây: đã xong, chưa xong (trung thực, có mốc dời), học được gì, tuần sau 2–3 việc, cần ai giúp. Ghi âm.
+
+**Giới hạn của bằng chứng:** nếu bạn tự đóng cả hai vai và tự ghi âm, đó là bằng chứng **tạo câu**, không phải **tương tác ứng biến**. Bằng chứng tương tác chỉ có khi người/mentor thật đặt câu hỏi tiếp nối **chưa biết trước** dựa trên câu bạn vừa nói. Không có người thật → ghi `chưa kiểm tương tác ứng biến` ở các dòng "Xử lý được câu hỏi biến thể chưa luyện" và "Làm rõ được ít nhất 1 hiểu nhầm". Giọng đều không phải bằng chứng đọc giấy.
 
 ### Phần 3 — Tự đánh giá và quyết định chuyển chặng (10 phút)
 
@@ -405,7 +444,8 @@ Ghi vào `so-danh-gia/chang-4.md`:
 - Đủ 5 nhiệm vụ, đúng thứ tự
 - Có ít nhất 1 lần làm rõ hiểu nhầm
 - Trả lời được câu hỏi biến thể chưa luyện
-- Không có thông tin bịa ở bất kỳ nhiệm vụ nào
+- Không có **thành tích bịa**. Dùng gói dữ kiện giả lập ở trên và nêu kế hoạch tương lai là **đúng**, không phải bịa
+- Không **nói ngược gói dữ kiện**: không được vừa nói đã đọc xong tài liệu hệ thống cũ vừa nói hệ thống đó không có tài liệu nào; trở ngại là **thiếu API cho luồng tài khoản bị khóa**, không phải thiếu toàn bộ tài liệu
 - Nếu không ghi âm: ghi "chưa đánh giá", không tự cấp nhận qua chặng
 
 ### Điều kiện qua chặng 4
@@ -416,14 +456,14 @@ Qua chặng khi **đồng thời** đạt:
 2. Giao tiếp **có nội dung**: người nghe hiểu tình huống mà không phải hỏi lại quá 2 lần cho mỗi nhiệm vụ.
 3. **Làm rõ được hiểu nhầm**: trong chuỗi nhiệm vụ phải có ít nhất một lần bạn phát hiện thông tin sai hoặc thiếu và hỏi lại, hoặc tự sửa khi được nhắc.
 4. **Xử lý được biến thể**: trả lời được câu hỏi chưa luyện ở nhiệm vụ 3 và 4 mà không bị đứng.
-5. Không có thông tin bịa trong bất kỳ nhiệm vụ nào.
+5. Không có **thành tích bịa**. Dùng gói dữ kiện giả lập được giao và nêu kế hoạch tương lai **không** tính là bịa.
 
 **Không** qua chặng nếu:
 
 - Chỉ làm đúng bài chọn đáp án hoặc bài viết có mẫu.
 - Trả lời thuộc lòng nhưng không trả lời được câu hỏi tiếp nối.
 - Bỏ qua nhiệm vụ 1 (không hỏi rõ) rồi vẫn làm tiếp.
-- Dùng số liệu hoặc thành tích không có thật.
+- Khai thành tích **có thật ở đời** mà bạn không có (khác với dùng gói dữ kiện giả lập của bài).
 
 Chưa qua thì ghi rõ tiêu chí nào chưa đạt, ôn lại mô-đun tương ứng, và làm lại chuỗi nhiệm vụ với **tình huống khác**. Không dùng lại chính tình huống này để thi lại.
 

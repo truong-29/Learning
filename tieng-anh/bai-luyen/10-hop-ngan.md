@@ -49,4 +49,10 @@ Xem `../dap-an/10-hop-ngan.md` sau khi đã tự làm.
 
 ## Ghi chú
 
-Đoạn hội thoại là **bài mô phỏng tự soạn**. Nếu muốn luyện nghe thật, nhờ người đọc to đoạn này rồi ghi lại mà không nhìn.
+Đoạn hội thoại là **bài mô phỏng tự soạn**.
+
+**Nhãn bằng chứng — đọc kỹ:** nếu bạn **đọc** đoạn hội thoại trên rồi điền bảng, đây là **diễn tập với nội dung quen**, không phải bài nghe. Không cộng vào biên bản "nghe mới".
+
+Nếu muốn luyện nghe: nhờ người khác **đọc to** đoạn này khi bạn chưa nhìn chữ, rồi ghi lại. Đây là nghe hiểu của bài **mô phỏng** (nguồn không chuẩn hoá) — có giá trị về nội dung, **không** suy ra band IELTS.
+
+Muốn có bằng chứng **nghe mới**: người khác/mentor chọn **dữ kiện mới** (không phải đoạn trên) và phát **trước khi** bạn mở transcript hay đáp án. Không cần khoá file kỹ thuật — quy trình rõ và ghi điều kiện trung thực là đủ.

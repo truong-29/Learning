@@ -46,13 +46,23 @@ Mỗi phiên 30–40 phút. Không bỏ phiên 08.6.
 
 Quá khứ đơn dùng khi việc **đã xong** ở một thời điểm trong quá khứ.
 
-| Quy tắc | Cách làm | Ví dụ |
+Các mẫu dưới đây áp cho **bộ từ của bài này** — không phải công thức cho mọi từ tiếng Anh.
+
+| Mẫu | Cách làm | Ví dụ |
 |---|---|---|
-| Đa số | thêm **-ed** | work → worked, check → checked |
-| Tận cùng đã có **e** | thêm **-d** | deploy → deployed, update → updated |
-| Tận cùng là phụ âm + nguyên âm + phụ âm | gấp đôi phụ âm cuối, thêm **-ed** | stop → stopped, plan → planned |
-| Tận cùng là **y**, trước là phụ âm | đổi y thành i, thêm **-ed** | study → studied, try → tried |
+| Đa số | thêm **-ed** | work → worked, check → checked, **deploy → deployed** |
+| Tận cùng đã có **e** câm | chỉ thêm **-d** | update → updated, merge → merged, close → closed |
+| Tận cùng là **1 nguyên âm + 1 phụ âm**, từ **một âm tiết** (hoặc trọng âm âm cuối) | gấp đôi phụ âm cuối, thêm **-ed** | stop → stopped, plan → planned, commit → committed |
+| Tận cùng là **y**, trước là phụ âm | đổi y → i, thêm **-ed** | study → studied, try → tried |
 | Tận cùng là **y**, trước là nguyên âm | giữ y, thêm **-ed** | play → played |
+
+**Ba từ hay bị xử lý sai:**
+
+- **deploy → deployed** — thêm **-ed** như từ thường. *Deploy* không tận cùng bằng *e* câm; chữ *y* ở đây đi sau nguyên âm nên giữ nguyên.
+- **open → opened** — **không** gấp đôi. Trọng âm ở âm đầu (/ˈəʊ.pən/). (So sánh: *prefer → preferred* — trọng âm âm cuối.)
+- **visit → visited** — **không** gấp đôi, trọng âm âm đầu.
+
+Gặp từ ngoài bộ này: tra từ điển. Đừng áp mẫu cho từ chưa chắc.
 
 **Lưu ý:** mọi ngôi dùng **cùng một dạng** — *I worked*, *she worked*, *they worked*. Không thêm -s.
 
@@ -198,11 +208,23 @@ Why didn't you ask for help?
 
 ### Bước 3 — Viết 6 câu hỏi (6 phút)
 
-Viết 6 câu hỏi quá khứ để hỏi đồng nghiệp về việc đã làm hôm qua. Có ít nhất 2 câu bắt đầu bằng **What / When / Why**.
+Viết 6 câu hỏi quá khứ để hỏi đồng nghiệp về việc đã làm hôm qua. Yêu cầu:
+
+- ít nhất 2 câu **Yes/No** (bắt đầu bằng *Did*)
+- ít nhất 2 câu **có từ hỏi** (What / When / Why / Where / Who)
+
+**Hai loại này trả lời khác nhau** — đừng lẫn:
+
+| Loại | Ví dụ | Trả lời |
+|---|---|---|
+| Yes/No | *Did you check the logs?* | *Yes, I did.* / *No, I didn't.* |
+| Có từ hỏi | *What did you do after the meeting?* | thông tin: *I reviewed the PR.* — **không** *Yes, I did.* |
 
 ### Bước 4 — Hỏi đáp (4 phút)
 
-Chọn 3 câu hỏi vừa viết, tự trả lời ngắn. Ghi âm.
+Chọn 3 câu hỏi vừa viết, tự trả lời. Ghi âm.
+
+Trả lời đúng **kiểu câu hỏi**: câu Yes/No trả lời ngắn; câu có từ hỏi trả lời bằng thông tin.
 
 ### Sản phẩm cần nộp
 
@@ -213,8 +235,8 @@ Chọn 3 câu hỏi vừa viết, tự trả lời ngắn. Ghi âm.
 
 - Đúng trật tự: Did + chủ ngữ + động từ nguyên mẫu
 - Không có *did ... went*
-- Có ít nhất 2 câu hỏi có Wh-
-- Trả lời ngắn đúng dạng (Yes, I did. / No, I didn't.)
+- Có ít nhất 2 câu hỏi có từ hỏi
+- Câu Yes/No trả lời ngắn (Yes, I did. / No, I didn't.); câu có từ hỏi trả lời bằng thông tin, **không** bằng Yes/No
 
 ---
 
@@ -303,12 +325,14 @@ Viết đoạn 5 câu kể một việc bạn đã xử lý ở công ty. Chọn
 
 ### Bước 4 — Đọc lại và sửa (7 phút)
 
-Đọc lại đoạn, đánh dấu 3 chỗ bạn chưa chắc. Sau đó mới dùng công cụ tra 3 chỗ đó và sửa.
+Đọc lại đoạn, đánh dấu **mọi** chỗ bạn chưa chắc — có thể là 0, 1, 3 hoặc 7 chỗ. Sau đó mới dùng công cụ tra **những chỗ đã đánh dấu** và sửa.
+
+Nếu không có chỗ nào chưa chắc, ghi *"không có chỗ nào cần tra"* — đó là kết quả hợp lệ, không bịa ra chỗ để tra.
 
 ### Sản phẩm cần nộp
 
 - Đoạn 5 câu kể việc đã xử lý
-- Danh sách 3 chỗ đã tra lại
+- Danh sách các chỗ đã tra lại (có thể là 0)
 
 ### Tiêu chí nhận xét
 
@@ -361,6 +385,19 @@ Ghi vào `so-danh-gia/module-08.md`:
 | Phủ định và câu hỏi quá khứ đúng | | |
 | Kể đoạn 5 câu có thứ tự | | |
 | Kể việc công việc có bối cảnh | | |
+
+### Sản phẩm cần nộp
+
+- Bản ghi âm hội thoại ở Phần 2
+- Bảng tự đánh giá ở Phần 3 đã điền, có bằng chứng từng dòng
+
+### Tiêu chí nhận xét
+
+- Dùng đúng **quá khứ đơn** cho việc đã xong, kể cả động từ bất quy tắc
+- Câu hỏi đúng trật tự **Did + S + V nguyên mẫu**; không có *did … went*
+- Câu có từ hỏi trả lời bằng **thông tin**, câu Yes/No trả lời ngắn
+- Không lẫn quá khứ đơn với hiện tại đơn khi kể việc hôm qua
+- Nếu không có ghi âm: phần nói ghi **chưa đánh giá**
 
 ### Điều kiện qua mô-đun 08
 

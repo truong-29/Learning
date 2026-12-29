@@ -171,7 +171,7 @@ Cuối mỗi chặng có phiên kiểm tra chuyển chặng, dùng **nhiệm v�
 | Kiểm tra hiểu | Cuối mỗi phiên | `PHIEN-HOC.md` |
 | Chuyển giao | Phiên .6 của mỗi mô-đun | `so-danh-gia/` |
 | Chuyển chặng | Cuối mỗi chặng | `so-danh-gia/` |
-| Mock thi | Chặng 6 | `so-danh-gia/de-giu-lai.md` |
+| Mock thi | Chặng 6 | `so-on/de-luyen.md` (đề `dự trữ`) |
 
 ## Điều chỉnh
 

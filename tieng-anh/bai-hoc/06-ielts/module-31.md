@@ -206,15 +206,28 @@ Tự nghĩ hai ví dụ cho mỗi cột, ghi bằng tiếng Anh, mỗi ví dụ 
 
 ### Bước 3 — Phân biệt False và Not Given (15 phút)
 
-Đây là kỹ năng, không phải mẹo. Đọc ba câu tự soạn dưới đây và quyết định, mỗi câu một dòng lý do:
+Đây là kỹ năng, không phải mẹo. Đọc **bốn** câu tự soạn dưới đây và quyết định, mỗi câu một dòng lý do:
 
-1. Bài nói: "The museum opens at nine." — Câu hỏi: "The museum opens at eight." → ?
-2. Bài nói: "The museum opens at nine." — Câu hỏi: "The museum is free on Sundays." → ?
-3. Bài nói: "Most visitors arrive by train." — Câu hỏi: "All visitors arrive by train." → ?
+```
+Đoạn: "The museum opens at nine. Most visitors arrive by train,
+but some come by bus."
+```
 
-Ghi đáp án và lý do vào sổ. Chưa mở đáp án — đáp án ở `dap-an/` khi bạn yêu cầu.
+1. Câu hỏi: "The museum opens at eight." → ?
+2. Câu hỏi: "The museum is free on Sundays." → ?
+3. Câu hỏi: "All visitors arrive by train." → ?
+4. Câu hỏi: "The museum is closed on Sundays." → ?
 
-**Nguyên tắc:** *False* = bài nói ngược lại. *Not Given* = bài im lặng về điều đó. Không suy ra từ hiểu biết ngoài bài.
+Ghi đáp án và lý do vào sổ. Chưa mở đáp án — đáp án ở `dap-an/module-31.md`.
+
+**Nguyên tắc:**
+
+- *False* = bài nói **ngược lại** điều câu hỏi khẳng định.
+- *Not Given* = bài **không** khẳng định và **không** phủ định điều đó. Bài có thể nói nhiều thông tin liên quan nhưng thiếu đúng chi tiết được hỏi.
+
+**Câu 3 có dữ kiện rõ ràng:** *most* (phần lớn) + *but some come by bus* → câu "**all** visitors" là **sai**, vì bài nói rõ có người đi xe buýt. Đây là False, không phải Not Given.
+
+**Câu 4:** bài chỉ nói giờ mở cửa, **không nói** gì về Chủ nhật. Đây là Not Given. Bạn **không cần** tìm được một câu trong bài "chứng minh câu hỏi sai" — chỉ cần chỉ ra rằng bài **không xác lập** điều đó, và nói rõ bạn đã kiểm phạm vi nào.
 
 ### Bước 4 — Ghi chú thời gian (10 phút)
 
@@ -224,13 +237,14 @@ Reading: 60 phút cho 3 bài, 40 câu. Tính nhanh: trung bình bao nhiêu phút
 
 - Bảng 8 dạng
 - Hai ví dụ mỗi cột ở Bước 2
-- Ba đáp án + lý do ở Bước 3
+- **Bốn** đáp án + lý do ở Bước 3
 - Con số phút mỗi câu
 
 ### Tiêu chí nhận xét
 
 - Phân biệt đúng T/F/NG với Y/N/NG theo **loại thông tin**, không theo tên dạng
-- Ba câu ở Bước 3 có lý do dựa vào câu chữ bài đọc
+- Bốn câu ở Bước 3 có lý do dựa vào câu chữ bài đọc
+- Với câu **Not Given**: nêu được **phần nào của mệnh đề chưa được xác lập** và **phạm vi đã kiểm** — không cần trích "câu chứng minh NG"
 - Không dùng hiểu biết ngoài bài để chọn False
 
 ---
@@ -247,7 +261,7 @@ Reading: 60 phút cho 3 bài, 40 câu. Tính nhanh: trung bình bao nhiêu phút
 | Độ dài | **tối thiểu** 150 từ | **tối thiểu** 250 từ |
 | Đầu vào | biểu đồ, bảng, sơ đồ quy trình, bản vẽ | một quan điểm, một lập luận, một vấn đề |
 | Việc phải làm | mô tả, tóm tắt, giải thích dữ liệu bằng lời của mình | viết bài luận trả lời đề |
-| Trọng số | thấp hơn | **cao hơn** |
+| Trọng số | thấp hơn | **cao hơn — gấp đôi Task 1** |
 
 Nguồn: S18, S19. S19 nói rõ: "The assessment of Task 2 carries more weight in marking than Task 1."
 
@@ -299,10 +313,10 @@ Ghi con số. Đây là mục tiêu tốc độ, sẽ kiểm ở mô-đun 34.
 
 | | Part 1 | Part 2 | Part 3 |
 |---|---|---|---|
-| Thời lượng | khoảng 4–5 phút | 3–4 phút (1 phút chuẩn bị, 2 phút nói) | khoảng 4–5 phút |
+| Thời lượng | khoảng 4–5 phút | 3–4 phút (1 phút chuẩn bị, nói **1–2 phút**) | khoảng 4–5 phút |
 | Đầu vào | câu hỏi về bản thân, gia đình, công việc, sở thích | một cue card có 3–4 gợi ý | câu hỏi trừu tượng hơn, cùng chủ đề Part 2 |
 | Việc phải làm | trả lời ngắn, tự nhiên | nói liền mạch, có mở–thân–kết | giải thích, so sánh, dự đoán, đưa quan điểm |
-| Độ dài câu trả lời | 2–3 câu | 2 phút liên tục | 3–5 câu có lý do |
+| Độ dài câu trả lời | 2–3 câu | nói 1–2 phút, khuyến khích gần 2 phút | 3–5 câu có lý do |
 
 Tổng cả bài 11–14 phút (S18).
 
@@ -317,7 +331,7 @@ S19 liệt kê bốn tiêu chí, trọng số **bằng nhau**:
 | Grammatical range and accuracy | Câu có đa dạng không, lỗi có cản hiểu không |
 | Pronunciation | Người nghe có hiểu không, trọng âm và ngữ điệu có ổn không |
 
-Viết lại bốn tiêu chí này bằng tiếng Việt, mỗi tiêu chí kèm **một ví dụ về điều bạn làm được** và **một ví dụ về điều bạn còn yếu**.
+Viết lại bốn tiêu chí này bằng tiếng Việt, mỗi tiêu chí kèm **một ví dụ về điều bạn làm được** và **một ví dụ về điều bạn còn yếu nếu có**. Ghi **tất cả** điểm đã kiểm; **có thể là 0** — nếu chưa quan sát được điểm yếu nào ở tiêu chí đó, ghi *"không phát hiện điểm yếu trong phạm vi đã kiểm"*, đừng bịa ra một điểm yếu cho đủ bảng.
 
 ### Bước 3 — Điều quan trọng nhất của phiên này (10 phút)
 
@@ -326,6 +340,8 @@ Chép nguyên câu sau vào `so-on/loi-lap-lai.md`:
 > Nếu không có bản ghi âm, phần **Pronunciation chưa đánh giá**. Không suy ra phát âm từ văn bản chép lời. Không suy ra điểm Speaking từ một bài viết.
 
 Lý do: điểm Speaking là trung bình của bốn tiêu chí. Thiếu Pronunciation thì **không có** điểm Speaking, chỉ có nhận xét ba tiêu chí còn lại. Ghi "6.0 Speaking" khi chưa nghe được giọng là bịa số.
+
+**Bốn tiêu chí, không có tiêu chí thứ năm.** Speaking **không** có Task Response/Task Achievement — đó là tiêu chí của Writing. Các giới hạn như "ghi chú tối đa 6 từ", "đúng N câu", "không được nói *maybe*", "phải có kết bài" ở các mô-đun sau là **khung luyện** để tự tổ chức ý, **không** phải luật chấm. Bỏ một gợi ý trên cue card hay ghi 7 từ không tự mất điểm; cái mất điểm là ý không mạch, từ không đủ, câu sai cản hiểu, phát âm khó nghe.
 
 ### Bước 4 — Chuẩn bị thiết bị ghi âm (5 phút)
 
@@ -375,11 +391,11 @@ Trước khi làm, ghi vào `so-on/de-luyen.md`:
 - Ngày
 - Điều kiện: có xem đáp án trước không, có tra từ không, có bấm giờ không
 
-Đồng thời mở `so-danh-gia/de-giu-lai.md`, ghi ra **một đề bạn chưa từng xem** cho mỗi kỹ năng. Đó là đề để dành cho mô-đun 36.
+Đồng thời ghi vào **sổ đề chung** `so-on/de-luyen.md` (trạng thái `dự trữ`) **một đề bạn chưa từng xem** cho mỗi kỹ năng. Đó là đề để dành cho mô-đun 36.
 
 Nếu không tìm được đề chưa gặp cho kỹ năng nào, ghi thẳng: *"Thiếu đề chưa gặp cho [kỹ năng] — sẽ nêu thiếu dữ liệu, không dùng đề đã nhớ."*
 
-### Bước 2 — Listening (khoảng 30 phút)
+### Bước 2 — Listening (30 phút)
 
 Làm **một** sample task Listening ở điều kiện gần đề: nghe một lần, không dừng, không tra từ.
 
@@ -387,23 +403,34 @@ Ghi: số câu đúng / tổng số câu của task đó.
 
 Lưu ý: một sample task **không** phải 40 câu, nên **không** quy đổi thẳng ra band. Ghi tỷ lệ đúng và ghi rõ "chưa đủ 40 câu để đối chiếu bảng S19".
 
-### Bước 3 — Reading (khoảng 20 phút)
+### Bước 3 — Reading (20 phút)
 
 Làm **một** sample task Academic Reading, bấm giờ.
 
-Ghi: số câu đúng, thời gian thực tế, và **một** câu hỏi bạn làm sai vì lý do gì (đoán từ khóa / hiểu sai câu / hết giờ).
+Ghi: số câu đúng, thời gian thực tế, và **phân tích một câu** — chọn theo thứ tự sau:
 
-### Bước 4 — Writing (khoảng 30 phút)
+1. Nếu có câu **sai**: chọn một câu, ghi lý do (đoán từ khóa / hiểu sai câu / hết giờ).
+2. Nếu **đúng hết**: chọn một câu **tiêu biểu** (câu khó nhất hoặc câu mất nhiều thời gian nhất) và ghi **vì sao bạn làm đúng** — dẫn chứng ở đâu trong bài.
 
-Viết **một** bài, chọn Task 1 hoặc Task 2 — **một** bài, không hai.
+Cả hai đường đều đạt. **Không** bịa một câu sai.
+
+### Bước 4 — Writing (30 phút)
+
+Viết **một** bài: **Task 1** — dùng đề **MP-W1** trong `so-danh-gia/de-mo-phong-writing.md` (nhãn `mô phỏng`). **Một** bài, không hai.
+
+> Vì sao Task 1 chứ không Task 2: 30 phút đủ cho một Task 1 hoàn chỉnh (đề thi cho 20 phút), nhưng **không** đủ cho Task 2 (40 phút). Ghi rõ trong hồ sơ: *"Writing: Task 1 hoàn chỉnh, chưa đánh giá Task 2."*
+>
+> **Chế độ:** làm **một lần, đúng giờ, không trợ giúp** → ghi `đã đánh giá` trong sổ đề (không phải `đã luyện`). Nhãn nguồn vẫn là `mô phỏng`. Kết quả chỉ dùng để biết đang ở đâu — **không** quy band, **không** thay cho đánh giá Writing đầy đủ.
 
 Viết tay hoặc đánh máy đều được, nhưng ghi rõ hình thức, vì tốc độ khác nhau.
 
 Ghi: số từ, thời gian, và tự nhận xét theo bốn tiêu chí ở mức **có / chưa có**, kèm một ví dụ cho mỗi tiêu chí. Không tự cho điểm số.
 
-### Bước 5 — Speaking (khoảng 15 phút)
+### Bước 5 — Speaking (15 phút)
 
 Ghi âm **một** lượt: trả lời 5 câu hỏi Part 1 tự soạn theo chủ đề quen thuộc (công việc, nơi ở, thói quen).
+
+**Nhãn bằng chứng:** tự soạn câu hỏi rồi tự trả lời là **diễn tập với nội dung quen** — bằng chứng **tạo câu**, không phải tương tác ứng biến, và **không** cộng vào biên bản "nghe mới". Muốn có bằng chứng tương tác, cần người/mentor thật hỏi tiếp câu **chưa biết trước**; không có thì ghi `chưa kiểm tương tác ứng biến`. Giọng đều không phải bằng chứng đọc giấy.
 
 Nghe lại một lần. Ghi ba dòng:
 
@@ -447,7 +474,7 @@ Thêm hai dòng bắt buộc ở cuối:
 ### Điều kiện qua mô-đun 31
 
 - Hồ sơ bốn kỹ năng hoàn thành, có cột "phần chưa đánh giá"
-- Đã ghi ít nhất một đề vào `so-danh-gia/de-giu-lai.md`, hoặc ghi rõ lý do thiếu
+- Đã ghi ít nhất một đề `dự trữ` vào `so-on/de-luyen.md`, hoặc ghi rõ lý do thiếu
 - Không có kết luận nào kiểu "đang ở band X"
 
 Không yêu cầu mức điểm nào. Không so sánh với người khác.
@@ -463,7 +490,10 @@ Không yêu cầu mức điểm nào. Không so sánh với người khác.
 - **Không suy Speaking từ văn bản.** Nếu người học chỉ dán bản chép lời, chỉ nhận xét nội dung và ngữ pháp của bản chép; Pronunciation và Fluency ghi `chưa đánh giá`.
 - **Không dùng số câu đúng quy đổi như hằng số.** S19 nói rõ số câu cần thiết thay đổi theo từng đề. Ghi số câu đúng là số liệu gốc; band chỉ là ước lượng có ghi chú.
 - **Overall khác từng kỹ năng.** Không lấy kỹ năng mạnh bù kỹ năng chưa đo.
-- **Bài luyện khác bài đánh giá.** Khi người học xem đáp án giữa bài, bài đó chuyển thành bài luyện và không dùng làm bằng chứng đánh giá.
+- **Bài luyện khác bài đánh giá.** Ba mức, đừng gộp:
+  - **Bài đánh giá:** làm một lần, đúng giờ, **không trợ giúp bên ngoài**. **Được tự xem lại và tự sửa trong thời gian quy định** — việc này **không** làm mất tư cách đánh giá.
+  - **Bài luyện:** xem đáp án giữa bài, tra từ điển, hoặc nhận trợ giúp **trong lúc làm**.
+  - **Bản chữa sau giờ:** lưu **riêng**, không thay bản đánh giá trong giờ và không thay điểm gốc.
 - **Sample task khác full mock.** Bốn sample task rời không phải một full mock; không gọi như vậy trong sổ.
 - **Bài tự soạn là mô phỏng.** Đề mentor tự viết phải ghi nhãn `mô phỏng`, không ghi là đề chuẩn hóa.
 - **Đề giữ lại phải chưa gặp.** Nếu người học đã nhớ đáp án, đề đó không còn giá trị đánh giá. Hết đề chưa gặp thì nêu thiếu dữ liệu.

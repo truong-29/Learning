@@ -34,6 +34,17 @@
 - "will" và "going to" khác nhau ở **nguồn gốc quyết định**: ngay lúc nói (will) vs đã định trước (going to).
 - Sau cả hai đều là **động từ nguyên mẫu**.
 
+**Biến thể chấp nhận ở cả 8 câu — quan trọng:**
+
+Đáp án in đậm là **mục tiêu luyện**. Nhưng *will* cho một việc **đã có trong lịch** không phải lỗi ngữ pháp. Ví dụ câu 4:
+
+- *We're going to migrate the database next sprint* → đọc kế hoạch (mục tiêu luyện)
+- *We'll migrate the database next sprint — it's in the plan* → vẫn đúng; nghe như cam kết
+
+Tương tự câu 8 (*I think the test will fail*) có thể là *is going to fail* nếu người nói **có bằng chứng trước mắt** ("the last three builds failed the same test"). *I think* không tự động buộc *will*.
+
+Cách chấm: nếu người học chọn khác đáp án in đậm **mà câu vẫn đúng nghĩa và giải thích được sắc thái**, ghi **"khác mẫu luyện"** và vẫn tính đúng. Chỉ ghi sai khi câu sai ngữ pháp hoặc sai nghĩa.
+
 ## Phiên 09.1 · be going to
 
 Bài dạy cấu trúc khẳng định/phủ định/nghi vấn. Không có đáp án đóng — kiểm theo mẫu câu.

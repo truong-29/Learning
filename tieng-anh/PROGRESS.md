@@ -13,6 +13,17 @@
 | Phiên đã hoàn thành | 0 |
 | Ngày bắt đầu | Chưa chốt |
 
+> **Sau buổi làm quen**, ghi theo từng kỹ năng **riêng**, không gộp:
+>
+> | Kỹ năng | Bằng chứng từ buổi làm quen | Kết luận |
+> |---|---|---|
+> | Viết | 5 câu viết | điểm bắt đầu tạm / chưa đủ |
+> | Đọc | 2 câu hỏi đoạn ngắn | … |
+> | Nghe | 2 câu hỏi đoạn audio | `chưa đánh giá` nếu không có audio |
+> | Nói | 3 câu ghi âm | … |
+>
+> Viết tốt **không** cho phép điền cột Nghe/Nói. Đọc tốt **không** cho phép điền cột Viết.
+
 ## Tiến độ theo chặng
 
 | Chặng | Mô-đun | Trạng thái | Bằng chứng |
@@ -72,6 +83,6 @@ Chưa có điểm luyện tập nào. Khi bắt đầu chặng 6, ghi riêng:
 
 - Điểm từng lần mock (4 kỹ năng)
 - Điều kiện làm bài (thời gian, có ngắt quãng không)
-- Đề đã dùng — tách `de-luyen` và `de-giu-lai`
+- Đề đã dùng — ghi trong sổ đề chung `so-on/de-luyen.md`
 
 Không ghi band ước lượng như điểm thật.

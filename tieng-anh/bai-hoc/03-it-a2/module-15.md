@@ -83,7 +83,7 @@ Với mỗi tình huống dưới đây, viết **một** câu hỏi làm rõ. D
 5. Tech lead nói: *"Update the document."*
 6. Đồng nghiệp nói: *"Can you look at this ticket?"*
 
-Viết vào `bai-luyen/15-hoi-lam-ro.md`, dạng bảng: tình huống | câu hỏi | khung câu đã dùng.
+Viết vào `bai-lam/15.1/<ngày>-lan1.md`, dạng bảng: tình huống | câu hỏi | khung câu đã dùng.
 
 ### Sản phẩm cần nộp
 
@@ -130,7 +130,7 @@ Năm yêu cầu dưới đây. Với mỗi yêu cầu, viết **một** câu xá
 4. *"Send the build to the tester before 5 p.m."*
 5. *"Add a note to the ticket about the login bug."*
 
-Viết vào `bai-luyen/15-xac-nhan.md`.
+Viết vào `bai-lam/15.2/<ngày>-lan1.md`.
 
 Mỗi câu xác nhận phải nêu **cả hai** việc nếu yêu cầu có hai việc — đây là chỗ hay bị bỏ sót.
 
@@ -184,7 +184,7 @@ Bốn yêu cầu dưới đây. Với mỗi yêu cầu:
 3. *"Test the new feature."*
 4. *"Prepare something for the demo."*
 
-Viết vào `bai-luyen/15-mo-ho.md`.
+Viết vào `bai-lam/15.3/<ngày>-lan1.md`.
 
 ### Bước 3 — Chọn câu hỏi tốt nhất (5 phút)
 
@@ -197,10 +197,10 @@ Với mỗi tình huống, khoanh **một** trong hai câu hỏi bạn vừa vi�
 
 ### Tiêu chí nhận xét
 
-- Ghi đúng loại mơ hồ ở ít nhất 3/4 tình huống
+- Ghi **một** loại mơ hồ cho mỗi tình huống, và **lý do** chọn loại đó — chấp nhận loại khác nếu bạn giải thích được (ví dụ *"Improve the search page"* có thể là mơ hồ **phạm vi** hoặc **tiêu chí**; cả hai đúng)
 - Mỗi tình huống có 2 câu hỏi khác hướng
 - Lý do chọn câu hỏi nêu được vì sao dễ trả lời hơn
-- Không dùng câu hỏi Yes/No cho chỗ cần thông tin cụ thể
+- Câu hỏi Yes/No **vẫn hợp lệ** khi mục đích là xác nhận (*Is this only for the mobile app?*). Chỉ ghi "chưa lấy được thông tin cụ thể" nếu bạn cần thông tin mở
 
 ### Biến thể kiểm tra chuyển giao
 
@@ -214,17 +214,31 @@ Nghĩ một yêu cầu mơ hồ **bạn từng nhận trong công việc thật*
 
 > **Cần audio:** Phiên này cần audio để đo kỹ năng nghe. Nếu không có audio, làm phần thay thế ở Bước 4 và ghi rõ "chưa đánh giá" phần nghe.
 
-### Bước 1 — Nghe lần đầu (10 phút)
+### Bước 1 — Chọn đúng đầu vào (10 phút)
 
-Mở S06 hoặc D03, chọn **một** đoạn hội thoại ngắn có người giao việc. Nghe **một lần**, không nhìn transcript.
+**Đọc kỹ trước khi chọn nguồn — đây là chỗ dễ chấm sai nhất:**
 
-Chỉ cần bắt ba thứ:
+| Nguồn | Có nói **deadline** không? | Dùng được để chấm gì |
+|---|---|---|
+| **D03** — *Checking understanding* | **Không.** D03 là hội thoại về hiểu sai yêu cầu lấy dụng cụ, **không có hạn chót** | Chấm **hỏi lại và xác nhận**, không chấm deadline |
+| **S06** — A2 English for Developers | Tùy hội thoại; phải **nghe và ghi lại** trước | Chấm theo đúng điều hội thoại đó nói |
 
-- việc cần làm là gì
-- khi nào cần
-- ai liên quan
+**Nếu dùng D03:** bỏ yêu cầu "khi nào cần" khỏi Bước 1–2. Thay bằng **"điều gì chưa rõ"** — vì đó là nội dung thật của D03.
 
-Ghi ra giấy bằng tiếng Việt hoặc tiếng Anh, miễn là đúng nội dung.
+**Nếu dùng S06:** nghe trước một lần để biết hội thoại **có** nói deadline hay không. Nếu không, ghi *"not stated"* — đây là câu trả lời **đúng**, không bị trừ.
+
+**Nếu tự soạn đầu vào:** dùng đoạn dưới đây, ghi rõ nguồn là `mô phỏng`:
+
+```
+PM: Can you update the pricing page? Just the numbers — the layout stays.
+    We need it before Thursday's demo. Ask Linh for the new figures.
+You: Before Thursday — so Wednesday end of day at the latest?
+PM: Yes, Wednesday works.
+```
+
+**Đầu vào này có đủ ba thứ:** việc (*update the pricing page*), hạn (*before Thursday* → muộn nhất thứ Tư), người liên quan (*Linh*).
+
+Nghe **một lần**, không nhìn transcript. Ghi ra giấy bằng tiếng Việt hoặc tiếng Anh, miễn là đúng nội dung.
 
 ### Bước 2 — Nghe lần hai và tóm tắt bằng tiếng Anh (15 phút)
 
@@ -236,7 +250,7 @@ They need it by ...
 I should contact ...
 ```
 
-Viết vào `bai-luyen/15-tom-tat.md`.
+Viết vào `bai-lam/15.4/<ngày>-lan1.md`.
 
 ### Bước 3 — Kiểm transcript (5 phút)
 
@@ -266,8 +280,8 @@ Nếu không phát được media:
 ### Tiêu chí nhận xét
 
 - Ba câu tóm tắt khớp nội dung yêu cầu
-- Nêu đúng việc, thời hạn, người liên quan
-- Có ít nhất một ghi chú lỗi nghe kèm lý do
+- Nêu đúng **việc** và **người liên quan**; **thời hạn** chỉ chấm nếu đầu vào có nói — không có thì *"not stated"* là đáp án đúng
+- Ghi **mọi** chỗ nghe nhầm quan sát được, kèm lý do — **có thể là 0**. Nghe đúng hết thì ghi *"không phát hiện lỗi nghe"*
 - Nếu không có audio: ghi "chưa đánh giá", không tự cho điểm phần nghe
 
 ---
@@ -294,9 +308,14 @@ Viết hội thoại 8 lượt. Bắt buộc có:
 - ít nhất 1 câu xác nhận lại
 - 1 lượt PM trả lời còn mơ hồ → bạn phải hỏi tiếp
 
-Viết vào `bai-luyen/15-dong-vai.md`.
+Viết vào `bai-lam/15.5/<ngày>-lan1.md`.
 
-### Bước 3 — Nói và ghi âm (15 phút)
+### Bước 3 — Nói và ghi âm **hai lượt** (15 phút)
+
+Lượt 1: đọc hội thoại đã viết ở Bước 2 (7 phút).
+Lượt 2: **không nhìn giấy**, đóng lại hội thoại với một chi tiết đổi (8 phút) — ví dụ PM đổi deadline từ "next week" sang "Thursday".
+
+Cả hai lượt đều ghi âm. Nếu chỉ ghi được một lượt, chấm lượt đó và ghi rõ "thiếu lượt 2" — **không** trừ điểm vì lý do bạn không có thời gian.
 
 Đọc toàn bộ hội thoại, đổi giọng giữa hai vai. Ghi âm.
 
@@ -305,7 +324,7 @@ Nghe lại. Ghi ra giấy: lượt nào bạn thấy khó nói nhất.
 ### Sản phẩm cần nộp
 
 - Hội thoại 8 lượt viết ra
-- Bản ghi âm
+- **Hai** bản ghi âm (lượt 1 đọc bản viết · lượt 2 không nhìn giấy)
 
 ### Tiêu chí nhận xét
 
@@ -313,7 +332,7 @@ Nghe lại. Ghi ra giấy: lượt nào bạn thấy khó nói nhất.
 - Có 3 câu hỏi làm rõ thuộc ít nhất 2 loại mơ hồ
 - Có câu xác nhận lại trước khi kết thúc
 - Có một lượt hỏi tiếp vì câu trả lời vẫn chưa rõ
-- Không đọc nguyên văn bản viết khi ghi âm lần hai
+- **Lượt 2** (ghi âm thứ hai) không đọc nguyên văn bản viết — nếu chỉ có một bản ghi âm, chấm bản đó và ghi "thiếu lượt 2", không trừ điểm
 
 ### Biến thể kiểm tra chuyển giao
 
@@ -390,8 +409,11 @@ Nếu không có audio, ghi rõ phần nghe/nói **chưa đánh giá** — khôn
 
 - **Hỏi lại là hành vi đúng.** Không trừ điểm khi người học hỏi nhiều. Chỉ nhận xét câu hỏi có đúng chỗ mơ hồ hay không.
 - **Không đánh giá kiến thức lập trình.** Nếu người học không biết "build failing" nghĩa là gì về mặt kỹ thuật, giải thích ngắn bằng tiếng Việt rồi tiếp tục đo ngôn ngữ.
-- **Lỗi cần sửa trước:** sai trật tự từ trong câu hỏi (*You mean what?*); thiếu trợ động từ (*You want me to fix?* khi cần *Do you want me to fix?*); dùng V-ing sau *want me to*.
+- **Lỗi cần sửa trước — phân biệt hai loại câu:**
+  - **Câu hỏi trung tính đang luyện** (mẫu *Do you mean…?*): sai trật tự (*You mean what?* thay vì *What do you mean?*) và thiếu trợ động từ (*You want me to fix?* thay vì *Do you want me to fix?*) — đây là lỗi cần sửa.
+  - **Echo question / câu xác nhận khẩu ngữ** (*You want me to fix it?*, *You mean what?* nói với giọng lên cuối): **hợp lệ trong tiếng Anh nói**. Ghi *"chưa dùng mẫu trung tính"*, **không** ghi "sai ngữ pháp".
 - **Không sửa:** chọn *Do you mean* hay *So you mean* — đều đúng. Chọn *task* hay *ticket* — đều đúng nếu khớp ngữ cảnh.
-- Nếu người học chỉ hỏi Yes/No: yêu cầu viết lại thành câu hỏi mở, vì câu Yes/No không lấy được thông tin.
+- **Câu Yes/No vẫn là câu hỏi hợp lệ.** *Do you mean the login page?* lấy thông tin (có/không) và làm rõ nghĩa rất tốt. Nếu bài đang luyện **câu hỏi mở**, ghi "chưa dùng mẫu mục tiêu" — **không** ghi là sai ngữ pháp.
+- **Câu xác nhận không bắt buộc phải có dấu hỏi.** *Let me check: you need it by Friday.* là một lần xác nhận đúng. *You want me to fix it?* là câu hỏi xác nhận khẩu ngữ, cũng đúng.
 - Không đưa câu điều kiện loại 3 hay đảo ngữ vào bài sửa — ngoài phạm vi chặng 3.
 - Nếu người học đã vững: rút ngắn 15.1 và 15.2, dành thời gian cho 15.5 và 15.6.

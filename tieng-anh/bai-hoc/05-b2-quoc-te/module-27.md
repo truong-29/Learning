@@ -9,7 +9,7 @@
 Sau 6 phiên, bạn có thể:
 
 1. Trình bày một đề xuất theo cấu trúc **tình huống → lựa chọn → khuyến nghị**
-2. So sánh ít nhất 3 lựa chọn theo cùng một bộ tiêu chí
+2. So sánh **2 lựa chọn** theo cùng một bộ tiêu chí (bài thực hành làm 2; mục 3 phương án là mức mở rộng nếu bạn có đủ dữ kiện)
 3. Phản đối ý kiến người khác mà không làm mất quan hệ
 4. Nói đề xuất của mình trong 2 phút, có mở, có thân, có kết
 5. Trả lời câu hỏi phản biện mà không phòng thủ và không bịa số liệu
@@ -54,7 +54,7 @@ Một đề xuất ở mức B2 luôn có ba phần. Đọc bảng rồi viết 
 | Phần | Trả lời câu hỏi | Cụm mở đầu |
 |---|---|---|
 | Tình huống | Chúng ta đang ở đâu, vấn đề là gì? | At the moment, we ... / The problem we have is ... |
-| Lựa chọn | Có những đường nào? | We have two options. / One option is ..., another is ... |
+| Lựa chọn | Có những đường nào? | We have two options. / One option is ..., another is ... (nếu có 3, dùng *A third option is…*) |
 | Khuyến nghị | Tôi chọn gì, vì sao? | I'd recommend ... because ... / My suggestion is to ... |
 
 **Lưu ý:** thiếu phần "tình huống" là lỗi phổ biến nhất. Người nghe không biết vấn đề thì không đánh giá được khuyến nghị.
@@ -136,7 +136,7 @@ Viết 3 tiêu chí của bạn ra giấy.
 
 Điền bằng cụm ngắn. Cột cuối ghi **A** hoặc **B** hoặc **hòa**.
 
-**Quan trọng:** không cần A thắng mọi tiêu chí. Đề xuất thật thường có đánh đổi.
+**Quan trọng:** đề xuất thật **thường** có đánh đổi — nhưng **không bắt buộc**. Một lựa chọn có thể trội hơn ở cả 3 tiêu chí bạn đã chọn. Khi đó bảng vẫn đúng; ghi rõ *"A trội hơn ở cả 3 tiêu chí — đây là lựa chọn rõ ràng, không phải đánh đổi"*.
 
 ### Bước 3 — Nói phần so sánh (15 phút)
 
@@ -161,7 +161,7 @@ Mỗi lượt một yêu cầu: nói xong tiêu chí 1, rồi tiêu chí 2, rồ
 ### Tiêu chí nhận xét
 
 - 3 tiêu chí đo được, không phải tính từ chung
-- Bảng có ít nhất một tiêu chí mà lựa chọn bạn **không** chọn thắng — thể hiện đánh đổi thật
+- Bảng ghi đúng bên nào hơn ở **từng** tiêu chí. Nếu lựa chọn bạn chọn thắng cả 3, ghi rõ là **lựa chọn rõ ràng, không đánh đổi** — vẫn đạt. Nếu có đánh đổi thật, nêu được nó
 - Bản ghi âm dùng cấu trúc so sánh, không chỉ nêu tính từ
 
 ### Biến thể kiểm tra chuyển giao
@@ -212,33 +212,38 @@ Chọn **hai** câu bạn thấy tự nhiên nhất. Đây là hai câu bạn s�
 
 Tình huống: đồng nghiệp đề xuất chuyển toàn bộ tài liệu dự án sang một công cụ mới, bắt đầu từ tuần sau.
 
-Ghi âm **6 lượt**, bạn đóng cả hai vai:
+Ghi âm **7 lượt**, bạn đóng cả hai vai, **mỗi lượt một người nói**:
 
-1. Đồng nghiệp nêu đề xuất
-2. Bạn thừa nhận điểm hợp lý (một câu)
-3. Bạn nêu lo ngại cụ thể (một câu)
-4. Đồng nghiệp bảo vệ đề xuất
-5. Bạn đề nghị bước nhỏ hơn hoặc hỏi thêm dữ liệu
-6. Đồng nghiệp phản hồi
+| Lượt | Ai | Nội dung |
+|---:|---|---|
+| 1 | Đồng nghiệp | Nêu đề xuất |
+| 2 | Bạn | Thừa nhận điểm hợp lý (một câu) |
+| 3 | Đồng nghiệp | Giải thích thêm lý do họ muốn làm |
+| 4 | Bạn | Nêu lo ngại cụ thể (một câu) |
+| 5 | Đồng nghiệp | Bảo vệ đề xuất |
+| 6 | Bạn | Đề nghị bước nhỏ hơn hoặc hỏi thêm dữ liệu |
+| 7 | Đồng nghiệp | Phản hồi |
 
-Mỗi lượt chỉ một câu. Không nói liền ba câu.
+**Vì sao 7 lượt, không phải 6:** bản trước có **lượt 2 và 3 liền nhau đều của Bạn** (thừa nhận, rồi nêu lo ngại) — hai phát ngôn liên tiếp của cùng một người **không phải hai lượt**, vì không có lần đổi người nói. Bảng trên chèn một lượt của đồng nghiệp vào giữa, nên mỗi lượt đổi người.
+
+**Mỗi lượt một câu hỏi hoặc một ý** — không gộp ba câu hỏi vào một lượt. Lượt 3 và 5 (của đồng nghiệp) có thể một hoặc hai câu ngắn vì đó là lời giải thích, không phải chuỗi câu hỏi.
 
 ### Sản phẩm cần nộp
 
 - Danh sách cụm phản đối ghi từ bài mẫu
 - 2 câu bạn chọn
-- Bản ghi âm 6 lượt
+- Bản ghi âm **7 lượt**, mỗi lượt một người nói
 
 ### Tiêu chí nhận xét
 
 - Không dùng `You're wrong` hoặc từ phủ định trực tiếp vào người
 - Có ít nhất một câu thừa nhận điểm của người kia **trước** khi phản đối
 - Lo ngại nêu **cụ thể** (thời gian, chi phí, rủi ro), không chỉ "tôi không thích"
-- Giọng điệu không leo thang qua 6 lượt
+- Giọng điệu không leo thang qua 7 lượt; mỗi lượt một người nói
 
 ### Biến thể kiểm tra chuyển giao
 
-Đổi tình huống: sếp (không phải đồng nghiệp) đề xuất điều bạn thấy rủi ro. Làm lại 6 lượt trong 8 phút. Với sếp, mức bất đồng nên **nhẹ hơn** và cần nhiều câu hỏi hơn.
+Đổi tình huống: sếp (không phải đồng nghiệp) đề xuất điều bạn thấy rủi ro. Làm lại **7 lượt** trong 8 phút, vẫn mỗi lượt một người nói. Với sếp, mức bất đồng nên **nhẹ hơn** và cần nhiều câu hỏi hơn.
 
 ---
 
@@ -267,9 +272,21 @@ Viết câu đầy đủ, mức B2. Không viết gạch đầu dòng ở bướ
 
 ### Bước 2 — Cắt từ thừa (8 phút)
 
-Đọc lại 8 câu và cắt các cụm không mang thông tin: `I think that maybe`, `actually`, `just`, `kind of`, `a little bit`.
+Đọc lại 8 câu và cắt các cụm **không mang thông tin** trong ngữ cảnh của bạn.
 
-Nhiệm vụ duy nhất: mỗi câu còn **một** ý. Nếu một câu có hai ý, tách hoặc bỏ một.
+| Cụm | Khi nào **nên cắt** | Khi nào **giữ** |
+|---|---|---|
+| `I think that maybe` | khi bạn thật sự có khuyến nghị rõ | khi bạn đang nêu giả thuyết chưa kiểm |
+| `actually` | khi chỉ để lấp chỗ | khi bạn **đính chính** điều vừa nói |
+| `just` | khi chỉ làm nhẹ câu | khi nghĩa là "chỉ" (*just one file*) |
+| `kind of` / `a little bit` | khi làm mờ một khuyến nghị cần rõ | khi bạn thật sự muốn nói "một phần" |
+
+**Đừng xóa `maybe`/`just` một cách máy móc.** Chúng mang nghĩa thật trong nhiều câu:
+
+- *Maybe we should wait for the test results.* → nêu khả năng, **giữ**
+- *It's just a config change.* → "chỉ là", **giữ**
+
+Nhiệm vụ chính: mỗi câu còn **một** ý. Nếu một câu có hai ý, tách hoặc bỏ một.
 
 ### Bước 3 — Nói 2 phút, ghi âm (15 phút)
 

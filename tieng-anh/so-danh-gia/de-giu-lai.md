@@ -1,38 +1,25 @@
-# Đề giữ lại để đánh giá
+# Sổ đề giữ để đánh giá — nay là một phần của sổ đề chung
 
-> Sổ này chỉ chứa đề **CHƯA GẶP**. Dùng để đánh giá thật, không dùng để luyện.
+> **Đã gộp.** Từ bản này, mọi trạng thái đề (dự trữ · đã nhìn · đã luyện · đã đánh giá) ghi trong **một** sổ: `so-on/de-luyen.md`.
 
-## Quy tắc
+## Vì sao gộp
 
-1. **Chỉ ghi đề chưa làm.** Nếu đã làm ở bất kỳ phiên nào → ghi vào `so-on/de-luyen.md`, không ghi ở đây.
-2. **Không mở đề trước khi làm bài.** Mở sổ này chỉ khi bắt đầu phiên đánh giá.
-3. **Ghi ngày dùng** để biết đề nào đã tiêu.
-4. **Nếu hết đề chưa gặp**: ghi "thiếu dữ liệu" và dừng. Không lấy đề đã nhớ để báo đạt.
+Trước đây file này là sổ riêng "chỉ chứa đề chưa gặp", còn `so-on/de-luyen.md` là sổ "đề đã luyện" với luật cấm ghi bài đánh giá. Hai luật đối nghịch dẫn tới: cùng một đề phải ghi hai nơi, hoặc module này bảo ghi sổ A, module khác bảo ghi sổ B.
 
-## Danh sách đề giữ lại
+Nay **một sổ**, **một luật**. Đọc `so-on/de-luyen.md` để biết cách ghi.
 
-| # | Nguồn | Kỹ năng | Đề / mã | Đã dùng? | Ngày dùng | Ghi chú |
-|---|---|---|---|---|---|---|
-| — | — | — | Chưa có đề nào | — | — | Cần bổ sung khi vào chặng 6 |
+## Điều quan trọng nhất vẫn giữ
 
-## Cách bổ sung
+**Đề `dự trữ` (chưa mở, chưa thấy nội dung) mới dùng được cho đánh giá "đề chưa gặp".** Đã `đã nhìn`, `đã luyện` hoặc `đã đánh giá` thì không quay lại "chưa gặp".
 
-Khi vào chặng 6 (mô-đun 31), chọn đề từ nguồn chính thức S18 (IELTS Academic sample tasks) và ghi vào bảng trên **trước khi làm**.
+**Được đi thẳng từ `dự trữ` sang `đã đánh giá`** khi làm đề mới lần đầu ở chế độ đánh giá. Không bắt phải luyện trước.
 
-Mỗi đề cần ghi:
+## Liên kết
 
-- Nguồn (S18 hoặc nguồn khác có trong `NGUYEN-TAI-LIEU.md`)
-- Kỹ năng (Listening / Reading / Writing Task 1 / Writing Task 2 / Speaking)
-- Mã hoặc tên đề
-- Điều kiện làm bài (thời gian, có ngắt không)
-
-## Phân biệt với sổ luyện
-
-| Sổ | Mục đích |
-|---|---|
-| `so-on/de-luyen.md` | Đề đã dùng để luyện — ghi lại để không dùng lại khi đánh giá |
-| `so-danh-gia/de-giu-lai.md` | Đề **chưa gặp** — chỉ mở khi đánh giá thật |
+- Sổ đề chung: `so-on/de-luyen.md`
+- Kế hoạch nguồn và pool: `so-danh-gia/KE-HOACH-TAI-NGUYEN.md`
+- Danh mục nguồn: `NGUON-TAI-LIEU.md`
 
 ## Ghi chú
 
-Đề tự soạn (mô phỏng) có thể dùng để luyện nhưng phải ghi nhãn `mô phỏng`, **không** ghi vào sổ này như đề thi chuẩn hóa.
+File này giữ lại để các liên kết cũ không hỏng. **Không ghi đề vào đây nữa.**

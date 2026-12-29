@@ -216,16 +216,25 @@ Cũng không nói "Yes, I am" khi câu hỏi bắt đầu bằng Do. Câu hỏi 
 
 ### Bước 3 — Câu hỏi có từ hỏi (7 phút)
 
-Thêm từ hỏi vào đầu, phần còn lại **giữ nguyên** như câu hỏi Do/Does:
+Thêm từ hỏi vào đầu câu hỏi Do/Does đã có:
 
 ```
 Where do you work?
 What time does the standup start?
-Who do you report to?
 How often do you deploy?
 ```
 
-Đây chính là phần còn thiếu ở phiên 02.4: lúc đó bạn chỉ hỏi được bằng be ("Where is your desk?"). Giờ bạn hỏi được về **hành động** ("Where do you work?").
+**Nhưng không phải câu hỏi nào cũng cần do/does.** Ba loại, đừng trộn:
+
+| Loại | Dạng | Ví dụ | Trả lời |
+|---|---|---|---|
+| Có động từ thường | Wh + do/does + S + V? | *Where do you work?* | thông tin |
+| Có **be** hoặc **modal** | Wh + be/modal + S + …? | *Where is your desk?* · *Where can I find the doc?* | thông tin |
+| Hỏi **chủ ngữ** | Who/What + V? — **không** do/does | *Who approves this?* · *Who reports to Nam?* | người/vật làm việc đó |
+
+*Who approves this?* — **không** nói *Who does approve this?*. Ở đây *who* đã là chủ ngữ, nên không cần trợ động từ.
+
+Đây chính là phần còn thiếu ở phiên 02.4: lúc đó bạn chỉ hỏi được bằng be ("Where is your desk?"). Giờ bạn hỏi được về **hành động** ("Where do you work?") và về **người làm** ("Who approves this?").
 
 ### Bước 4 — Viết 6 câu hỏi, trả lời và làm bài tập D04 (15 phút)
 
@@ -363,14 +372,16 @@ Từ dàn ý, viết 6 câu ở hiện tại đơn. Yêu cầu:
 - ít nhất **1 câu** có trạng từ tần suất
 - ít nhất **1 câu** phủ định
 
-Mẫu câu (không chép, chỉ xem cấu trúc):
+Mẫu câu (không chép, chỉ xem cấu trúc) — **mẫu này chỉ minh họa 3/4 yêu cầu**, thiếu câu he/she thứ hai:
 
 ```
-I start work at 8:30.
-I usually check email first.
-My team has a standup at 9:30.
-My manager doesn't work on Fridays.
+I start work at 8:30.                      ← có giờ
+I usually check email first.               ← có trạng từ tần suất (chưa có giờ — chấp nhận)
+My team has a standup at 9:30.             ← he/she/it (my team = it) + giờ
+My manager doesn't work on Fridays.        ← he/she/it + phủ định (chưa có giờ)
 ```
+
+**Bạn phải tự thêm**: câu he/she thứ hai **và** giờ cho mọi câu. Mẫu không đủ — đây là chỗ dễ bị chấm oan nếu chỉ chép mẫu.
 
 Viết câu 1, đọc to, rồi mới viết câu 2.
 
@@ -424,9 +435,11 @@ Xong việc 1 mới sang việc 2.
 
 Bạn viết và nói **4 câu hỏi** để hỏi Hùng về lịch của anh ấy. Yêu cầu:
 
-1. Ít nhất **2 câu** dùng **Does** (hỏi về Hùng)
+1. Ít nhất **2 câu** dùng **Do you** (hỏi trực tiếp Hùng)
 2. Ít nhất **1 câu** có từ hỏi (What time / Where / When / How often)
 3. Ít nhất **1 câu** ở dạng phủ định hoặc hỏi về việc Hùng **không** làm
+
+**Vì sao là *Do you*, không phải *Does Hùng*:** bạn đang nói **trực tiếp với** Hùng, nên chủ ngữ là *you*. *Does Hung…?* chỉ dùng khi bạn nói **về** Hùng với người thứ ba — ví dụ "Does Hung work from home on Fridays?". Cả hai đều đúng, nhưng khác người nghe; chọn theo việc bạn đang nói với ai.
 
 Sau đó, đóng vai Hùng và **trả lời cả 4 câu** bằng thông tin ở trên.
 
@@ -455,8 +468,11 @@ Ghi vào `so-danh-gia/module-05.md`:
 
 ### Tiêu chí nhận xét
 
-- 4/4 câu hỏi đúng trật tự Do/Does, động từ không -s sau does
-- Có ít nhất 2 câu dùng Does, ít nhất 1 câu có từ hỏi
+- 4/4 câu hỏi đúng trật tự câu hỏi; động từ không -s sau do/does
+- Có ít nhất 2 câu dùng **Do you** (hỏi trực tiếp Hùng), ít nhất 1 câu có từ hỏi
+- Nếu viết thêm câu **Does + he/she** để **hỏi người khác về Hùng**, câu đó cũng đúng — đó vẫn là **câu hỏi trực tiếp, chỉ khác người được hỏi** (*Does Hung work from home?*). **Câu hỏi gián tiếp** là chuyện khác: *Can you tell me **if Hung works** from home?*
+
+  **Đọc kỹ chỗ dễ sai:** trong mệnh đề `if Hung works`, động từ **vẫn chia** — `works` giữ -s vì chủ ngữ là *Hung*, ngôi thứ ba số ít. Cái thay đổi chỉ là **trật tự**: mệnh đề trần thuật (chủ ngữ trước, động từ sau), **không đảo** trợ động từ như câu hỏi trực tiếp. **Không** đổi động từ về nguyên mẫu.
 - Câu trả lời khớp thông tin cho sẵn (8:30, 9:30, thứ Sáu, không cuối tuần)
 - Không đọc lại câu mẫu — câu phải do bạn tạo
 

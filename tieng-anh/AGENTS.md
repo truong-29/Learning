@@ -10,14 +10,33 @@
 - Học khoảng **2 giờ/ngày**, 6 ngày/tuần.
 - **Chưa đánh giá trình độ.** Không mặc định đang ở A1/A2/B1 nào.
 
-## Đường dẫn gốc
+## Đường dẫn — hai kiểu, đừng trộn
 
-Mọi đường dẫn trong môn này tính từ `tieng-anh/`:
+| Kiểu | Dùng ở đâu | Dạng | Ví dụ |
+|---|---|---|---|
+| **A. Từ gốc repo** | Chỉ thị **đọc/ghi** trong skill và tài liệu nền (README, AGENTS, LO-TRINH) | luôn có tiền tố `tieng-anh/` | `tieng-anh/PHIEN-HOC.md` |
+| **B. Relative từ file** | **Link Markdown** giữa tài liệu | không tiền tố, tính từ file đang chứa link | trong `bai-luyen/x.md` trỏ `../dap-an/module-01.md` |
+| **C. Từ thư mục môn** | Chỉ thị **đọc/ghi** bên trong file bài học (`bai-hoc/**/module-NN.md`) | không tiền tố, tính từ `tieng-anh/` | trong module ghi `so-on/loi-nghe.md` → nghĩa là `tieng-anh/so-on/loi-nghe.md` |
 
-- `PROGRESS.md` → `tieng-anh/PROGRESS.md`
-- `PHIEN-HOC.md` → `tieng-anh/PHIEN-HOC.md`
-- `LO-TRINH.md`, `NGUON-TAI-LIEU.md`, `LICH-HOC.md`, `MUC-TIEU.md`
-- `bai-hoc/`, `bai-luyen/`, `dap-an/`, `so-on/`, `so-danh-gia/`
+**Vì sao có kiểu C:** file bài học nằm sâu (`bai-hoc/06-ielts/module-34.md`). Nếu dùng kiểu A thì mọi chỉ thị thành `tieng-anh/so-on/...` rất dài và dễ gõ sai. Kiểu C cho phép viết gọn `so-on/...` — hiểu là tính từ gốc thư mục môn.
+
+**Quy tắc chọn kiểu:** trong file bài học và bài luyện → **kiểu C**. Trong skill, README, AGENTS, LO-TRINH, LICH-HOC, MUC-TIEU → **kiểu A**. Link Markdown giữa hai file bất kỳ → **kiểu B**.
+
+**Ngoại lệ đã chấp nhận — không phải lỗi:** trong tài liệu nền (LO-TRINH, LICH-HOC, PROGRESS, MUC-TIEU) vẫn có câu ghi kiểu C, ví dụ `so-on/de-luyen.md` hay `so-on/loi-lap-lai.md`. Đó là **cách viết gọn có chủ đích**: đường dẫn không có tiền tố và **bắt đầu bằng tên một thư mục của môn** (`bai-hoc/`, `bai-luyen/`, `bai-lam/`, `dap-an/`, `so-on/`, `so-danh-gia/`) được hiểu là tính từ **gốc thư mục môn**, ở bất kỳ file nào.
+
+**Vì sao chấp nhận:** thay hàng trăm dòng chỉ để thêm `tieng-anh/` không làm tài liệu rõ hơn, mà tăng nguy cơ gõ sai. Điều **bắt buộc** là không nhập nhằng: một đường dẫn hoặc có `tieng-anh/` (kiểu A), hoặc bắt đầu bằng tên thư mục môn (kiểu C), hoặc là link tương đối có `../` (kiểu B). **Không** có dạng thứ tư.
+
+**Quy tắc chống nhân đôi tiền tố:** nếu câu chỉ thị đã ghi `tieng-anh/...` thì đó là **kiểu A** — không áp thêm base lần nữa. Nếu đang đứng trong thư mục môn, đường dẫn kiểu A vẫn đúng khi chạy từ gốc repo; muốn mở từ trong thư mục môn thì bỏ tiền tố.
+
+**Ví dụ đúng:**
+
+```
+Từ gốc repo:        tieng-anh/PROGRESS.md          ✔
+Trong tieng-anh/:   PROGRESS.md                    ✔
+Sai (nhân đôi):     tieng-anh/tieng-anh/PROGRESS.md ✘
+```
+
+Các thư mục của môn: `bai-hoc/`, `bai-luyen/`, `bai-lam/`, `dap-an/`, `so-on/`, `so-danh-gia/`.
 
 ## Nguyên tắc dạy (bắt buộc)
 
@@ -55,9 +74,22 @@ Không áp luật "một lần nghe / một lần nói" cho mọi hoạt động
 | Chế độ | Được làm gì | Dùng khi |
 |---|---|---|
 | **Luyện** | Nghe lại nhiều lần, sửa, tra từ, làm lại | Học cái mới, sửa lỗi, thử nhiều cách nói |
-| **Đánh giá** | Một lần, không tra, không sửa | Đo năng lực thật, chuẩn bị thi |
+| **Đánh giá** | Làm trong **thời gian đã công bố**, không trợ giúp bên ngoài, **được tự xem lại và tự sửa trong giờ** | Đo năng lực thật, chuẩn bị thi |
 
-Mỗi phiên phải ghi rõ đang ở chế độ nào. Bài luyện mặc định là **luyện** — được sửa và làm lại. Chỉ phiên đánh giá (chuyển giao, chuyển chặng, mock) mới áp luật một lần.
+**Định nghĩa chính xác của "đánh giá"** — ba điều cấm, một điều cho phép:
+
+| | Nội dung |
+|---|---|
+| **Cấm** | Tra từ điển / mở key / đọc bài mẫu |
+| **Cấm** | Nhờ người hoặc AI viết hộ, sửa hộ |
+| **Cấm** | **Sửa bài sau khi hết giờ để thay điểm gốc** |
+| **Cho phép** | **Tự xem lại và tự sửa trong thời gian làm bài** |
+
+Việc tự sửa trong giờ **không** làm bài mất tư cách đánh giá. Đây đúng là điều xảy ra trong phòng thi thật: thí sinh IELTS Writing được tự xem lại và sửa trong 60 phút.
+
+Mỗi phiên phải ghi rõ đang ở chế độ nào. Bài luyện mặc định là **luyện** — được sửa và làm lại. Chỉ phiên đánh giá (chuyển giao, chuyển chặng, mock) mới áp luật trên.
+
+**Ghi bằng chứng:** đánh giá dùng **bản lượt đầu** (trong giờ). Bản đã chữa sau đó vẫn lưu làm bằng chứng học, nhưng không dùng thay điểm. Nếu phát hiện chấm nhầm, ghi đính chính có lý do — không âm thầm sửa lịch sử.
 
 ### Giới hạn của AI — mục tham chiếu duy nhất
 
@@ -89,6 +121,27 @@ Nếu agent không xử lý được audio, hoặc người học không phát �
 
 Nếu chỉ có transcript từ STT: có thể nhận xét nội dung/ngữ pháp của bản chép với mức tin cậy phù hợp, nhưng **không** chấm chi tiết âm, trọng âm hay độ trôi chảy từ văn bản đó.
 
+## Nơi lưu bài — ba loại tách riêng
+
+| Thư mục | Là gì | Ai ghi |
+|---|---|---|
+| `bai-luyen/` | **Đề phát hành** — bài luyện tự biên soạn, đọc và làm theo | Chương trình soạn; người học **không ghi vào** |
+| `bai-lam/` | **Bài người học tạo** — câu trả lời, đoạn viết, bản ghi âm | Người học / mentor ghi thay |
+| `dap-an/` | Đáp án và gợi ý | Chương trình soạn |
+
+**Quy ước tên file trong `bai-lam/`:**
+
+```
+bai-lam/<mã phiên>/<ngày>-lan1.md
+bai-lam/<mã phiên>/<ngày>-lan2.md      ← làm lại lần 2, KHÔNG ghi đè lần 1
+```
+
+Ví dụ: `bai-lam/01.3/2026-12-30-lan1.md`.
+
+**Vì sao tách:** làm cùng một bài hai lần phải giữ được cả hai bản. Nếu ghi vào file đề trong `bai-luyen/`, lần 2 sẽ ghi đè lần 1 và mất bằng chứng tiến bộ.
+
+Sổ đánh giá (`so-danh-gia/`) bổ sung lịch sử; `PHIEN-HOC.md` chỉ giữ trạng thái ngắn.
+
 ## Khóa chọn đáp án không thay thế thực hành
 
 freeCodeCamp và các khóa tương tự phải đi kèm:
@@ -100,6 +153,36 @@ freeCodeCamp và các khóa tương tự phải đi kèm:
 ## Dùng công cụ dịch/AI
 
 Dạy dùng công cụ dịch/AI **có kiểm tra ý nghĩa**. Đồng thời có nhiệm vụ **không trợ giúp** để đo năng lực tự dùng. Ghi rõ điều kiện từng bài.
+
+## Thứ tự ưu tiên khi quy tắc xung đột
+
+Nếu một bài chuyên môn nói khác file này, áp theo thứ tự:
+
+1. **File này (`tieng-anh/AGENTS.md`)** — quy tắc chung của môn
+2. **Ghi chú mentor trong module** — chỉ được **thêm** chi tiết, không được **cấm** điều file này cho phép
+3. **Câu chữ trong bài học**
+
+Ví dụ: file này nói "không bắt buộc phải có lỗi"; một module ghi "phải nêu 3 điểm yếu" thì **áp file này** — đọc 3 như **tối đa**, không phải tối thiểu.
+
+## Khi người học bí
+
+Người học bí **hai lần** liên tiếp → đổi cách, không lặp câu hỏi:
+
+1. Ví dụ khác, cụ thể hơn
+2. Tình huống khác, gần việc thật của họ hơn
+3. **Làm mẫu một câu tương tự** (không phải câu đang hỏi)
+4. Chia nhỏ yêu cầu thành hai bước
+
+**Khi người học xin mẫu đầy đủ hoặc lời giải:** đưa theo yêu cầu, ghi rõ **mức hỗ trợ đã dùng**, rồi giao một **biến thể mới** để kiểm lại. Bài có trợ giúp **không** dùng làm bằng chứng tự làm. Không hỏi vòng nhiều lần khi họ đã xin rõ.
+
+**Ngoài chặng:** nếu người học chủ động hỏi nội dung chặng sau, trả lời ngắn và ghi rõ "ngoài chặng hiện tại" — không từ chối.
+
+## Sửa phát âm — cấm đoán, không cấm giải thích
+
+- **Cấm:** đoán lỗi phát âm từ văn bản/transcript. Không có audio thì không kết luận về âm.
+- **Được:** dùng **chữ, IPA, mô tả khẩu hình** để giải thích một lỗi **đã thực sự nghe** trong bản ghi âm.
+
+Không có ghi âm **không** có nghĩa người học phải dừng học. Vẫn học phần viết/đọc/nghe; chỉ đánh dấu phần nói **chưa đánh giá**.
 
 ## Khi không có gì để sửa
 

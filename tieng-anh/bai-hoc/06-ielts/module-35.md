@@ -9,13 +9,13 @@
 Sau 6 phiên, bạn có thể:
 
 1. Trả lời 8 câu hỏi Part 1 tự nhiên, mỗi câu 2–3 câu, không đọc như học thuộc
-2. Nói liền 2 phút theo cue card Part 2, có mở–thân–kết
+2. Nói liền mạch theo cue card Part 2 trong **1–2 phút**, có mở–thân–kết
 3. Trả lời 6 câu Part 3 có so sánh, dự đoán và lý do
 4. Duy trì hội thoại 10 lượt khi có câu hỏi tiếp nối bất ngờ
 5. Tự chấm một bài ghi âm theo **bốn tiêu chí chấm Speaking**, ghi rõ phần nào không đánh giá được
 6. Làm một lượt mock Part 1 + 2 + 3, ghi âm đầy đủ
 
-**Điều kiện qua mô-đun:** có ít nhất 4 bản ghi âm mới; có ít nhất một bản được tự nhận xét theo bốn tiêu chí; mỗi nhận xét ghi rõ phần nào không đánh giá được. Nếu không có bản ghi âm nào, mô-đun **chưa hoàn thành** — không thay bằng nhận xét văn bản.
+**Điều kiện qua mô-đun:** có ít nhất 4 bản ghi âm mới; có ít nhất một bản được tự nhận xét theo bốn tiêu chí; mỗi nhận xét ghi rõ phần nào **không đánh giá được nếu có**. Nếu không có bản ghi âm nào, mô-đun **chưa hoàn thành** — không thay bằng nhận xét văn bản.
 
 ## Kiến thức nền
 
@@ -86,6 +86,8 @@ Mọi nhận xét là **ước lượng**. Ba phần bắt buộc:
 ## Cách học mô-đun này
 
 Mỗi phiên 45–55 phút. **Mỗi phiên phải có ít nhất một bản ghi âm.** Không có ghi âm thì phiên đó chỉ là luyện, không phải bằng chứng.
+
+**Ngoại lệ so với khung 45–55:** **35.5 = 60 phút** (tự chấm bốn tiêu chí, cần thời gian nghe lại). Các phiên còn lại nằm trong khung: 35.1 (50), 35.2 (45), 35.3 (55), 35.4 (50), 35.6 (55).
 
 Chuẩn bị trước phiên 35.1: kiểm tra thiết bị ghi âm, tạo thư mục lưu, đặt tên tệp theo mẫu `35.1-part1-lan1.m4a`.
 
@@ -170,9 +172,9 @@ Không thay bằng việc viết câu trả lời ra giấy. Viết ra giấy l�
 
 ### Bước 1 — Cấu trúc 2 phút (10 phút)
 
-Part 2: bạn nhận một cue card có 3–4 gợi ý, có **1 phút chuẩn bị** (được ghi giấy), rồi nói **2 phút**.
+Part 2: bạn nhận một cue card có 3–4 gợi ý, có **1 phút chuẩn bị** (được ghi giấy), rồi nói **1–2 phút**. Khuyến khích nói gần 2 phút, nhưng **không** bắt đúng 120 giây.
 
-Cấu trúc an toàn:
+Cấu trúc an toàn (**khung luyện**, không phải luật chấm):
 
 | Phần | Thời gian | Việc |
 |---|---|---|
@@ -180,7 +182,7 @@ Cấu trúc an toàn:
 | Thân | 80–90 giây | Đi qua từng gợi ý trên card, mỗi gợi ý 2–3 câu |
 | Kết | 15–20 giây | Một câu nói vì sao điều đó quan trọng với bạn |
 
-Điều quan trọng: **đi hết các gợi ý trên card**. Bỏ một gợi ý là mất điểm ở tiêu chí 1 (nếu tính theo cách chấm nội dung) và làm phần nói ngắn đi.
+Điều quan trọng: **cố đi hết các gợi ý trên card** — vì đó là cách giữ cho phần nói đủ dài và có mạch. Nhưng bỏ một gợi ý **không** tự mất điểm ở một "tiêu chí nội dung": Speaking chỉ có bốn tiêu chí, và tiêu chí 1 là **Fluency and Coherence**, không phải Task Response. Cái mất điểm là nói ngắn, ý rời rạc, lặp lại — không phải đếm số bullet đã nói.
 
 ### Bước 2 — Tự soạn một cue card (10 phút)
 
@@ -197,11 +199,11 @@ and explain why it [quan trọng với bạn].
 
 Chọn chủ đề công việc thật: một công cụ bạn dùng hằng ngày, một dự án đáng nhớ, một kỹ năng bạn mới học.
 
-### Bước 3 — Chuẩn bị 1 phút, nói 2 phút, ghi âm (15 phút)
+### Bước 3 — Chuẩn bị 1 phút, nói 1–2 phút, ghi âm (15 phút)
 
-Bấm giờ đúng 1 phút chuẩn bị. Ghi ra giấy **chỉ từ khóa**, tối đa 6 từ. Không viết câu hoàn chỉnh — viết câu rồi đọc là mất tự nhiên.
+Bấm giờ 1 phút chuẩn bị. Ghi ra giấy **từ khóa** — khung luyện gợi ý **tối đa 6 từ**, nhưng đây là **khung luyện**, không phải luật chấm: ghi 7 từ không bị trừ điểm. Mục đích là không viết câu hoàn chỉnh, vì viết câu rồi đọc là mất tự nhiên.
 
-Rồi bấm giờ 2 phút, nói, ghi âm. Không dừng khi hết ý — dùng câu vòng (`What I mean is...`, `Another thing about this is...`) để đi tiếp.
+Rồi bấm giờ, nói **1–2 phút**, ghi âm. Khuyến khích gần 2 phút; nếu hết ý trước 2 phút thì dùng câu vòng (`What I mean is...`, `Another thing about this is...`) để đi tiếp — nhưng không cần ép cho đúng 120 giây.
 
 Ghi lại thời gian nói thực tế.
 
@@ -216,17 +218,17 @@ Nghe lại. Ghi bốn con số:
 
 ### Sản phẩm cần nộp
 
-- Bảng cấu trúc 2 phút
+- Bảng cấu trúc bài nói Part 2
 - Cue card tự soạn
-- Giấy ghi từ khóa (6 từ)
+- Giấy ghi từ khóa
 - Bản ghi âm + bốn con số
 
 ### Tiêu chí nhận xét
 
-- Nói được ít nhất 90 giây, lý tưởng là gần 120
-- Đi hết các gợi ý
-- Giấy chuẩn bị chỉ có từ khóa, không có câu hoàn chỉnh
-- Có câu kết
+- Nói được ít nhất 90 giây, lý tưởng là gần 120 — đây là **mục tiêu luyện**, không phải ngưỡng chấm
+- Cố đi hết các gợi ý; thiếu một gợi ý **không** tự mất điểm, miễn phần nói vẫn mạch và đủ dài
+- Giấy chuẩn bị dùng từ khóa, không đọc câu hoàn chỉnh
+- Có câu kết (khuyến khích, không bắt buộc)
 - Không đọc
 
 ### Nếu nói chưa đủ 90 giây
@@ -253,12 +255,14 @@ Part 3 hỏi những câu không có đáp án đúng: *"Do you think people wil
 
 | Động tác | Câu hỏi kích hoạt | Cách triển khai |
 |---|---|---|
-| **Nêu quan điểm** | Do you think...? | Một câu khẳng định, không "maybe" |
+| **Nêu quan điểm** | Do you think...? | Một câu khẳng định rõ, rồi giải thích |
 | **Giải thích** | Why? | Nói cơ chế: nếu A thì B |
 | **So sánh** | How is it different from...? | Nêu một điểm khác, kèm ví dụ |
 | **Dự đoán** | Will... in the future? | Nói xu hướng + điều kiện (`if... then...`) |
 
-Mỗi câu trả lời Part 3 nên có ít nhất **hai** trong bốn động tác.
+Mỗi câu trả lời Part 3 nên có ít nhất **hai** trong bốn động tác — đây là **khung luyện**, không phải luật chấm.
+
+**Về *maybe*:** nói dè dặt đúng nghĩa là hoàn toàn hợp lệ. *"Maybe, but I think..."* hay *"It might be, though I'd say..."* vẫn là quan điểm — không bị trừ điểm. Điều cần tránh chỉ là trả lời mà **không có ý kiến nào cả**; khi đó mới nên thêm một câu khẳng định.
 
 ### Bước 3 — Sáu câu hỏi, trả lời và ghi âm (25 phút)
 
@@ -276,7 +280,7 @@ Nghe lại. Với mỗi câu trả lời, ghi bạn đã dùng động tác nào
 |---|---|---|---|---|
 | … | … | … | … | … |
 
-Câu nào chỉ có một dấu ✓ là câu mỏng. Ghi lại câu số mấy.
+Câu nào chỉ có một dấu ✓ là câu mỏng — ghi lại câu số mấy **nếu có**. Không có câu nào mỏng cũng là kết quả hợp lệ, không bịa ra câu yếu cho đủ bảng.
 
 ### Sản phẩm cần nộp
 
@@ -287,8 +291,8 @@ Câu nào chỉ có một dấu ✓ là câu mỏng. Ghi lại câu số mấy.
 
 ### Tiêu chí nhận xét
 
-- Mỗi câu trả lời có ít nhất hai động tác
-- Có ít nhất một câu có dự đoán kèm điều kiện (`if`)
+- Mỗi câu trả lời dùng được từ hai động tác trở lên (khung luyện)
+- Có câu dự đoán kèm điều kiện (`if`) **nếu đề cho phép** — không bắt buộc phải có
 - Không câu nào chỉ trả lời một từ hoặc một câu
 - Bảng đánh dấu trung thực
 
@@ -326,13 +330,23 @@ Nếu không có ai và không ghi sẵn được: dùng danh sách 10 câu hỏ
 
 ### Bước 3 — Hội thoại 10 lượt, ghi âm (20 phút)
 
-Ghi âm toàn bộ. Mười lượt: 5 câu hỏi, 5 câu trả lời (hoặc 10 cặp nếu người kia cũng nói).
+Ghi âm toàn bộ. **Mười lượt người nói**, định nghĩa rõ:
+
+| Cách bố trí | Tổng lượt | Ghi chú |
+|---|---:|---|
+| Bạn tự hỏi + tự trả lời (đóng hai vai) | **10** | 5 lượt hỏi + 5 lượt đáp |
+| Có người thật hỏi, bạn đáp | **10** | 5 lượt người hỏi + 5 lượt bạn đáp |
+| Có người thật, cả hai nói thêm | **10** | vẫn 10 lượt, không phải "10 cặp" |
+
+**Không** dùng hai đơn vị cùng lúc. Chọn **một** cách và ghi rõ ở đầu bản ghi âm.
 
 Luật:
 
 - Không biết câu hỏi tiếp theo là gì
 - Được hỏi lại một lần
 - Hạn chế im lặng quá 5 giây (quy ước luyện, không phải luật chấm)
+
+**Giới hạn của bằng chứng:** nếu bạn tự ghi âm cả hai vai (tự hỏi + tự đáp), đó là bằng chứng **tạo câu**, **không** phải **tương tác ứng biến** — câu hỏi vẫn do chính bạn nghĩ ra, kể cả khi đã che. Muốn có bằng chứng tương tác cần người/mentor thật đặt câu hỏi tiếp nối **chưa biết trước** dựa trên câu bạn vừa nói. Không có thì ghi `chưa kiểm tương tác ứng biến` — không điền "đạt". Giọng đều không phải bằng chứng đọc giấy.
 
 ### Bước 4 — Nghe lại, đếm (5 phút)
 
@@ -343,7 +357,7 @@ Ghi bốn con số:
 3. Số lần im lặng dài (ghi theo quan sát, không phải ngưỡng chấm)
 4. Số lần bạn nói "I don't know" rồi dừng (không triển khai)
 
-Con số 4 là quan trọng: nói "không biết" rồi **triển khai** là kỹ năng tốt; nói "không biết" rồi **dừng** là lỗi.
+Con số 4 là quan trọng: nói "không biết" rồi **triển khai** là kỹ năng tốt; nói "không biết" rồi **dừng** là lỗi. Nhưng nếu cả 10 lượt bạn đều trả lời trôi chảy và **không** có lần nào phải nói "không biết", đó là kết quả tốt — ghi 0 và không bịa tình huống cho đủ số.
 
 ### Sản phẩm cần nộp
 
@@ -355,9 +369,10 @@ Con số 4 là quan trọng: nói "không biết" rồi **triển khai** là k�
 ### Tiêu chí nhận xét
 
 - Đủ 10 lượt
-- Có ít nhất một lần hỏi lại đúng cách (nếu cần)
+- Có ít nhất một lần hỏi lại đúng cách **nếu cần**; không cần hỏi lại cũng đạt
 - Hạn chế im lặng dài (quy ước luyện)
-- Nói "không biết" mà vẫn triển khai được ít nhất một lần
+- Nói "không biết" mà vẫn triển khai được — **nếu có lần nào**; không có lần nào cũng đạt
+- Ghi rõ chế độ: có người thật hỏi (có bằng chứng tương tác) hay tự hỏi (ghi `chưa kiểm tương tác ứng biến`)
 
 ---
 
@@ -369,7 +384,7 @@ Con số 4 là quan trọng: nói "không biết" rồi **triển khai** là k�
 
 Đọc lại bốn tiêu chí ở phần "Kiến thức nền". Rồi đọc file "Speaking key assessment criteria" trên S19 nếu mở được.
 
-Ghi lại: với mỗi tiêu chí, **một** điều bạn làm được và **một** điều bạn chưa làm được, dựa trên các bản ghi âm đã có.
+Ghi lại: với mỗi tiêu chí, **một** điều bạn làm được và **một** điều bạn chưa làm được **nếu có**, dựa trên các bản ghi âm đã có. Ghi **tất cả** điểm đã kiểm; **có thể là 0** — nếu chưa quan sát được điểm yếu nào ở tiêu chí đó, ghi *"không phát hiện điểm yếu trong phạm vi đã kiểm"*.
 
 ### Bước 2 — Nghe lại một bản ghi âm cũ (10 phút)
 
@@ -378,6 +393,8 @@ Chọn bản ghi âm ở phiên 35.2 (Part 2) hoặc 35.3 (Part 3). Nghe **hai**
 - Lần 1: chỉ nghe, không ghi
 - Lần 2: nghe và ghi lại thời điểm (giây thứ mấy) của chỗ ngập ngừng, chỗ sai ngữ pháp, chỗ phát âm khó nghe
 
+**Ba bản bằng chứng, không gộp:** `bản lượt nói đầu (trong giờ)` · `lượt nói/ghi âm thêm (nếu có)` · `bản sau khi đã chữa`. Nhận xét và điểm lấy từ **bản nói đầu**; bản chữa vẫn lưu làm bằng chứng học, **không** dùng thay điểm. Nếu phát hiện chấm nhầm: bổ sung **đính chính có lý do**, không âm thầm sửa lịch sử.
+
 ### Bước 3 — Tự chấm theo bốn tiêu chí (25 phút)
 
 Với **mỗi** tiêu chí, ghi đúng ba dòng:
@@ -385,9 +402,11 @@ Với **mỗi** tiêu chí, ghi đúng ba dòng:
 ```
 Tiêu chí: [tên]
 Bằng chứng: [giây thứ mấy + điều xảy ra]
-Nhận xét: [điểm mạnh / điểm yếu cụ thể]
+Nhận xét: [điểm mạnh / điểm yếu cụ thể, hoặc "không phát hiện điểm yếu trong phạm vi đã kiểm"]
 Không đánh giá được: [điều gì, vì sao]
 ```
+
+Dòng "không đánh giá được" chỉ cần khi **thật sự** có phần chưa kiểm được. Nếu tiêu chí đó đã đủ bằng chứng, ghi *"không có phần nào chưa kiểm được"* — không bịa ra một giới hạn cho đủ mẫu.
 
 Ví dụ dòng "không đánh giá được":
 
@@ -420,7 +439,7 @@ Rồi viết vào `so-danh-gia/module-35.md`:
 ### Tiêu chí nhận xét
 
 - Mỗi tiêu chí có **thời điểm cụ thể** trong bản ghi âm
-- Mỗi tiêu chí có dòng "không đánh giá được"
+- Mỗi tiêu chí ghi rõ phần không đánh giá được **nếu có** (không có thì ghi "không có phần nào chưa kiểm được")
 - Không có điểm số nào ghi như điểm thật
 - Có kiểm tra rõ bản ghi âm có nghe rõ hay không
 
@@ -452,12 +471,14 @@ Nếu tự soạn: ghi nhãn `mô phỏng` — không phải đề chuẩn hóa.
 Thứ tự đúng như đề thật:
 
 1. Part 1: 5 câu, khoảng 4 phút
-2. Part 2: 1 phút chuẩn bị, 2 phút nói
+2. Part 2: 1 phút chuẩn bị, nói **1–2 phút** (khuyến khích gần 2 phút, không bắt đúng 120 giây)
 3. Part 3: 4 câu, khoảng 4 phút
 
 Ghi âm **liên tục** cả ba phần, không cắt. Không nghe lại giữa chừng.
 
 Nếu có người đóng giám khảo: tốt nhất. Nếu không: ghi âm câu hỏi trước rồi phát.
+
+**Giới hạn của bằng chứng:** tự ghi âm câu hỏi rồi tự trả lời là bằng chứng **tạo câu**, không phải **tương tác ứng biến** — câu hỏi do chính bạn chọn nên không đo được phản hồi thật. Muốn có bằng chứng tương tác cần người/mentor thật hỏi tiếp câu **chưa biết trước**. Không có thì ghi `chưa kiểm tương tác ứng biến` trong `so-danh-gia/module-35.md`. Giọng đều không phải bằng chứng đọc giấy.
 
 ### Bước 4 — Nghe lại và tự chấm (15 phút)
 
@@ -467,9 +488,10 @@ Thêm ba dòng bắt buộc ở cuối `so-danh-gia/module-35.md`:
 
 - `Bản ghi âm:` có / không
 - `Chất lượng ghi âm:` nghe rõ / nhiễu / không rõ
-- `Phần chưa đánh giá:` ...
+- `Phần chưa đánh giá:` ... — ghi rõ tương tác ứng biến nếu không có người thật hỏi; nếu đã có người thật và nghe rõ, ghi *"không có phần nào bắt buộc để trống"*
+- `Chế độ:` người thật hỏi / tự ghi câu hỏi — nếu tự ghi, thêm `chưa kiểm tương tác ứng biến`
 
-Và một câu: *"Nếu phải sửa một điều duy nhất, tôi sửa: ___."*
+Và một câu: *"Nếu phải sửa một điều duy nhất, tôi sửa: ___."* Nếu không thấy điểm nào cần sửa, ghi *"chưa thấy điểm nào cần sửa trong phạm vi đã kiểm"* — không bịa một điểm yếu cho đủ mẫu.
 
 ### Sản phẩm cần nộp
 
@@ -484,13 +506,13 @@ Và một câu: *"Nếu phải sửa một điều duy nhất, tôi sửa: ___."
 - Ghi âm liên tục, không cắt
 - Đủ ba phần, đúng thời lượng gần đúng
 - Mỗi tiêu chí có bằng chứng theo giây
-- Có ghi rõ phần không đánh giá được
+- Phần không đánh giá được ghi **nếu thật sự có** (không có thì ghi "không có phần nào chưa kiểm được")
 
 ### Điều kiện qua mô-đun 35
 
 - Ít nhất 4 bản ghi âm mới: 35.1, 35.2, 35.3, 35.6
 - Có ít nhất một bảng tự chấm bốn tiêu chí
-- Mỗi nhận xét ghi rõ phần không đánh giá được
+- Mỗi nhận xét ghi rõ phần không đánh giá được **nếu có**
 - Mock Part 1 + 2 + 3 hoàn thành, ghi âm liên tục
 
 **Nếu không có bản ghi âm nào:** mô-đun **chưa hoàn thành**. Ghi `Speaking: chưa đánh giá` và bố trí phiên bù. Không thay bằng nhận xét trên văn bản.
@@ -507,7 +529,10 @@ Và một câu: *"Nếu phải sửa một điều duy nhất, tôi sửa: ___."
 - **Không hứa band.** Không nói "nói thế này là 6.5 Speaking".
 - **Bốn tiêu chí, trọng số bằng nhau.** Không tự thêm tiêu chí, không gộp Fluency với Pronunciation.
 - **Không suy Speaking từ Writing.** Viết tốt không phải bằng chứng nói tốt, và ngược lại.
-- **Bài luyện khác bài đánh giá.** Nói lại nhiều lần, sửa, ghi lại → bài luyện. Chỉ lượt nói một lần, không cắt, mới dùng làm bằng chứng.
+- **Bài luyện khác bài đánh giá.** Ba mức, đừng gộp:
+  - **Bài đánh giá Speaking:** nói **một lượt liền, không cắt**, không trợ giúp bên ngoài. **Được tự sửa lời mình đang nói** (tự sửa một hai lần là chuyện bình thường khi nói) — việc này **không** làm mất tư cách đánh giá.
+  - **Bài luyện:** nói lại nhiều lần, dừng ghi âm giữa chừng, nghe lại rồi nói lại, hoặc viết trước để đọc.
+  - **Bản chữa sau giờ:** lưu **riêng**, không thay bản nói trong giờ và không thay điểm gốc.
 - **Đề đã dùng không dùng lại để đánh giá.** Câu hỏi Part 1 đã luyện thì không còn là "chưa gặp".
 - **Đề tự soạn là mô phỏng.** Ghi nhãn, không gọi là đề chuẩn hóa.
 

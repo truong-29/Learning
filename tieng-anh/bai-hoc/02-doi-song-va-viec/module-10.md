@@ -125,7 +125,13 @@ Viết 2 câu so sánh hai công cụ mà **đồng nghiệp bạn** đang cân 
 
 **Bất quy tắc:** good → the best, bad → the worst.
 
-Luôn có **the** phía trước.
+**Về `the`:** thường có *the* khi so sánh nhất đứng trước danh từ (*the fastest query*). Nhưng **không phải lúc nào cũng có**:
+
+- *This is **my best** tool.* — dùng *my*, không dùng *the*
+- *It works **best** with Chrome.* — trạng từ, không có *the*
+- *Which build is **fastest**?* — câu hỏi, thường bỏ *the*
+
+Với bài này, dùng **the** cho 6 câu ở Bước 3 — đó là **mẫu đang luyện**, không phải luật tuyệt đối của tiếng Anh.
 
 ### Bước 2 — Sáu câu mẫu (10 phút)
 
@@ -155,10 +161,11 @@ Nói 6 câu, ghi âm.
 
 ### Tiêu chí nhận xét
 
-- Có **the** ở mọi câu
+- Có **the** ở cả 6 câu (mẫu luyện của bài)
 - Đúng dạng **-est** hoặc **most**
 - Có phạm vi so sánh rõ
 - Không dùng *most fastest*
+- Nếu bạn viết *my best tool* hoặc *works best*, đó **không phải lỗi** — chỉ là khác mẫu luyện; ghi rõ
 
 ### Biến thể kiểm tra chuyển giao
 
@@ -251,7 +258,7 @@ Viết 2 câu mới dùng **much** và **many** về một dự án khác với 
 | 1 | Nêu hai lựa chọn | We are comparing A and B. |
 | 2 | Ưu điểm A | A is faster than B. |
 | 3 | Ưu điểm B | B is easier to learn than A. |
-| 4 | Nhược điểm | A needs more setup time. |
+| 4 | **Nhược điểm** — của **A**, của **B**, hoặc của **cả hai** (chọn một, ghi rõ là của ai) | A needs more setup time than B. *(nhược điểm của A)* |
 | 5 | Kết luận tạm | Both work, but A fits our team better. |
 
 ### Bước 2 — Đoạn mẫu (10 phút)
@@ -260,11 +267,13 @@ Viết 2 câu mới dùng **much** và **many** về một dự án khác với 
 We are comparing MySQL and PostgreSQL for the new service.
 MySQL is faster for simple read queries.
 PostgreSQL is more reliable for complex data types.
-MySQL is easier to set up for our team.
+MySQL needs more setup work than PostgreSQL.        ← nhược điểm của A
 Both work, but PostgreSQL fits our project better.
 ```
 
 Đọc to. Nhận xét: mỗi câu so sánh **một tiêu chí**, không gộp nhiều tiêu chí.
+
+> **Câu 4 của đoạn mẫu là nhược điểm của A** (MySQL), không phải lợi điểm của A. Bản trước ghi *"MySQL is easier to set up"* — đó là **lợi điểm**, trái với khung. Đã sửa để mẫu đạt đúng khung.
 
 ### Bước 3 — Viết đoạn 5 câu (12 phút)
 
@@ -288,8 +297,9 @@ Nói đoạn 5 câu không nhìn giấy. Ghi âm.
 
 ### Tiêu chí nhận xét
 
-- Đủ 5 câu theo khung
-- Mỗi câu so sánh một tiêu chí rõ
+- Đủ 5 câu theo khung: câu 1 nêu hai lựa chọn, câu 2–4 **so sánh theo tiêu chí**, câu 5 kết luận
+- Câu 4 là **nhược điểm** và ghi rõ của **A**, của **B**, hay của **cả hai** — cả ba đều đạt
+- **Câu 2–4** mỗi câu so sánh một tiêu chí rõ (câu 1 và 5 không bắt buộc phải là câu so sánh)
 - Có ít nhất 2 dạng so sánh hơn
 - Kết luận không nói "both are good" mà có chọn hướng
 
@@ -389,6 +399,19 @@ Ghi vào `so-danh-gia/module-10.md`:
 | Dùng đúng much / many / a lot of / some / any | | |
 | Mô tả và so sánh hai lựa chọn | | |
 | Giải thích lựa chọn có lý do | | |
+
+### Sản phẩm cần nộp
+
+- Bản ghi âm phần nói ở Phần 2
+- Bảng tự đánh giá ở Phần 3 đã điền, có bằng chứng từng dòng
+
+### Tiêu chí nhận xét
+
+- Dùng đúng **so sánh hơn** và **so sánh nhất**, kể cả bất quy tắc
+- Phân biệt được **much/many/some/any** theo loại danh từ và loại câu
+- Mỗi câu so sánh nêu **một tiêu chí**, không gộp
+- Có phạm vi so sánh rõ (*in our team*, *this month*)
+- Nếu không có ghi âm: phần nói ghi **chưa đánh giá**
 
 ### Điều kiện qua mô-đun 10
 

@@ -93,7 +93,7 @@ Truong Nguyen
 
 ### Bước 3 — So sánh hai email (10 phút)
 
-Trả lời bằng cách ghi vào `bai-luyen/11-cau-truc-email.md`:
+Trả lời bằng cách ghi vào `bai-lam/11.1/<ngày>-lan1.md`:
 
 1. Email nào dùng *Hi*, email nào dùng *Dear*? Vì sao?
 2. Email nào có họ tên đầy đủ ở phần kết? Vì sao?
@@ -137,8 +137,19 @@ Ghi chú quan trọng:
 
 - **Dear Ms. Brown** — dùng *Ms.* khi không biết người đó đã kết hôn hay chưa. An toàn nhất với phụ nữ.
 - **Dear Sir or Madam** chỉ dùng khi thật sự không biết tên. Nếu biết tên thì dùng tên.
-- **Cheers** chỉ dùng với người thân, không dùng với khách hàng.
+- **Cheers** phù hợp với người thân/đồng nghiệp quen. Với khách hàng **lần đầu**, chọn *Best regards* an toàn hơn — đây là **khuyến nghị phong cách**, không phải luật ngữ pháp.
 - **Yours faithfully** đi với *Dear Sir or Madam*; **Yours sincerely** đi với *Dear Mr. / Ms. + tên*. Đây là cặp cố định trong tiếng Anh thư tín.
+
+**Bảng trên là gợi ý, không phải luật.** Quan hệ **một mình không quyết định** mức trang trọng. Cùng một team lead, hai email khác nhau:
+
+```
+Hi Nam,                      ← việc gấp, trao đổi hằng ngày
+Dear Mr. Nam,                ← thông báo chính thức, có người ngoài đọc cùng
+```
+
+Cả hai đều đúng. Điều quyết định là **ngữ cảnh**: ai còn đọc email, có ghi vào hồ sơ không, bạn đang xin việc hay đang báo lỗi lúc 2 giờ sáng.
+
+**Vì vậy đừng chấm "đúng mức trang trọng" như một đáp án duy nhất.** Chấm theo: lựa chọn đó có **nhất quán với ngữ cảnh bạn nêu** không.
 
 ### Bước 2 — Bốn cặp mở / kết (10 phút)
 
@@ -153,7 +164,7 @@ Viết 4 cặp mở – kết cho 4 người nhận:
 
 Đọc to 4 cặp. Với mỗi cặp, tự hỏi: nếu mình là người nhận, mình thấy thế nào? Quá thân hay quá lạnh?
 
-Ghi lại 1 cặp bạn thấy **chưa chắc** và lý do.
+Ghi lại **mọi** cặp bạn thấy chưa chắc, kèm lý do — **có thể là 0**. Nếu cả 4 cặp đều rõ, ghi *"đã kiểm cả 4, không có cặp nào chưa chắc"*.
 
 ### Bước 4 — Viết 1 email rất ngắn dùng cặp đã chọn (5 phút)
 
@@ -162,16 +173,16 @@ Chọn cặp số 3 (khách hàng nước ngoài), viết 1 email 3 câu: mở, 
 ### Sản phẩm cần nộp
 
 - 4 cặp mở / kết
-- 1 ghi chú về cặp chưa chắc
+- Ghi chú về các cặp chưa chắc (có thể ghi "không có")
 - 1 email ngắn dùng cặp số 3
 
 ### Tiêu chí nhận xét
 
-- Đúng mức trang trọng ở 3/4 cặp
-- Không dùng *Cheers* cho khách hàng
-- Không dùng *Dear Sir or Madam* khi đã biết tên
+- Mỗi cặp **nhất quán với ngữ cảnh bạn nêu** (không chấm theo một đáp án cố định)
+- **Khuyến nghị an toàn** (không phải lỗi nếu chọn khác): với khách hàng **lần đầu**, tránh *Cheers* — dùng *Best regards* hoặc *Kind regards*. Với khách quen trao đổi nhanh, *Cheers* vẫn dùng được; ghi rõ quan hệ
+- **Khuyến nghị an toàn:** không dùng *Dear Sir or Madam* khi đã biết tên — dùng tên thì tốt hơn
 - Có dấu phẩy sau lời chào và sau lời kết
-- Email ngắn ở Bước 4 đúng mức trang trọng với khách hàng
+- Email ngắn ở Bước 4 dùng được với khách hàng; nếu bạn chọn *Hi* thay *Dear*, ghi rõ vì sao (ví dụ: khách quen, trao đổi nhanh)
 
 ---
 
@@ -214,8 +225,8 @@ Yêu cầu:
 
 - Subject rõ việc
 - Đủ 4 phần
-- Body 3 câu theo khung
-- Có thời hạn cụ thể
+- Body **3 câu theo khung** (vấn đề · việc cần giúp · thời hạn) — nếu bạn viết 4 câu vì cần thêm ngữ cảnh, ghi rõ lý do; **không** bị trừ tự động
+- Có thời hạn cụ thể, và **phân biệt đúng** *by* / *before* (xem `module-20.md` phiên 20.4)
 
 ### Bước 4 — Tự kiểm (5 phút)
 
@@ -288,7 +299,7 @@ Kiểm 4 thông tin: việc gì, khi nào, bao lâu, kênh nào. Thiếu cái n�
 - Có đủ 4 thông tin: việc, giờ, thời lượng, kênh
 - Chỉ đề nghị 1–2 giờ, không liệt kê dài
 - Dùng **Would ... work for you?** hoặc tương đương lịch sự
-- Có câu hỏi xác nhận ở cuối
+- Có **chức năng xác nhận** trong email — vị trí linh hoạt: có thể là câu hỏi ngay sau giờ đề nghị (như mẫu) hoặc ở cuối. Không bắt buộc vị trí
 
 ---
 
@@ -375,7 +386,9 @@ Viết **2 email**, mỗi email dưới 100 từ:
 1. Email cho anh Nam: mô tả lỗi ngắn, nói bạn sẽ sửa, nêu thời gian dự kiến
 2. Email cho chị Lan: nhờ kiểm tra lại, nêu giờ cụ thể
 
-Hai email phải khác nhau về mức trang trọng phù hợp với từng người.
+Hai email phải **phù hợp với người nhận**. Cả hai đều là đồng nghiệp trong công ty, nên **không bắt buộc** phải khác mức trang trọng — nếu bạn chọn cùng mức (*Hi Nam* / *Hi Lan*), ghi rõ lý do: cùng team, cùng ngữ cảnh nội bộ.
+
+Chỉ khác mức khi có lý do thật: Nam là team lead (cần báo chính thức hơn), Lan là QA cùng nhóm (trao đổi nhanh hơn). Đó là **gợi ý**, không phải luật.
 
 Sau đó viết **1 tin nhắn chat** báo cho team biết lỗi đã được sửa.
 
@@ -391,10 +404,24 @@ Ghi vào `so-danh-gia/module-11.md`:
 | Viết email hẹn gặp đủ 4 thông tin | | |
 | Viết tin nhắn chat ngắn, rõ | | |
 
+### Sản phẩm cần nộp
+
+- **2 email** (cho anh Nam và chị Lan), mỗi email dưới 100 từ
+- **1 tin nhắn chat** báo lỗi đã sửa
+- Bảng tự đánh giá ở Phần 3 đã điền
+
+### Tiêu chí nhận xét
+
+- Mỗi email đủ **4 phần**: subject, greeting, body, closing
+- Mức trang trọng **nhất quán với ngữ cảnh bạn nêu** (cùng mức cũng được nếu có lý do)
+- Body nêu được **lỗi cụ thể**, **việc cần làm**, **thời hạn**
+- Tin nhắn chat dưới 2 dòng, người đọc biết ngay cần làm gì
+- Không dùng *Cheers* cho khách hàng lần đầu
+
 ### Điều kiện qua mô-đun 11
 
 - Viết được 2 loại email đúng mục đích
-- Mức trang trọng khớp với người nhận
+- Mức trang trọng **nhất quán với ngữ cảnh bạn nêu** — không chấm theo một đáp án cố định
 - Không có email nào quá 120 từ
 - Có đủ subject, greeting, body, closing ở cả hai email
 

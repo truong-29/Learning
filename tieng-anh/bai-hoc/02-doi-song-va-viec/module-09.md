@@ -115,6 +115,22 @@ Hai trường hợp khác của **will**:
 - Dự đoán dựa vào cảm giác: *The build will probably fail again.*
 - Hứa: *I'll send you the link after lunch.*
 
+**Đây là xu hướng, không phải luật cấm.** Người bản ngữ vẫn dùng *will* cho việc đã có trong lịch:
+
+```
+I'll review it this afternoon — it's already in my calendar.
+```
+
+Câu trên **không sai**. Nó chỉ khác sắc thái: *will* nghe như lời hứa/cam kết; *I'm going to review it* nghe như đọc kế hoạch. Cả hai đều dùng được, chọn theo điều bạn muốn người nghe cảm nhận.
+
+Tương tự, *I think…* không tự động buộc *will*. Nếu bạn có bằng chứng trước mắt, *going to* vẫn đúng:
+
+```
+I think it's going to fail — the last three builds failed the same test.
+```
+
+Khi làm bài luyện ở đây, **mục tiêu là dùng đúng mẫu đang học**. Nếu bạn chọn khác mẫu mà câu vẫn đúng nghĩa, ghi rõ "khác mẫu luyện" — không ghi là sai ngữ pháp.
+
 **Lưu ý:** **will** không đổi theo ngôi, sau **will** là động từ nguyên mẫu. Phủ định: **won't**.
 
 ### Bước 2 — Ba cặp đối chiếu (8 phút)
@@ -163,7 +179,7 @@ Nói 2 câu có **will** (hứa hoặc quyết định ngay) và 2 câu có **be
 - Đúng 6/8 câu trở lên
 - Sau **will** và **going to** đều là động từ nguyên mẫu
 - Giải thích được vì sao chọn ở 3 câu bất kỳ
-- Không dùng *will* cho kế hoạch đã chốt trong lịch
+- Câu dùng *will* cho việc đã có lịch **vẫn tính đúng** nếu bạn nêu được sắc thái (hứa/cam kết). Chỉ tính là **khác mẫu luyện**, không phải lỗi ngữ pháp
 
 ---
 
@@ -277,12 +293,16 @@ Nói 4 câu đó, ghi âm. Giọng nên nhẹ, có **sorry** hoặc **thanks** �
 
 Một tin nhắn hẹn gặp đủ ý phải có:
 
-| Thông tin | Ví dụ |
-|---|---|
-| Việc gì | a quick call about the login bug |
-| Khi nào | tomorrow at 10 |
-| Bao lâu | about 20 minutes |
-| Ở đâu / kênh nào | Google Meet / room 3B |
+| Thông tin | Ví dụ | Có thể suy từ ngữ cảnh? |
+|---|---|---|
+| Việc gì | a quick call about the login bug | Không — phải nói rõ |
+| Khi nào | tomorrow at 10 | Không — phải nói rõ |
+| Bao lâu | about 20 minutes | **Có**, nếu đây là cuộc gọi định kỳ đã biết độ dài |
+| Ở đâu / kênh nào | Google Meet / room 3B | **Có**, nếu nhóm chỉ dùng một kênh |
+
+**Đây là checklist dùng chung cho cả bài:** Bước 2 (mẫu), Bước 3 (bài viết), Bước 4 (tự kiểm) và Tiêu chí đều dùng **cùng bốn mục này**. Không thêm mục thứ năm ở phần chấm.
+
+Hai mục cuối **được phép suy từ ngữ cảnh** — nếu nhóm bạn luôn họp trên Google Meet 20 phút, không cần ghi lại. Ghi rõ "suy từ ngữ cảnh" thay vì coi là thiếu.
 
 ### Bước 2 — Ba tin nhắn mẫu (10 phút)
 
@@ -321,9 +341,9 @@ Mỗi tin nhắn **dưới 4 dòng**, đủ 4 thông tin ở Bước 1.
 
 ### Tiêu chí nhận xét
 
-- Mỗi tin có đủ 4 thông tin
+- Mỗi tin có đủ 4 thông tin (hoặc ghi rõ mục nào suy từ ngữ cảnh)
 - Không quá 4 dòng
-- Có lời chào và câu hỏi xác nhận ở cuối
+- Có lời chào, **và có chức năng xác nhận** (*Does that work for everyone?* / *Let me know if that suits*) — **vị trí linh hoạt**, không bắt buộc ở cuối
 - Không viết hoa toàn bộ, không dùng quá nhiều dấu chấm than
 
 ### Biến thể kiểm tra chuyển giao
@@ -371,6 +391,20 @@ Ghi vào `so-danh-gia/module-09.md`:
 | Đề nghị và xác nhận giờ họp | | |
 | Đổi lịch lịch sự, có phương án khác | | |
 | Viết tin nhắn hẹn gặp đủ 4 thông tin | | |
+
+### Sản phẩm cần nộp
+
+- Bản ghi âm hội thoại **6 lượt** ở Phần 2 (bạn đóng cả ba vai)
+- Tin nhắn tóm tắt giờ đã chốt, gửi cho cả hai người
+- Bảng tự đánh giá ở Phần 3 đã điền
+
+### Tiêu chí nhận xét
+
+- Đề nghị được giờ họp, xử lý được khi bị từ chối (có phương án khác)
+- Dùng **be going to** cho kế hoạch, **will** cho quyết định ngay/hứa — hoặc nêu được sắc thái nếu chọn khác mẫu
+- Tin nhắn tóm tắt có đủ **giờ, ngày, việc, kênh**
+- Không nói sai giờ/ngày — đây là lỗi nặng trong công việc
+- Nếu không có ghi âm: phần nói ghi **chưa đánh giá**, giữ phần viết làm bằng chứng
 
 ### Điều kiện qua mô-đun 09
 

@@ -102,7 +102,13 @@ When is the daily standup?
 Where can I find the API documentation?
 ```
 
-Ghi chú: dùng **do / does** (mô-đun 05) cho câu hỏi về thói quen và quy trình.
+Ghi chú: dùng **do / does** (mô-đun 05) cho câu hỏi về thói quen và quy trình. Nhưng hai câu cuối **không** dùng do/does, và đó là đúng:
+
+- *Who approves pull requests in this team?* — *who* là **chủ ngữ**, không cần trợ động từ.
+- *Where can I find the API documentation?* — có **modal can**, đảo *can* lên trước chủ ngữ.
+- *When is the daily standup?* — có **be**, đảo *is*.
+
+Chỉ thêm do/does khi câu có **động từ thường** và chủ ngữ không phải từ hỏi.
 
 ### Bước 2 — Cách đáp và hỏi tiếp (8 phút)
 
@@ -131,7 +137,7 @@ Viết 5 câu hỏi bạn muốn hỏi trong tuần đầu ở công ty mới. C
 
 ### Tiêu chí nhận xét
 
-- Đúng trật tự câu hỏi (do / does + chủ ngữ + động từ)
+- Câu hỏi đúng trật tự **theo loại của nó**: có động từ thường → do/does + S + V; có be/modal → đảo be/modal; hỏi chủ ngữ → **không** thêm do/does
 - 5 câu hỏi thuộc 5 chủ đề khác nhau
 - Có ít nhất 2 câu hỏi có Wh-
 - Lý do ưu tiên hợp lý (hỏi trước việc đang chặn công việc)
@@ -157,6 +163,16 @@ Can I say it back to you? You need the report by Thursday.
 
 Ghi chú: **So, ...?** và **Just to confirm, ...?** là hai cách xác nhận tự nhiên nhất.
 
+**Ba cách xác nhận, cả ba đều đúng:**
+
+| Cách | Ví dụ | Dấu hiệu |
+|---|---|---|
+| Hỏi đuôi / hỏi lại | *So, you want me to fix the login page first — is that right?* | có đuôi hỏi |
+| Nói lại bằng lời mình | *Let me check: I need to update the API and then run the tests.* | không có dấu hỏi, vẫn là xác nhận |
+| Hỏi xác nhận trực tiếp | *You want me to fix it?* | khẩu ngữ, lên giọng cuối câu |
+
+Mẫu thứ hai **không** kết thúc bằng câu hỏi mà vẫn xác nhận đúng: người nghe sẽ sửa lại nếu bạn hiểu sai. Đừng đánh dấu nó là sai chỉ vì thiếu dấu hỏi.
+
 ### Bước 2 — Khi nào cần xác nhận (8 phút)
 
 | Tình huống | Nên xác nhận |
@@ -165,7 +181,9 @@ Ghi chú: **So, ...?** và **Just to confirm, ...?** là hai cách xác nhận t
 | Task ngắn, rõ ràng | Không cần |
 | Có thời hạn | Có |
 | Có người phụ trách khác | Có |
-| Nghe qua điện thoại | Luôn có |
+| Nghe qua điện thoại | Nên có |
+
+Đây là **gợi ý theo tình huống**, không phải luật. Có lúc bạn xác nhận một task ngắn vì thấy chưa chắc — hoàn toàn hợp lý.
 
 ### Bước 3 — Viết 4 câu xác nhận (8 phút)
 
@@ -176,9 +194,11 @@ Viết 4 câu xác nhận cho 4 tình huống:
 3. Đồng nghiệp nhờ bạn review một pull request
 4. Bạn nghe không rõ hạn chót của task
 
+Mỗi câu chọn **một trong ba cách** ở Bước 1. Không bắt buộc cả bốn câu đều là câu hỏi.
+
 ### Bước 4 — Nói và ghi âm (4 phút)
 
-Nói 4 câu, ghi âm. Giọng nên lên cuối câu để tạo thành câu hỏi.
+Nói 4 câu, ghi âm. Với câu dạng hỏi, lên giọng cuối câu. Với câu nói lại, giữ giọng xuống và dừng ngắn ở cuối để người kia có chỗ sửa.
 
 ### Sản phẩm cần nộp
 
@@ -187,11 +207,11 @@ Nói 4 câu, ghi âm. Giọng nên lên cuối câu để tạo thành câu hỏ
 
 ### Tiêu chí nhận xét
 
-- Câu xác nhận có dạng câu hỏi ở cuối
-- Nội dung xác nhận khớp với tình huống
-- Không dùng câu khẳng định chắc (*I will fix three bugs*) khi muốn xác nhận
-- Giọng lên ở cuối câu khi ghi âm
-
+- Mỗi câu xác nhận **đúng nội dung** tình huống (đúng việc, đúng hạn)
+- Dùng được ít nhất **hai** trong ba cách ở Bước 1
+- Câu nói lại không có dấu hỏi vẫn được tính nếu người nghe nhận ra đó là lời xác nhận
+- Không dùng câu khẳng định chắc chắn mà **không** có ý xác nhận (*I will fix three bugs.*) khi mục đích là hỏi lại
+- Giọng: câu hỏi lên cuối; câu nói lại xuống cuối
 ### Biến thể kiểm tra chuyển giao
 
 Viết 2 câu xác nhận cho một tình huống **chưa luyện**: đồng nghiệp nhờ bạn kiểm tra một bản build trên môi trường staging vào chiều nay.
@@ -297,8 +317,9 @@ Yêu cầu: có ít nhất 2 câu hỏi lại và 2 câu xác nhận.
 
 Nghe lại bản ghi âm. Ghi vào `so-on/loi-lap-lai.md`:
 
-- 1 chỗ bạn nghe không rõ ở bản ghi âm
-- 1 câu bạn nói chưa tự nhiên
+- **Mọi** chỗ bạn nghe không rõ — **có thể là 0**
+- **Mọi** câu bạn thấy chưa tự nhiên — **có thể là 0**
+- Nếu không có gì, ghi 1 dòng: *"đã nghe lại, không phát hiện chỗ nào cần ghi"* — đó là kết quả hợp lệ
 
 ### Sản phẩm cần nộp
 
@@ -337,18 +358,25 @@ Không nhìn tài liệu, nói:
 
 Làm hai việc:
 
-**Việc 1 — Hội thoại 10 lượt (ghi âm, bạn đóng cả hai vai):**
+**Việc 1 — Hội thoại onboarding (ghi âm, bạn đóng cả hai vai):**
 
-1. Chào và tự giới thiệu
-2. Hỏi về task được giao
-3. Xác nhận lại hạn chót
-4. Hỏi cách chạy app ở máy local
-5. Hỏi lại một từ chưa rõ
-6. Nói việc bạn đang làm
-7. Hỏi ai review pull request
-8. Hỏi lịch standup
-9. Xác nhận lại bước tiếp theo
-10. Kết thúc
+Đây là **checklist 7 việc bạn phải làm**, tách khỏi phản hồi của team lead. Đừng đếm chức năng thành lượt.
+
+**Checklist — việc người học cần thực hiện:**
+
+| # | Việc của bạn |
+|---:|---|
+| 1 | Chào và tự giới thiệu |
+| 2 | Hỏi về task được giao |
+| 3 | Xác nhận lại hạn chót |
+| 4 | Hỏi cách chạy app ở máy local |
+| 5 | Hỏi lại một từ chưa rõ |
+| 6 | Nói việc bạn đang làm + hỏi ai review PR + hỏi lịch standup (ba câu ngắn) |
+| 7 | Xác nhận bước tiếp theo và kết thúc |
+
+**Đếm lượt thực tế:** một lượt người nói là **một phát ngôn của một người** — không phụ thuộc việc người kia có đáp lại hay không. Đếm tổng số phát ngôn trong bản ghi âm, ghi con số thật.
+
+**Không có ngưỡng lượt cố định cho phiên này.** Số lượt phụ thuộc bạn đóng vai team lead trả lời bao nhiêu lần; một hội thoại tự nhiên thường rơi vào **10–16 lượt**. Điều được chấm là **phủ đủ 7 việc** trong checklist, không phải đạt một con số lượt.
 
 **Việc 2 — Viết 1 email ngắn (dưới 90 từ)** cho team lead tóm tắt: bạn đã hiểu task gì, làm gì trước, khi nào.
 
@@ -362,8 +390,22 @@ Ghi vào `so-danh-gia/module-12.md`:
 | Hỏi về quy trình, công cụ | | |
 | Xác nhận việc cần làm | | |
 | Hỏi lại khi chưa rõ | | |
-| Hội thoại onboarding 10 lượt | | |
+| Hội thoại onboarding — đủ **7 việc** trong checklist, ghi tổng lượt thực tế | | |
 | Email tóm tắt dưới 90 từ | | |
+
+### Sản phẩm cần nộp
+
+- Bản ghi âm hội thoại onboarding ở Phần 2 (đủ **7 việc**, ghi rõ tổng lượt thực tế)
+- 1 email tóm tắt dưới 90 từ
+- Bảng tự đánh giá ở Phần 3 đã điền
+
+### Tiêu chí nhận xét
+
+- Hội thoại phủ đủ **7 việc** trong checklist; ghi đúng tổng lượt thực tế (không ép một con số cố định)
+- Câu hỏi đúng trật tự **theo loại của nó** (động từ thường / be / modal / hỏi chủ ngữ)
+- Có ít nhất 1 câu xác nhận và 1 câu hỏi lại
+- Email tóm tắt nêu được: hiểu task gì, làm gì trước, khi nào
+- Nếu không có ghi âm: phần nói ghi **chưa đánh giá**; phần viết vẫn chấm
 
 ### Điều kiện qua chặng 2
 

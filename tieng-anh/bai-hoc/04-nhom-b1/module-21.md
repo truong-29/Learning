@@ -12,7 +12,7 @@ Sau 6 phiên, bạn có thể:
 2. Đồng ý và nêu lý do đồng ý, không chỉ nói "I agree"
 3. Không đồng ý một cách lịch sự, không làm người khác mất mặt
 4. Giải thích lý do bằng because, since, that's why
-5. Thảo luận một lựa chọn kỹ thuật trong 8 lượt, có phản hồi lại ý người khác
+5. Thảo luận một lựa chọn kỹ thuật trong 9 lượt, có phản hồi lại ý người khác
 
 **Điều kiện qua mô-đun:** thảo luận được một lựa chọn **chưa luyện**, nêu ý kiến có lý do, phản hồi ý người khác, và đổi ý hoặc giữ ý có giải thích — trong 8 lượt nói.
 
@@ -106,7 +106,11 @@ Không nhìn tài liệu: nêu 2 ý kiến, một chắc một mềm, mỗi ý k
 | Đồng ý, thêm ý | That's a good point. And I'd add that ... | Cách phổ biến nhất trong họp |
 | Đồng ý một phần | I agree with the first part, but ... | Trung thực và vẫn lịch sự |
 
-Điều tối kỵ: nói "I agree" rồi im. Trong họp tiếng Anh, đồng ý mà không nêu lý do thường bị hiểu là không có ý kiến.
+**`I agree.` ngắn không phải lỗi.** Trong họp thật, người bản ngữ vẫn nói *I agree.* rồi thôi — nhất là khi ý kiến trước đã rõ và không cần thêm.
+
+Điều bài này **luyện** là **nêu lý do**, vì đó là kỹ năng bạn cần khi phải bảo vệ ý kiến. Ghi rõ: nếu bạn chỉ nói *I agree.* thì đó là **chưa dùng mẫu mục tiêu**, **không** phải lỗi ngữ pháp hay lỗi giao tiếp.
+
+Lý do nên luyện: trong họp tiếng Anh, người nói ít thường bị cho là không có ý kiến — đây là **gợi ý chiến lược**, không phải luật ngôn ngữ.
 
 Ba cách nêu lý do đồng ý:
 
@@ -124,7 +128,9 @@ Viết 5 câu đồng ý với 5 ý kiến sau. Mỗi câu phải có lý do ri�
 4. "Code review should be done within one day."
 5. "We need a rollback plan for every deployment."
 
-Điều kiện: ít nhất 1 câu dùng "I agree with the first part, but ..." để thể hiện đồng ý một phần. Không dùng "I agree" đơn độc ở bất kỳ câu nào.
+Điều kiện: ít nhất 1 câu dùng *I agree with the first part, but ...* để thể hiện đồng ý một phần.
+
+**Nếu bạn thật sự đồng ý hoàn toàn với cả 5 ý kiến**, hãy viết 5 câu đồng ý hoàn toàn và ghi rõ "không có ý nào tôi đồng ý một phần". **Không bịa** chỗ không đồng ý để đủ yêu cầu — đây là quy tắc chung của khóa.
 
 ### Bước 4 — Đóng vai nhanh (5 phút)
 
@@ -137,9 +143,9 @@ Mentor nêu 2 ý kiến mới. Bạn đồng ý và nêu lý do bằng lời, kh
 
 ### Tiêu chí nhận xét
 
-- Không câu nào chỉ có "I agree"
+- Mỗi câu có lý do (mục tiêu luyện); câu chỉ có *I agree.* được ghi "chưa dùng mẫu", **không** ghi sai
 - Lý do phù hợp với ý kiến, không lạc chủ đề
-- Có ít nhất 1 câu đồng ý một phần
+- Có ít nhất 1 câu đồng ý một phần **nếu bạn thật sự không đồng ý hoàn toàn** ở ý nào đó
 
 ### Biến thể kiểm tra chuyển giao
 
@@ -220,10 +226,19 @@ Không nhìn tài liệu: một câu không đồng ý lịch sự, đủ ba bư
 |---|---|---|
 | because | giữa câu | We chose PostgreSQL because we need strong consistency. |
 | since | đầu câu hoặc giữa | Since the team knows MySQL, we kept it. |
-| that's why | câu riêng, sau kết quả | The service is read-heavy. That's why we added a cache. |
+| that's why | câu riêng, **đứng trước kết quả** | The service is read-heavy. **That's why** we added a cache. |
 | so | nối nguyên nhân → kết quả | The load doubled, so we moved to a bigger instance. |
 
 Khác biệt tinh tế: **since** đặt đầu câu thường ngụ ý "vì điều này đã rõ/đã biết". **because** trung tính hơn. Ở mức B1 chỉ cần dùng đúng, chưa cần khác biệt hóa.
+
+**`that's why` khác `because` ở chiều:** *because* đứng trước **nguyên nhân**; *that's why* đứng trước **kết quả** và nối với nguyên nhân vừa nói.
+
+```
+We added a cache **because** the service is read-heavy.   ← nguyên nhân sau because
+The service is read-heavy. **That's why** we added a cache.  ← kết quả sau that's why
+```
+
+Đừng viết *That's why the service is read-heavy, we added a cache* — sai chiều.
 
 Cấu trúc lý do mạnh trong họp kỹ thuật: lý do + bằng chứng.
 
@@ -279,40 +294,43 @@ Tình huống: nhóm bạn phải chọn giữa **hai lựa chọn** cho một v
 
 Sau đó chọn một phía và viết **3 lý do**, mỗi lý do 1 câu đầy đủ.
 
-### Bước 3 — Đóng vai 8 lượt (20 phút)
+### Bước 3 — Đóng vai **9 lượt** (20 phút)
 
-Đóng vai với mentor. Mỗi lượt **một** câu. Bạn đóng cả hai vai nếu không có mentor, nhưng phải ghi âm và đổi giọng rõ.
+Đóng vai với mentor. Mỗi lượt **một** phát ngôn của một người — **không** bắt mỗi lượt đúng một câu. Bạn đóng cả hai vai nếu không có mentor, nhưng phải ghi âm và đổi giọng rõ.
 
-```
-Lượt 1 (bạn): nêu lựa chọn bạn nghiêng về + 1 lý do
-Lượt 2 (mentor): phản hồi, nêu một lo ngại
-Lượt 3 (bạn): ghi nhận lo ngại + trả lời
-Lượt 4 (mentor): nêu lựa chọn còn lại + 1 lý do
-Lượt 5 (bạn): nêu điểm bạn đồng ý ở phía kia
-Lượt 6 (mentor): hỏi "What would change your mind?"
-Lượt 7 (bạn): trả lời điều kiện đổi ý
-Lượt 8 (bạn): tóm tắt 2 câu — chốt gì, còn mở gì
-```
+| Lượt | Ai | Chức năng |
+|---:|---|---|
+| 1 | Bạn | Nêu lựa chọn bạn nghiêng về + 1 lý do |
+| 2 | Mentor | Phản hồi, nêu một lo ngại |
+| 3 | Bạn | Ghi nhận lo ngại + trả lời |
+| 4 | Mentor | Nêu lựa chọn còn lại + 1 lý do |
+| 5 | Bạn | Nêu điểm bạn đồng ý ở phía kia |
+| 6 | Mentor | Hỏi *What would change your mind?* |
+| 7 | Bạn | Trả lời điều kiện đổi ý |
+| 8 | Mentor | Ghi nhận câu trả lời (một câu ngắn) |
+| 9 | Bạn | Tóm tắt 1–2 câu — chốt gì, còn mở gì |
+
+**Sửa so với bản cũ:** bản trước có lượt 7 và 8 **liền nhau đều của bạn**, và lượt 8 đòi *"tóm tắt 2 câu"* trong khi luật ghi *"mỗi lượt một câu"*. Nay thêm lượt 8 của mentor để đổi người nói, và bỏ giới hạn một câu — đơn vị là **lượt người nói**, không phải số câu.
 
 Lượt 7 là phần khó nhất và quan trọng nhất. Câu trả lời dùng dạng: "If we had more than two clients, I would reconsider." Đây là điều kiện loại 2 ở mức đơn giản — chấp nhận được. Không dùng điều kiện loại 3.
 
 ### Bước 4 — Nghe lại (5 phút)
 
-Nghe bản ghi âm. Ghi ra 1 chỗ bạn phản hồi chưa rõ và 1 chỗ làm tốt.
+Nghe bản ghi âm. Ghi ra **mọi** chỗ bạn phản hồi chưa rõ (**có thể là 0**) và **ít nhất một** chỗ làm tốt.
 
 ### Sản phẩm cần nộp
 
 - Bảng so sánh 2 lựa chọn
 - 3 lý do viết
-- Bản ghi âm 8 lượt
+- Bản ghi âm **9 lượt**
 - Ghi chú tự nhận xét
 
 ### Tiêu chí nhận xét
 
-- Đủ 8 lượt, mỗi lượt đúng chức năng
+- Đủ **9 lượt người nói**, mỗi lượt đúng chức năng và đổi người nói
 - Có ghi nhận ý người khác trước khi phản biện
 - Lượt 7 nêu được điều kiện đổi ý cụ thể
-- Lượt 8 tóm tắt đúng, không thêm ý mới
+- Lượt 9 tóm tắt đúng, không thêm ý mới
 
 ---
 

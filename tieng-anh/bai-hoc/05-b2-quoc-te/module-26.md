@@ -12,7 +12,7 @@ Sau 6 phiên, bạn có thể:
 2. Tách **bằng chứng** khỏi **ý kiến** trong cùng một đoạn
 3. Phân biệt điều tác giả **thật sự viết** với điều bạn **tự suy ra**
 4. Tóm tắt một bài đọc B2 trong 5 câu, không chép câu của tác giả
-5. Đọc một bài C1 ở mức thử thách và nêu rõ phần nào mình chưa hiểu
+5. Đọc một bài C1 ở mức thử thách và nêu rõ phần nào mình chưa hiểu (nếu có)
 
 **Điều kiện qua mô-đun:** đọc một bài **mới**, tóm tắt 5 câu, và tách được ít nhất 2 câu thuộc về tác giả với 2 câu thuộc về suy luận của bạn.
 
@@ -115,7 +115,7 @@ Chọn bài thứ tư **chưa đọc** và tìm luận điểm trong 4 phút. Kh
 
 > Dùng **một** bài trong S11, dài hơn bài ở phiên 26.1.
 
-### Bước 1 — Ba loại bằng chứng (8 phút)
+### Bước 1 — Bốn loại bằng chứng (8 phút)
 
 Đọc bảng, rồi tự nghĩ **một** ví dụ cho mỗi loại (không cần đúng chủ đề bài đọc):
 
@@ -139,12 +139,17 @@ Chọn **2** luận điểm trong bài. Với mỗi luận điểm, ghi bằng c
 | Luận điểm (lời bạn) | Bằng chứng trong bài | Loại bằng chứng | Đủ mạnh? |
 |---|---|---|---|
 | | | | |
+| | | | |
 
 Cột "Đủ mạnh?" trả lời bằng một trong ba: **mạnh / tạm được / yếu**. Phải nêu lý do trong một cụm từ.
+
+**Về cột "Loại bằng chứng":** ghi loại **thật sự có trong bài** — có thể là *số liệu*, *ví dụ cụ thể*, *trích dẫn chuyên gia*, *kinh nghiệm cá nhân*, hoặc **"không có bằng chứng"**. Bài đọc không bảo đảm có đủ cả bốn loại. Nếu bài chỉ có hai loại, ghi hai loại — đó là kết quả đúng.
 
 ### Bước 4 — Nhận xét một chỗ yếu (5 phút)
 
 Chọn **một** luận điểm không có bằng chứng, hoặc có bằng chứng yếu. Viết một câu tiếng Anh nêu điều còn thiếu.
+
+**Nếu bài bạn đọc không có chỗ nào yếu** (mọi luận điểm đều có bằng chứng mạnh), ghi *"bài này không có luận điểm yếu trong phạm vi đã kiểm"* và viết câu nhận xét về **một luận điểm mạnh nhất**: vì sao nó mạnh. Đó là kết quả hợp lệ — **không** bịa ra chỗ yếu.
 
 Gợi ý khung:
 
@@ -161,8 +166,10 @@ The article would be stronger if it included ...
 ### Tiêu chí nhận xét
 
 - Phân biệt đúng `E` và `O` ở ít nhất 80% chỗ đánh dấu
+- Bảng ghi **đúng loại bằng chứng thật sự có trong bài** cho từng luận điểm — kể cả khi bài chỉ có 1–2 loại, hoặc luận điểm **không có** bằng chứng
 - Bảng có loại bằng chứng, không chỉ chép câu
 - Câu nhận xét nêu được **thiếu gì**, không chỉ nói "bài không tốt"
+- **Hoặc**, nếu bài không có luận điểm yếu: câu nhận xét nêu được **vì sao luận điểm mạnh nhất mạnh** (bằng chứng gì, chắc ở đâu). Đây là đường đạt tương đương — **không** bắt bịa ra chỗ yếu
 
 ---
 
@@ -186,25 +193,46 @@ Nguyên tắc: **chỉ tin điều nằm trên trang.** Không tin điều bạn
 
 ### Bước 2 — Đọc lại và tách (15 phút)
 
-Đọc lại bài. Viết **4 câu**, chia rõ hai nhóm:
+Đọc lại bài. Viết **4 câu**, chia rõ **ba** nhóm:
 
 ```
-TÁC GIẢ:
+TÁC GIẢ (bài nói, có thể khác chữ):
 1. ...
 2. ...
 
-SUY LUẬN CỦA TÔI:
+SUY LUẬN CÓ HỖ TRỢ (bài có dữ kiện về chiều đó):
 3. ...
+
+GIẢ THUYẾT CỦA TÔI (bài không cho dữ kiện về chiều đó):
 4. ...
 ```
 
-Với mỗi câu ở nhóm "suy luận", ghi bên cạnh **dấu hiệu** đã khiến bạn nghĩ vậy (một từ, một câu trong bài).
+Với **câu số 3 và câu số 4** trong khung trên, ghi bên cạnh **dấu hiệu** đã khiến bạn nghĩ vậy (một từ, một câu trong bài) — hoặc ghi rõ **"không có dấu hiệu về chiều này"** cho câu giả thuyết.
+
+> **Đọc đúng số:** khung có **ba nhóm** (tác giả · suy luận có hỗ trợ · giả thuyết), nhưng **bốn câu**. "Câu 3 và câu 4" không phải "nhóm 3 và nhóm 4" — nhóm thứ tư không tồn tại.
+
+**Nếu bài không có dữ kiện cho câu 3** (suy luận có hỗ trợ), ghi *"bài này không đủ dữ kiện để suy luận có hỗ trợ"* và để trống **câu 3**. Đó là kết quả đúng, không phải thiếu bài.
 
 ### Bước 3 — Kiểm chéo (10 phút)
 
-Đọc lại 4 câu. Với mỗi câu, trả lời **một** câu hỏi: nếu tôi chỉ đưa trang này cho người khác, họ có tìm thấy câu này trên trang không?
+Đọc lại 4 câu. Với mỗi câu, trả lời **hai** câu hỏi — và phân biệt rõ ba mức:
 
-Nếu không tìm thấy: câu đó thuộc nhóm suy luận. Sửa lại nhóm nếu cần.
+| Mức | Câu hỏi kiểm | Ví dụ |
+|---|---|---|
+| **Ý của tác giả** (diễn đạt lại) | Ý này có trong bài không, dù chữ khác? | Bài: *"Many teams report delays."* → Bạn: *"A lot of teams say they are late."* → **thuộc tác giả** |
+| **Suy luận có hỗ trợ** | Bài có **dữ kiện thật sự** về chiều đó không? | Bài: *"The tool was popular in 2019, but its user base has shrunk every year since."* → *"It is less popular now."* → **suy luận hợp lý** (có dữ kiện chiều giảm) |
+| **Giả thuyết cần kiểm** | Bài **không** cho dữ kiện về chiều thay đổi, người đọc chỉ đặt giả thuyết | Bài: *"The tool was popular in 2019."* → *"It may no longer be as popular."* → **giả thuyết**, không phải suy luận đã được bài hỗ trợ |
+| **Giả định ngoài bài** | Bài **không** nói và **không** đủ dữ kiện để suy ra? | *"Most teams are failing."* → **ngoài bài** |
+
+**Phân biệt "giả thuyết" với "suy luận có hỗ trợ" — đây là chỗ dễ sai nhất:**
+
+- Thêm *may* chỉ làm câu **dè dặt hơn**, không tự tạo ra bằng chứng. *"It may no longer be as popular"* từ một dữ kiện duy nhất về năm 2019 vẫn là **giả thuyết**.
+- Muốn thành **suy luận có hỗ trợ**, bài phải có dữ kiện về **chiều thay đổi** (giảm, tăng, mất người dùng…).
+- Từ dữ kiện *"popular in 2019"*, bạn **không** kết luận được hiện tại vẫn phổ biến, **cũng không** kết luận được hiện tại kém phổ biến. Câu đúng là: **bài không cho thông tin hiện tại**.
+
+**Không đòi trùng chữ.** Diễn đạt lại bằng từ khác vẫn thuộc nhóm "tác giả" nếu **giữ nguyên mệnh đề**. Ngược lại, chép đúng một câu nhưng thêm kết luận không có trong bài thì vẫn là suy luận hoặc giả thuyết.
+
+Vì vậy đừng dùng phép thử "tìm thấy nguyên văn trên trang" làm tiêu chí duy nhất — nó sẽ đánh dấu sai mọi câu paraphrase tốt.
 
 ### Bước 4 — Viết lại một câu suy luận cho đúng (8 phút)
 
@@ -218,14 +246,16 @@ The article states that ..., but it does not say whether ...
 
 ### Sản phẩm cần nộp
 
-- 4 câu chia hai nhóm, có dấu hiệu cho nhóm suy luận
-- 1 câu suy luận đã viết lại an toàn
+- 4 câu chia ba nhóm (2 tác giả · 1 suy luận có hỗ trợ nếu có · 1 giả thuyết), có dấu hiệu hoặc ghi rõ "không có dấu hiệu"
+- 1 câu đã viết lại an toàn (chỉ dựa trên điều bài viết)
 
 ### Tiêu chí nhận xét
 
-- 2 câu nhóm "tác giả" thật sự có trong bài
-- 2 câu nhóm "suy luận" thật sự **không** có trong bài
-- Câu viết lại không thêm thông tin ngoài bài
+- 2 câu nhóm "tác giả" **giữ đúng mệnh đề** của bài — được phép khác chữ (paraphrase)
+- Câu **suy luận có hỗ trợ** trỏ được tới **dữ kiện thật** trong bài về chiều đó; nếu bài không có, ghi đúng là không đủ dữ kiện
+- Câu **giả thuyết** được nhận đúng nhãn — **không** bị chấm là "suy luận có hỗ trợ" chỉ vì có chữ *may*
+- Câu viết lại không thêm thông tin ngoài bài, và **không** đổi sự thật (ví dụ *verified* ≠ *reproduced*)
+- Nếu một câu "tác giả" của bạn chép nguyên văn: vẫn đúng, nhưng ghi thêm một bản paraphrase để chứng minh hiểu
 
 ### Biến thể kiểm tra chuyển giao
 
@@ -325,7 +355,7 @@ The writer seems sceptical about ... because the article uses the phrase ...
 
 ### Bước 4 — Tóm tắt 5 câu và ghi phần chưa hiểu (13 phút)
 
-Viết 5 câu tóm tắt như phiên 26.4. Sau đó ghi riêng **danh sách phần chưa hiểu** — càng cụ thể càng tốt.
+Viết 5 câu tóm tắt như phiên 26.4. Sau đó ghi riêng **danh sách phần chưa hiểu** — càng cụ thể càng tốt. Ghi **tất cả** chỗ đã kiểm và thấy chưa rõ; **có thể là 0** nếu bạn hiểu hết bài trong phạm vi đã đọc — khi đó ghi *"không có chỗ nào chưa rõ trong phạm vi đã kiểm"*, không bịa ra chỗ khó.
 
 ```
 Chưa hiểu: đoạn 3, câu bắt đầu bằng "Whereas ..." — không rõ tác giả so sánh cái gì với cái gì.
@@ -341,13 +371,13 @@ Nếu không: ghi lý do và quay lại S11 cho tới khi S11 dễ hơn rõ rệ
 
 - 5 câu tóm tắt
 - 1 câu nêu thái độ tác giả + bằng chứng
-- Danh sách phần chưa hiểu
+- Danh sách phần chưa hiểu (có thể rỗng)
 
 ### Tiêu chí nhận xét
 
 - Tóm tắt đúng **hướng** dù không hiểu hết từ
 - Câu thái độ có dẫn chứng từ bài
-- Danh sách chưa hiểu cụ thể đến đoạn/câu, không chỉ "khó quá"
+- Mọi chỗ chưa hiểu ghi được đều cụ thể đến đoạn/câu, không chỉ "khó quá"; không có chỗ nào cũng là kết quả hợp lệ
 
 ### Ghi chú về nguồn
 
@@ -389,7 +419,7 @@ Ghi vào `so-danh-gia/module-26.md`:
 | Phân biệt bằng chứng và ý kiến | | |
 | Tách đúng ý tác giả và suy luận riêng | | |
 | Tóm tắt 5 câu không chép bài | | |
-| Nêu được chỗ chưa hiểu cụ thể | | |
+| Nêu được chỗ chưa hiểu cụ thể (nếu có; có thể là 0) | | |
 
 ### Sản phẩm cần nộp
 
@@ -423,5 +453,5 @@ Ghi vào `so-danh-gia/module-26.md`:
 - Lỗi phổ biến nhất ở B2: đọc đúng từng câu nhưng gộp sai luận điểm. Sửa bằng cách hỏi "câu này là bằng chứng cho ý nào?".
 - Không sửa lỗi phong cách viết tóm tắt trước khi kiểm nội dung đúng. Đúng ý trước, đẹp sau.
 - S16 là thử thách. Nếu người học muốn bỏ phiên 26.5, đồng ý ngay và ghi lý do — không tạo cảm giác tụt lại.
-- Không dùng bài đã đọc ở phiên trước cho bài kiểm tra 26.6. Ghi tiêu đề bài kiểm tra vào `so-danh-gia/de-giu-lai.md` nếu muốn dùng lại cho đánh giá sau này.
+- Không dùng bài đã đọc ở phiên trước cho bài kiểm tra 26.6. Ghi tiêu đề bài kiểm tra vào **sổ đề chung** `so-on/de-luyen.md` với trạng thái `đã đánh giá` — **không** đưa về "chưa gặp". (Sổ này nhận mọi trạng thái; không còn sổ riêng cho đề đánh giá.) Bốn trạng thái một chiều: `dự trữ/chưa lộ → đã nhìn → đã luyện → đã đánh giá`; chỉ `dự trữ` mới dùng cho đánh giá "đề chưa gặp". Trùng được nhận diện theo **bài đọc/bản ghi**, không theo URL hay dạng câu hỏi: hai task khác nhau trên cùng một passage là **một** input.
 - Chủ đề S11 không phải IT — đừng đổi hết sang bài kỹ thuật. Mục tiêu của mô-đun này là đọc lập luận nói chung.

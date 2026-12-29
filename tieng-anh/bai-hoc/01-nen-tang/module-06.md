@@ -13,7 +13,7 @@ Sau 6 phiên, bạn có thể:
 2. Mô tả một căn phòng bằng there is / there are
 3. Nêu nhu cầu và đưa ra yêu cầu lịch sự bằng I need / I want / Can I have...?
 4. Hỏi đường trong một tòa nhà và hiểu chỉ dẫn
-5. Thực hiện một hội thoại **mới** 8 lượt, có hỏi và trả lời, không nhìn mẫu
+5. Thực hiện một hội thoại **mới** 9–12 lượt người nói, có hỏi và trả lời, không nhìn mẫu
 
 **Điều kiện qua chặng 1:**
 
@@ -226,7 +226,15 @@ I need VPN access because I work from home on Fridays.
 
 Có lý do giúp người kia quyết định nhanh hơn, và làm câu nghe tự nhiên hơn.
 
-**Vị trí "please":** cuối câu, sau dấu phẩy. Không đặt "please" ở đầu câu trong văn nói bình thường.
+**Vị trí "please":** hay gặp nhất là cuối câu, sau dấu phẩy. Nhưng **đầu câu cũng đúng**:
+
+```
+Please send me the file.
+Please can you check the logs?
+Could you please send the meeting link?
+```
+
+Đặt *please* ở đầu câu làm câu **trực tiếp hơn**, phù hợp khi việc đang gấp hoặc quan hệ đủ thân. Đặt ở cuối hoặc sau *could you* làm câu **mềm hơn**. Đây là **sắc thái**, không phải đúng/sai — đừng dùng vị trí của *please* làm phép thử.
 
 ### Bước 3 — Viết 5 câu yêu cầu lịch sự (10 phút)
 
@@ -306,14 +314,16 @@ Sau khi ghi, so lại và đếm số thông tin đúng trên 3.
 
 ### Bước 3 — Viết hội thoại 6 lượt (10 phút)
 
-Viết hội thoại 6 lượt: bạn là người mới, hỏi đường đến phòng họp. Yêu cầu:
+Viết hội thoại **6 lượt người nói** (một lượt = một phát ngôn của một người; ba lượt của bạn, ba lượt của người kia — xen kẽ đúng):
 
-1. Lượt 1 — bạn chào và nói bạn cần tìm gì
-2. Lượt 2 — người kia chỉ hướng
-3. Lượt 3 — bạn **hỏi lại** một phần chưa rõ (dùng một cách ở phiên 03.5)
-4. Lượt 4 — người kia nói lại rõ hơn
-5. Lượt 5 — bạn **xác nhận lại** bằng câu của bạn ("So, ... ?")
-6. Lượt 6 — người kia xác nhận
+| Lượt | Ai | Nội dung |
+|---:|---|---|
+| 1 | Bạn | Chào và nói bạn cần tìm gì |
+| 2 | Người kia | Chỉ hướng |
+| 3 | Bạn | **Hỏi lại** một phần chưa rõ (cách ở phiên 03.5) |
+| 4 | Người kia | Nói lại rõ hơn |
+| 5 | Bạn | **Xác nhận lại** bằng câu của bạn (*So, ... ?*) |
+| 6 | Người kia | Xác nhận |
 
 Mẫu cho lượt 5 (không chép nguyên):
 
@@ -383,18 +393,23 @@ Viết câu 1 trước, rồi mới sang câu 2.
 
 **Chưa học:** câu điều kiện ("if there's a problem...") thuộc chặng sau. Muốn hỏi việc đó ở mức này thì dùng "Who do I contact for support?" như mẫu trên.
 
-### Bước 3 — Viết hội thoại 6 lượt (12 phút)
+### Bước 3 — Viết hội thoại **7 lượt** (12 phút)
 
-Viết hội thoại 6 lượt giữa bạn và nhân viên IT. Yêu cầu:
+Viết hội thoại **7 lượt người nói** giữa bạn và nhân viên IT. Một lượt = một phát ngôn của một người:
 
-1. Lượt 1 — bạn nói bạn đến nhận máy
-2. Lượt 2 — nhân viên IT xác nhận và đưa máy
-3. Lượt 3 — bạn hỏi một thông tin (mật khẩu hoặc tên máy)
-4. Lượt 4 — nhân viên IT trả lời, nhưng nói **nhanh** hoặc **không rõ**
-5. Lượt 5 — bạn **hỏi lại** (dùng cách ở phiên 03.5)
-6. Lượt 6 — nhân viên IT nói lại rõ và bạn xác nhận
+| Lượt | Ai | Nội dung |
+|---:|---|---|
+| 1 | Bạn | Nói bạn đến nhận máy |
+| 2 | Nhân viên IT | Xác nhận và đưa máy |
+| 3 | Bạn | Hỏi một thông tin (mật khẩu hoặc tên máy) |
+| 4 | Nhân viên IT | Trả lời nhưng nói **nhanh** / **không rõ** |
+| 5 | Bạn | **Hỏi lại** (dùng cách ở phiên 03.5) |
+| 6 | Nhân viên IT | Nói lại rõ hơn |
+| 7 | Bạn | Xác nhận lại |
 
-Lượt 4–6 là phần quan trọng nhất: đây là lúc kỹ năng hỏi lại được dùng thật, không phải để trang trí.
+**Vì sao 7 chứ không phải 6:** bản cũ gộp *"nhân viên IT nói lại rõ **và** bạn xác nhận"* vào một lượt — nhưng đó là **hai người nói**, nên phải là hai lượt.
+
+Lượt 4–7 là phần quan trọng nhất: đây là lúc kỹ năng hỏi lại được dùng thật.
 
 ### Bước 4 — Đóng vai và đổi biến thể (8 phút)
 
@@ -407,14 +422,14 @@ Nói lại không nhìn giấy, ghi âm.
 ### Sản phẩm cần nộp
 
 - 4 câu hỏi chuẩn bị
-- Hội thoại 6 lượt viết ra
+- Hội thoại **7 lượt** viết ra
 - Hai bản ghi âm (bản gốc + bản đổi biến thể)
 
 ### Tiêu chí nhận xét
 
 - 4 câu hỏi phủ đủ 4 mục tiêu, không trùng nhau
-- Hội thoại đủ 6 lượt, có lượt hỏi lại thật
-- Lượt 4–6 cho thấy bạn **xử lý được** khi thông tin không rõ
+- Hội thoại đủ **7 lượt người nói**, có lượt hỏi lại thật
+- Lượt 4–7 cho thấy bạn **xử lý được** khi thông tin không rõ
 - Bản đổi biến thể: bạn phát hiện và sửa được tên sai — đây là bằng chứng hiểu nội dung, không chỉ đọc mẫu
 
 ---
@@ -439,20 +454,34 @@ Xong việc 1 mới sang việc 2.
 
 **Tình huống mới hoàn toàn:** Đây là **ngày đầu** của bạn ở một công ty mới. Bạn gặp một đồng nghiệp ở hành lang.
 
-Hội thoại **8 lượt**, phải có đủ:
+**Hội thoại mẫu — 12 lượt, mỗi lượt một người, xen kẽ hoàn toàn.** Đây là bảng để bạn **diễn**, không phải để đọc lại nguyên văn:
 
-| Lượt | Nội dung bắt buộc |
-|---|---|
-| 1 | Chào đúng thời điểm (giả sử 9h sáng) |
-| 2 | Đồng nghiệp chào lại và hỏi tên bạn |
-| 3 | Bạn nói tên và vai trò |
-| 4 | Bạn hỏi tên và bộ phận của họ |
-| 5 | Họ trả lời, nhưng nói tên khó nghe |
-| 6 | Bạn **hỏi lại** hoặc **đánh vần lại** để xác nhận |
-| 7 | Bạn hỏi đường đến phòng họp (hoặc hỏi giờ họp) |
-| 8 | Họ chỉ dẫn, bạn **xác nhận lại** |
+| Lượt | Ai nói | Nội dung |
+|---:|---|---|
+| 1 | Bạn | *Good morning.* (9h sáng) |
+| 2 | Đồng nghiệp | *Good morning. I'm Minh — I work in QA. And you?* |
+| 3 | Bạn | *I'm Truong. I'm a backend developer.* |
+| 4 | Đồng nghiệp | *Sorry, your name again?* (hành lang ồn) |
+| 5 | Bạn | *Truong — that's T-R-U-O-N-G.* |
+| 6 | Đồng nghiệp | *Got it. And I'm Minh — M-I-N-H.* (nói nhanh, khó nghe) |
+| 7 | Bạn | *Sorry, how do you spell that again?* |
+| 8 | Đồng nghiệp | *M-I-N-H.* |
+| 9 | Bạn | *Thanks, Minh. Sorry — I **don't** know where the meeting room is. Could you tell me?* |
+| 10 | Đồng nghiệp | *Go straight, then turn left at the kitchen. It's on the right.* |
+| 11 | Bạn | *So, straight, then left at the kitchen, and it's on the right — is that correct?* |
+| 12 | Đồng nghiệp | *That's right. Second door after the kitchen.* |
 
-Yêu cầu bổ sung:
+**Vì sao 12 lượt, và vì sao mẫu này tự đạt rubric:**
+
+- **Đổi người ở mọi lượt.** Bảng cũ có lượt 3 và 4 liền nhau đều của Bạn (nói tên mình, rồi hỏi lại tên người kia) — hai phát ngôn liên tiếp của cùng một người **không phải hai lượt**, vì không có lần đổi người nói.
+- **Mọi câu hỏi đều có lượt đáp ngay sau.** Kiểm từng cặp trên chính bảng này: lượt 2 hỏi *And you?* → đáp ở lượt 3 · lượt 4 hỏi lại tên → đáp ở lượt 5 · lượt 7 hỏi đánh vần → đáp ở lượt 8 · lượt 9 hỏi đường → đáp ở lượt 10 · lượt 11 xác nhận lại → **đáp ở lượt 12**. Đây là phép kiểm bạn phải tự làm trên bản của mình, không phải câu khẳng định suông.
+- **Có câu phủ định:** lượt 9 (*I **don't** know where the meeting room is*).
+- **Có mạo từ đúng:** *a backend developer* (lượt 3), *the meeting room* (lượt 9).
+- **Có câu hỏi dùng do và be:** lượt 7 (*how **do** you spell*) và lượt 11 (***is** that correct?*).
+
+**Bạn được dùng 9–12 lượt** nếu tự nhiên cần khác — miễn **mỗi lượt một người nói** và **không có câu hỏi nào bị bỏ lửng**. Ghi tổng lượt thực tế ở đầu bản ghi âm.
+
+Yêu cầu bổ sung — **bốn điều dưới đây mẫu đã đạt, bản của bạn cũng phải đạt**:
 
 - Ít nhất **1 câu phủ định**
 - Ít nhất **1 câu có mạo từ đúng** (a/an/the)
@@ -475,21 +504,22 @@ Ghi vào `so-danh-gia/module-06.md`:
 | Hiện tại đơn, câu hỏi do/does | | |
 | Mô tả vị trí, there is/are | | |
 | Yêu cầu lịch sự | | |
-| Hội thoại 8 lượt không nhìn mẫu | | |
+| Hội thoại **9–12 lượt người nói**, mỗi lượt một người, không nhìn mẫu | | |
 | Hỏi lại khi không hiểu | | |
 | Nghe hiểu nội dung quen thuộc | | (ghi "chưa đánh giá" nếu không có audio) |
 
 ### Sản phẩm cần nộp
 
-- Hội thoại 8 lượt viết ra (bản gốc + bản biến thể)
+- Hội thoại **9–12 lượt người nói** viết ra (bản gốc + bản biến thể), ghi tổng lượt thực tế
 - Hai bản ghi âm tương ứng
 - Bảng tự đánh giá đã điền, có bằng chứng từng dòng
 - Ghi chú kết luận chặng 1 trong `PROGRESS.md` theo kỹ năng
 
 ### Tiêu chí nhận xét
 
-- Hội thoại đủ 8 lượt, phủ đủ 8 nội dung bắt buộc
-- Có câu phủ định, mạo từ đúng, câu hỏi do/does hoặc be
+- Hội thoại **9–12 lượt người nói**, **mỗi lượt một người**; phủ đủ **10** nội dung (chào · chào lại + hỏi tên · nói tên và vai trò · hỏi lại tên · đáp tên khó nghe · hỏi đánh vần · đánh vần · hỏi đường · chỉ dẫn · xác nhận lại)
+- **Không** có câu hỏi nào bị bỏ lửng: chỉ ghi đạt khi đã chỉ ra **từng cặp** hỏi–đáp trong bản của bạn (câu hỏi ở lượt nào → câu đáp ở lượt nào). Không đếm câu hỏi rồi suy ra là đủ
+- Có câu phủ định, mạo từ đúng, câu hỏi do/does hoặc be — **chỉ ra số lượt cụ thể** cho mỗi điều
 - Bản biến thể: đổi được lời chào, tên, nội dung hỏi — không lặp bản gốc
 - Có ít nhất một lượt hỏi lại hoặc xác nhận lại thông tin
 - Nếu chỉ có bản viết, không có ghi âm: chấm phần viết, ghi rõ phần nói **chưa đánh giá**, chưa kết luận đạt chặng
@@ -498,12 +528,23 @@ Ghi vào `so-danh-gia/module-06.md`:
 
 Đây là **biến thể bắt buộc** để kết luận chuyển chặng. Làm lại Phần 2 với dữ liệu khác:
 
-- **Đổi người:** đồng nghiệp là người nước ngoài, tên khó đánh vần (ví dụ **SIOBHAN**, **KRZYSZTOF**)
+- **Đổi người:** đồng nghiệp là người nước ngoài, tên khó đánh vần (ví dụ **SIOBHAN** — đọc như "Shi-vaun", **KRZYSZTOF** — đọc như "Kshish-tof")
 - **Đổi nội dung:** hỏi về **phòng server** thay vì phòng họp
-- **Đổi yêu cầu:** lượt 7 phải hỏi **giờ** chứ không hỏi đường
+- **Đổi yêu cầu:** bỏ câu hỏi đường, thay bằng hỏi **giờ họp**
 - **Đổi thời điểm:** 7h tối thay vì 9h sáng (phải đổi lời chào)
 
-Vẫn 8 lượt, vẫn không nhìn mẫu, vẫn ghi âm.
+Vẫn **9–12 lượt**, vẫn mỗi lượt một người, vẫn không nhìn mẫu, vẫn ghi âm.
+
+**Quy tắc riêng cho tên khó — đọc kỹ trước khi chấm:**
+
+Bài này **không** đo việc bạn đoán đúng chính tả tên Ireland hay Ba Lan. Không ai đoán được *Siobhan* từ âm thanh. Bài đo **hai việc khác**:
+
+1. Bạn có **nhận ra** đây là tên mình không biết đánh vần, và **hỏi lại** thay vì ghi bừa?
+2. Bạn có **ghi lại được** cách đánh vần sau khi người kia đọc (hoặc sau khi hỏi *How do you spell that?*)?
+
+Vì vậy khi đóng vai, **được phép** để lượt 6 là: *Sorry, how do you spell that?* — và người kia đánh vần từng chữ. Đó là câu trả lời đúng, không phải né tránh.
+
+Nếu bạn tự bịa cách viết mà không hỏi, đó mới là lỗi — lỗi **chiến lược giao tiếp**, không phải lỗi phát âm.
 
 Chỉ khi làm được **cả hai** bản (gốc và biến thể) mới có bằng chứng dùng mẫu với dữ liệu mới. Một bản duy nhất chưa đủ.
 
@@ -511,7 +552,7 @@ Chỉ khi làm được **cả hai** bản (gốc và biến thể) mới có b�
 
 Chỉ ghi **đạt** khi có đủ ba bằng chứng:
 
-1. **Dùng mẫu với dữ liệu mới:** hội thoại 8 lượt ở cả bản gốc và biến thể, không nhìn mẫu
+1. **Dùng mẫu với dữ liệu mới:** hội thoại 9–12 lượt ở cả bản gốc và biến thể, không nhìn mẫu
 2. **Hiểu audio:** nghe đúng nội dung quen thuộc trong audio đã chọn (D02 hoặc D03) — nếu chưa có audio, ghi **chưa đánh giá**, không tính là đạt
 3. **Biết yêu cầu làm rõ:** dùng được ít nhất 2 cách hỏi lại trong tình huống thật
 

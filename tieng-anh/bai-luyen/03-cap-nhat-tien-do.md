@@ -9,11 +9,15 @@ Mỗi sáng nhóm bạn họp standup 15 phút. Mỗi người nói ba việc: �
 
 ## Yêu cầu
 
-Viết bản cập nhật 6 câu, đúng cấu trúc ba phần:
+Viết bản cập nhật **6 câu**, đúng cấu trúc ba phần:
 
-1. **Yesterday** — 2 câu về việc đã xong
-2. **Today** — 2 câu về việc sẽ làm
-3. **Blockers** — 1–2 câu về khó khăn, hoặc "no blockers"
+| Phần | Số câu | Ghi chú |
+|---|---:|---|
+| **Yesterday** | 2 | việc đã xong |
+| **Today** | 2 | việc sẽ làm |
+| **Blockers** | 2 | khó khăn — hoặc **2 câu "no blockers"** (*"No blockers."* + *"I'm on track for Friday."*) |
+
+**Không cần đúng 2+2+1.** Tổng phải là 6; nếu bạn viết 2+2+2 thì đúng. Nếu bạn chỉ có 1 blocker thật, câu thứ hai nêu việc theo dõi hoặc rủi ro — **không bịa blocker**.
 
 ## Mẫu câu gợi ý
 
@@ -24,6 +28,9 @@ Viết bản cập nhật 6 câu, đúng cấu trúc ba phần:
 **Today:**
 - Today I'm working on the password reset page.
 - I'll review Minh's pull request this afternoon.
+  *(hoặc: I'm going to review Minh's PR this afternoon — cả hai đều đúng; xem ghi chú dưới)*
+
+> **Ghi chú về *will* / *going to*:** *I'll review…* nghe như **nhận việc/cam kết**, dù việc đã có trong lịch. Đây là câu đúng, không phải lỗi. *I'm going to review…* nghe như **đọc kế hoạch**. Chọn theo sắc thái bạn muốn.
 
 **Blockers:**
 - I'm blocked on the database migration. I need access from DevOps.

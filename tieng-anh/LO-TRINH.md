@@ -27,9 +27,9 @@ Xem `LICH-HOC.md` để biết cách ghép phiên thành buổi và tổng giờ
 
 **Tổng: 36 mô-đun, 216 phiên, 153,0 giờ dự kiến.**
 
-> **152 giờ là tổng thời lượng dự kiến của các hoạt động đã soạn** — cộng trường `Thời lượng` trong từng phiên.
+> **153,0 giờ là tổng thời lượng dự kiến của các hoạt động đã soạn** — cộng trường `Thời lượng` trong từng phiên.
 > **Không phải** thời gian đã đo trên người học, **không phải** cam kết đạt IELTS 7.0.
-> Xem `LICH-HOC.md` mục "Ngoại lệ thời lượng — phiên mock" cho 4 phiên dài hơn khung.
+> Xem `LICH-HOC.md` mục "Ngoại lệ thời lượng — phiên mock" cho **5 phiên** dài hơn 75 phút.
 
 ---
 
@@ -128,8 +128,8 @@ Xem `LICH-HOC.md` để biết cách ghép phiên thành buổi và tổng giờ
 | 06.2 | there is / there are | 6 câu mô tả phòng |
 | 06.3 | I need / I want / Can I have...? | 5 câu yêu cầu lịch sự |
 | 06.4 | Đóng vai: hỏi đường trong tòa nhà | Hội thoại 6 lượt |
-| 06.5 | Đóng vai: nhận thiết bị, hỏi thông tin | Hội thoại 6 lượt |
-| 06.6 | Ôn chặng 1 + kiểm tra chuyển chặng | Hội thoại mới 8 lượt, không nhìn mẫu |
+| 06.5 | Đóng vai: nhận thiết bị, hỏi thông tin | Hội thoại **7 lượt** |
+| 06.6 | Ôn chặng 1 + kiểm tra chuyển chặng | Hội thoại mới **9–12 lượt**, mỗi lượt một người, không nhìn mẫu |
 
 **Nguồn:** S01, D02, D03.
 **Điều kiện qua chặng 1:**
@@ -225,7 +225,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 | 12.3 | Xác nhận việc cần làm | 4 câu xác nhận |
 | 12.4 | Hỏi lại khi chưa rõ (D03) | 5 cách hỏi lại |
 | 12.5 | Đóng vai onboarding | Hội thoại 8 lượt |
-| 12.6 | Ôn chặng 2 + kiểm tra chuyển chặng | Onboarding mới, 10 lượt |
+| 12.6 | Ôn chặng 2 + kiểm tra chuyển chặng | Onboarding mới, **10–16 lượt** (đếm thực tế; chấm theo 7 việc) |
 
 **Nguồn:** S06, D02, D03.
 **Điều kiện qua chặng 2:** hoàn thành nhiệm vụ quen thuộc bằng **câu ngắn tự tạo**, không chỉ điền chỗ trống. Không bắt học hết S06.
@@ -270,7 +270,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 | 15.2 | Xác nhận: So, you want me to...? | 5 câu |
 | 15.3 | Hỏi lại yêu cầu mơ hồ | 4 tình huống |
 | 15.4 | Nghe yêu cầu rồi tóm tắt lại | 3 bài nghe ngắn |
-| 15.5 | Đóng vai: nhận task mơ hồ | Hội thoại 8 lượt |
+| 15.5 | Đóng vai: nhận task mơ hồ | Hội thoại 8 lượt + **2 bản ghi âm** |
 | 15.6 | Ôn + kiểm tra | Nhận yêu cầu mới, hỏi 4 câu làm rõ |
 
 **Nguồn:** S06, D03.
@@ -309,7 +309,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 | 18.1 | Nhờ giúp lịch sự: Could you...? | 6 câu |
 | 18.2 | Giải thích vấn đề cho người khác | Đoạn 5 câu |
 | 18.3 | Trả lời khi được hỏi | 5 câu |
-| 18.4 | Trao đổi qua lại nhiều lượt | Hội thoại 8 lượt |
+| 18.4 | Trao đổi qua lại nhiều lượt | Hội thoại 8 lượt (+2 ở biến thể) |
 | 18.5 | Đóng vai: pair debugging bằng tiếng Anh | Hội thoại 10 lượt |
 | 18.6 | Ôn chặng 3 + kiểm tra chuyển chặng | Trao đổi vấn đề mới, 10 lượt |
 
@@ -356,7 +356,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 | 21.2 | Đồng ý: I agree, That's a good point | 5 câu |
 | 21.3 | Không đồng ý lịch sự | 5 câu |
 | 21.4 | Giải thích lý do: because, since, that's why | 6 câu |
-| 21.5 | Thảo luận một lựa chọn kỹ thuật | Hội thoại 8 lượt |
+| 21.5 | Thảo luận một lựa chọn kỹ thuật | Hội thoại **9 lượt** |
 | 21.6 | Ôn + kiểm tra | Thảo luận mới, nêu ý kiến + phản hồi |
 
 **Nguồn:** S07, S09.
@@ -440,7 +440,7 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 |---|---|---|
 | 27.1 | Cấu trúc đề xuất: situation, options, recommendation | Dàn ý |
 | 27.2 | So sánh ưu/nhược điểm | Bảng 3 tiêu chí |
-| 27.3 | Bất đồng lịch sự (D10) | 5 cách nói |
+| 27.3 | Bất đồng lịch sự (D10) | 5 cách nói + **7 lượt** đóng vai |
 | 27.4 | Trình bày đề xuất | Đoạn 8 câu |
 | 27.5 | Trả lời câu hỏi phản biện | 5 câu |
 | 27.6 | Ôn + kiểm tra | Đề xuất mới + trả lời 4 câu hỏi |
@@ -527,10 +527,10 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 | Phiên | Nội dung | Sản phẩm |
 |---|---|---|
 | 33.1 | True/False/Not Given | 1 bài |
-| 33.2 | Matching headings | 1 bài |
-| 33.3 | Matching information | 1 bài |
-| 33.4 | Đối chiếu dẫn chứng thay vì đoán từ khóa | 1 bài có gạch dẫn chứng |
-| 33.5 | Quản lý thời gian 60 phút / 3 bài | 1 bài có bấm giờ |
+| 33.2 | Matching headings | Task **chính thức** trong PDF S4 (trang 15–18, có key) — 4 câu |
+| 33.3 | Matching information | 5 câu `mô phỏng` trên passage đã đọc ở 33.2 — key + dẫn chứng trong `dap-an/module-33.md` |
+| 33.4 | Đối chiếu dẫn chứng thay vì đoán từ khóa | Drill **25 phút** trên đoạn đã đọc (hoặc R6 4 câu), có gạch dẫn chứng |
+| 33.5 | Quản lý thời gian 60 phút / 3 bài | Bộ **3 bài / 40 câu** chưa làm, bấm giờ |
 | 33.6 | Ôn + kiểm tra | Bài mới, ghi rõ dẫn chứng từng câu |
 
 **Nguồn:** S18; S11/S16 bổ sung.
@@ -539,12 +539,12 @@ Chọn điểm ngữ pháp mới đúng lúc cần; không giải thích mọi n
 
 | Phiên | Nội dung | Sản phẩm |
 |---|---|---|
-| 34.1 | Task 1: mô tả biểu đồ, xu hướng | 1 bài |
-| 34.2 | Task 1: so sánh, quy trình | 1 bài |
-| 34.3 | Task 2: cấu trúc 4 đoạn | Dàn ý 2 đề |
-| 34.4 | Task 2: lập luận và ví dụ | 1 bài hoàn chỉnh |
+| 34.1 | Task 1: mô tả biểu đồ, xu hướng — đề **MP-W2** `mô phỏng` | **1 đoạn thân bài** (80–100 từ) + dàn ý — **không** phải Task 1 hoàn chỉnh |
+| 34.2 | Task 1: so sánh, quy trình | **1 Task 1 hoàn chỉnh** (so sánh) + dàn ý quy trình |
+| 34.3 | Task 2: cấu trúc 4 đoạn — đề **MP-W6** + **MP-W7** `mô phỏng` | Dàn ý 2 đề **khác dạng** |
+| 34.4 | Task 2: lập luận và ví dụ | **1 đoạn thân bài** + **dàn ý cả bài** — không phải bài hoàn chỉnh |
 | 34.5 | Tiêu chí chấm (S19) | Tự chấm 1 bài có lý do |
-| 34.6 | Ôn + kiểm tra | 1 Task 2 mới, chấm theo 4 tiêu chí |
+| 34.6 | Ôn + kiểm tra — đề **MP-W8** `mô phỏng` | 1 Task 2 mới, chấm theo 4 tiêu chí |
 
 **Nguồn:** S18, S19; S12/S17 bổ sung.
 **Lưu ý:** Điểm AI ước lượng phải kèm bằng chứng và phần không đánh giá được.
@@ -586,8 +586,8 @@ Nguồn sample chính thức có số lượng hữu hạn. Cần **hai sổ ri�
 
 | Sổ | Mục đích |
 |---|---|
-| `so-on/de-luyen.md` | Đề đã dùng để luyện — ghi rõ ngày, kỹ năng, điểm |
-| `so-danh-gia/de-giu-lai.md` | Đề **chưa gặp**, giữ để đánh giá thật |
+| `so-on/de-luyen.md` | **Sổ đề chung** — mọi trạng thái: dự trữ · đã nhìn · đã luyện · đã đánh giá |
+| `so-danh-gia/de-giu-lai.md` | Trang trỏ — không ghi đề vào đây |
 
 Nếu không đủ đề chưa gặp: **nêu thiếu dữ liệu**, không lấy đề đã nhớ để báo đạt.
 
@@ -623,7 +623,7 @@ Chỉ lập dự báo sau các tuần học thật đầu tiên. Mỗi chặng p
 
 ## Tổng giờ và phân bổ theo ngày
 
-Số liệu dưới đây tính từ **thời lượng thực tế ghi trong từng phiên** trong `bai-hoc/`, không phải ước lượng.
+Số liệu dưới đây cộng từ **nhãn `Thời lượng` ghi trong từng phiên** ở `bai-hoc/`. Đây là **thời lượng dự kiến của hoạt động đã soạn**, chưa đo trên người học. Không phải thời gian thực tế để đạt một trình độ nào.
 
 | Chặng | Phiên | Tổng phút | Giờ | Trung bình/phiên | Ngày học (2–3 phiên/ngày) |
 |---|---:|---:|---:|---:|---:|
@@ -637,7 +637,7 @@ Số liệu dưới đây tính từ **thời lượng thực tế ghi trong t�
 
 ### Vì sao chặng 6 nặng hơn
 
-Chặng 6 có 4 phiên dài cho mock:
+Chặng 6 có **5 phiên dài hơn 75 phút** (mock và luyện bấm giờ dài):
 
 | Phiên | Phút | Ghi chú |
 |---|---:|---|
@@ -677,7 +677,7 @@ Gộp khoảng cho dễ đọc: **≤ 45 phút: 177** · **50–70 phút: 34** �
 Không phiên nào bị kéo dài để đủ 120 phút. Thay vào đó:
 
 - Ngày thường: ghép **2–3 phiên** (2 × 42 = 84 phút, 3 × 42 = 126 phút)
-- Ngày có mock: **1 phiên dài** (90–120 phút), không ghép thêm
+- Ngày có mock: **1 phiên dài** (90–130 phút), không ghép thêm
 - Ngày nghỉ: 0–1 phiên
 
 Xem `LICH-HOC.md` để biết nguyên tắc ghép phiên.

@@ -80,7 +80,7 @@ Với mỗi tình huống, viết **một** câu nhờ giúp, dùng khung câu p
 5. Nhờ PM xác nhận thứ tự ưu tiên
 6. Nhờ một người đang rất bận xem nhanh một dòng log
 
-Viết vào `bai-luyen/18-nho-giup.md`, dạng bảng: tình huống | câu nhờ | khung đã dùng.
+Viết vào `bai-lam/18.1/<ngày>-lan1.md`, dạng bảng: tình huống | câu nhờ | khung đã dùng.
 
 ### Sản phẩm cần nộp
 
@@ -133,7 +133,7 @@ Chọn **hai** trong ba tình huống. Với mỗi tình huống, viết 5 câu 
 2. Bài kiểm tra tự động báo lỗi trên máy bạn nhưng chạy được trên máy đồng nghiệp
 3. Dữ liệu trong báo cáo không khớp với dữ liệu trong danh sách
 
-Viết vào `bai-luyen/18-giai-thich.md`.
+Viết vào `bai-lam/18.2/<ngày>-lan1.md`.
 
 ### Sản phẩm cần nộp
 
@@ -172,7 +172,7 @@ Khi đồng nghiệp nhờ bạn, có bốn kiểu trả lời. Cả bốn đề
 
 ### Bước 2 — Trả lời 5 câu nhờ (18 phút)
 
-Năm câu nhờ dưới đây. Với mỗi câu, viết **một** câu trả lời — mỗi câu dùng một kiểu khác nhau.
+Năm câu nhờ dưới đây. Với mỗi câu, viết **một** câu trả lời. Bài chỉ dạy **4 kiểu** trả lời (nhận ngay · nhận nhưng chưa ngay · chưa chắc · không giúp được) cho **5 câu** — vì vậy **một kiểu sẽ dùng hai lần**. Ghi rõ kiểu ở mỗi dòng.
 
 1. *"Can you review my code before I merge?"*
 2. *"Could you join the call with the client at 3?"*
@@ -180,7 +180,7 @@ Năm câu nhờ dưới đây. Với mỗi câu, viết **một** câu trả l�
 4. *"Would you mind writing the release note?"*
 5. *"Can you take over this ticket? I'm on leave tomorrow."*
 
-Viết vào `bai-luyen/18-tra-loi.md`, ghi rõ kiểu trả lời đã chọn.
+Viết vào `bai-lam/18.3/<ngày>-lan1.md`, ghi rõ kiểu trả lời đã chọn.
 
 ### Bước 3 — Kiểm lại (5 phút)
 
@@ -188,11 +188,11 @@ Với câu trả lời kiểu "không giúp được": kiểm xem bạn có nêu
 
 ### Sản phẩm cần nộp
 
-- 5 câu trả lời, mỗi câu một kiểu
+- 5 câu trả lời, dùng **đủ 4 kiểu**, một kiểu lặp lại
 
 ### Tiêu chí nhận xét
 
-- Đủ 5 câu, dùng đủ 4 kiểu (một kiểu dùng 2 lần)
+- Đủ 5 câu, dùng đủ 4 kiểu — **một kiểu được dùng 2 lần**, không bắt buộc 5 kiểu khác nhau (bài chỉ dạy 4 kiểu)
 - Câu "nhận nhưng chưa ngay" có mốc thời gian cụ thể
 - Câu "không giúp được" có người hoặc cách thay thế
 - Không câu nào chỉ nói *No* hoặc *I can't*
@@ -228,7 +228,7 @@ Viết 8 lượt, đóng cả hai vai. Bắt buộc:
 - 1 lượt nói lại để chắc
 - kết thúc bằng một việc cụ thể ai làm gì tiếp
 
-Viết vào `bai-luyen/18-hoi-thoai.md`.
+Viết vào `bai-lam/18.4/<ngày>-lan1.md`.
 
 ### Bước 3 — Nói và ghi âm (10 phút)
 
@@ -284,13 +284,15 @@ Viết 10 lượt, đóng cả hai vai. Bắt buộc có:
 - 1 lượt thừa nhận chưa biết (*I'm not sure about this part.*)
 - 1 lượt chốt việc tiếp theo
 
-Viết vào `bai-luyen/18-pair-debugging.md`.
+Viết vào `bai-lam/18.5/<ngày>-lan1.md`.
 
 Nếu nội dung kỹ thuật vượt hiểu biết của bạn: **đơn giản hóa tình huống** — chỉ cần nói về việc nhìn thấy gì và thử gì, không cần giải thích nguyên nhân.
 
 ### Bước 3 — Nói và ghi âm (15 phút)
 
 Đọc 10 lượt, đổi giọng. Ghi âm. Nghe lại, ghi ra giấy lượt nào khó nhất.
+
+**Giới hạn của bằng chứng:** tự ghi âm cả hai vai là bằng chứng **tạo câu**, không phải **tương tác ứng biến**. Muốn có bằng chứng tương tác, cần người/mentor thật đặt câu hỏi tiếp nối **chưa biết trước**. Không có thì ghi `chưa kiểm tương tác ứng biến` — không đánh dấu đạt. Giọng đều không phải bằng chứng đọc giấy.
 
 ### Sản phẩm cần nộp
 
@@ -349,6 +351,8 @@ Nói **10 lượt**, đóng cả hai vai (bạn và developer). Không nhìn gi�
 Ghi âm toàn bộ.
 
 Sau khi ghi âm, viết lại 10 lượt ra giấy để đối chiếu với bản nói.
+
+**Giới hạn của bằng chứng:** hai vai do chính bạn soạn và đọc vẫn là bằng chứng **tạo câu**, không phải **tương tác ứng biến** — kể cả khi đã che kịch bản, vì câu hỏi do bạn tự nghĩ ra. Chỉ khi người/mentor thật đặt câu hỏi tiếp nối chưa biết thì mới có bằng chứng tương tác. Không có thì ghi `chưa kiểm tương tác ứng biến` ở dòng "Trao đổi 10 lượt ở Phần 2" và ở điều kiện 1, 3.
 
 ### Phần 3 — Tự đánh giá (10 phút)
 

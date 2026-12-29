@@ -112,7 +112,7 @@ Khi đọc, ngắt theo nhóm 3–4 số, giống như người ta đọc cho ng
 ### Sản phẩm cần nộp
 
 - Bản ghi âm đọc 5 số điện thoại
-- Bản ghi âm đọc 10 cặp số 13/30, 14/40, 15/50
+- Bản ghi âm đọc các cặp số 13/30 · 14/40 · 15/50 (3 cặp đã học, đọc 2 lần mỗi cặp)
 
 ### Tiêu chí nhận xét
 

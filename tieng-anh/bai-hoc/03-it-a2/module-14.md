@@ -103,7 +103,9 @@ Năm dòng dưới đây bị **xếp sai thứ tự**. Xếp lại thành một
 5. I'm going to ask the tester for a new build.
 ```
 
-Viết bản đã xếp lại vào `bai-luyen/14-done-doing-next.md`. Ghi rõ thứ tự bạn chọn và lý do. Nếu có sửa thì, ghi rõ dòng nào và vì sao.
+Viết bản đã xếp lại vào `bai-lam/14.1/<ngày>-lan1.md`. Ghi rõ thứ tự bạn chọn và lý do. Nếu có sửa thì, ghi rõ dòng nào và vì sao.
+
+**Đáp án và cách chấm:** xem `dap-an/module-14.md` mục *14.1 — Xếp lại 5 dòng* (mở sau khi làm xong).
 
 ### Sản phẩm cần nộp
 
@@ -153,7 +155,7 @@ Viết 6 câu quá khứ đơn về việc bạn **đã xong** trong 3 ngày qua
 - một mốc thời gian (*yesterday*, *on Tuesday*, *last week*)
 - một đối tượng cụ thể (*the login bug*, *the API document*, *two tickets*)
 
-Viết vào `bai-luyen/14-qua-khu.md`.
+Viết vào `bai-lam/14.2/<ngày>-lan1.md`.
 
 Dùng công việc thật nếu tiện. Nếu không, dùng tình huống mô phỏng: *bạn là backend developer, sprint này có 4 ticket: sửa lỗi đăng nhập, thêm API tìm kiếm, cập nhật tài liệu, gộp 2 pull request*.
 
@@ -200,10 +202,11 @@ Viết 5 câu về việc bạn **đang làm** hôm nay. Mỗi câu nêu:
 
 - việc đang làm
 - trạng thái: đang chờ ai, đang kiểm cái gì, đang sửa gì
+- **ít nhất 3 trong 5 câu** có cụm thời gian (*now*, *at the moment*, *this morning*)
 
 Ví dụ về độ dài cần đạt — không chép câu này: *I'm waiting for the tester to confirm the fix.*
 
-Viết vào `bai-luyen/14-dang-lam.md`.
+Viết vào `bai-lam/14.3/<ngày>-lan1.md`.
 
 ### Bước 3 — Đổi sang phủ định (5 phút)
 
@@ -238,7 +241,9 @@ Viết 3 câu về việc **nhóm bạn** đang làm (dùng *we're*), không ph�
 | *be going to* | đã có kế hoạch, đã quyết | *I'm going to deploy on Friday.* |
 | *will* | quyết ngay lúc nói, hoặc hứa | *OK, I'll check it now.* |
 
-Trong bản cập nhật tiến độ, **gần như luôn dùng *be going to*** vì bạn đã có kế hoạch trước.
+Trong bản cập nhật tiến độ, ***be going to*** là lựa chọn mặc định vì bạn đã có kế hoạch trước.
+
+Nhưng ***will*** không sai khi việc đã nằm trong lịch. *I'll review Minh's PR this afternoon* là câu tự nhiên, nghe như cam kết. Chọn theo sắc thái: *going to* = đọc kế hoạch; *will* = nhận việc/hứa.
 
 ### Bước 2 — Viết 5 câu (15 phút)
 
@@ -248,15 +253,17 @@ Viết 5 câu về việc bạn **sắp làm** trong 2 ngày tới. Mỗi câu c
 - một mốc thời gian
 - một đối tượng cụ thể
 
-Viết vào `bai-luyen/14-sap-lam.md`.
+Viết vào `bai-lam/14.4/<ngày>-lan1.md`.
 
 ### Bước 3 — Chọn đúng cách nói (5 phút)
 
-Ba tình huống dưới đây. Với mỗi tình huống, chọn *be going to* hay *will*, và viết câu hoàn chỉnh.
+Ba tình huống dưới đây. Với mỗi tình huống, chọn *be going to* hay *will*, viết câu hoàn chỉnh, và ghi **một dòng vì sao**.
 
 1. Sếp vừa nhờ bạn kiểm một lỗi, bạn đồng ý làm ngay
 2. Bạn đã họp với tester và thống nhất mai review chung
 3. Bạn vừa thấy log có lỗi, bạn nói sẽ xem luôn
+
+**Đáp án không phải một chiều.** Tình huống 2 nghiêng về *going to* (đã thống nhất trước), nhưng *I'll review it with you tomorrow* vẫn đúng nếu bạn muốn nghe như lời nhận việc. Điều được chấm là **bạn giải thích được sắc thái**, không phải chọn đúng một từ.
 
 Ghi câu trả lời ngay dưới mỗi tình huống trong cùng file.
 
@@ -298,12 +305,13 @@ Chọn **một** task cụ thể. Dùng task thật của bạn, hoặc dùng t�
 
 ### Bước 3 — Viết 8 dòng (25 phút)
 
-Viết vào `bai-luyen/14-cap-nhat-tien-do.md`.
+Viết vào `bai-lam/14.5/<ngày>-lan1.md`.
 
 Ràng buộc:
 
 - Dòng 2–7 phải dùng đúng ba thì, không trộn
 - Mỗi dòng một ý, không viết câu ghép dài
+- **Mỗi phần Done / Doing / Next có ít nhất một mốc thời gian** (3 mốc cho 3 phần — không bắt mỗi dòng)
 - Dòng 8 nêu rõ có bị chặn hay không
 
 ### Bước 4 — Tự kiểm (5 phút)
@@ -318,7 +326,7 @@ Ràng buộc:
 
 - Đủ 8 dòng, đúng cấu trúc
 - Ba thì dùng đúng, không lẫn
-- Có ít nhất một mốc thời gian mỗi phần
+- Có **ít nhất một mốc thời gian ở mỗi phần** Done / Doing / Next — tức **3 mốc**, không phải mỗi dòng một mốc. Bước 3 không yêu cầu 8 mốc, nên đừng chấm theo 8
 - Dòng 8 nói rõ trạng thái chặn
 - Thuật ngữ đúng: *ticket*, *fix*, *review*, *test*, *deploy*
 
@@ -385,7 +393,7 @@ Ghi vào `so-danh-gia/module-14.md`:
 
 - Đủ 4 câu ôn nhanh, không tra từ điển
 - 6 câu ở Phần 2 dùng đúng ba thì theo ba phần
-- Nêu được trạng thái chặn ở câu 4
+- Nêu được trạng thái chặn ở câu 4 — dữ kiện đã có: *waiting for the designer to confirm the colour*. Nếu ticket của bạn không bị chặn, được nói *"no blockers"* và ghi rõ
 - Bảng tự đánh giá có bằng chứng cho từng dòng
 
 ### Điều kiện qua mô-đun 14

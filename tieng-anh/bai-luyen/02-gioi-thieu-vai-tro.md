@@ -2,6 +2,10 @@
 
 > Dùng ở: Mô-đun 13
 > Được dùng công cụ: **có** (từ điển)
+>
+> **Về thì:** bài này luyện **hiện tại đơn** cho việc làm hằng ngày. Nhưng nếu bạn đang mô tả một việc **tạm thời** (tuần này đang làm dự án khác), hiện tại tiếp diễn **cũng đúng** — ghi rõ nghĩa bạn chọn, không bị trừ.
+>
+> **Về "không đọc giấy":** chỉ chấm tiêu chí "Tự nhiên" này ở **phần nói có ghi âm**. Nếu bài chỉ viết, bỏ tiêu chí đó.
 
 ## Tình huống
 
@@ -40,9 +44,9 @@ Viết **một đoạn 5–6 câu** giới thiệu vai trò. Phải có:
 |---|---|
 | Đủ 4 phần | chức danh, sản phẩm, phụ trách, liên hệ |
 | Đoạn 5–6 câu | không quá ngắn, không quá dài |
-| Thì hiện tại đơn | dùng đúng thì |
+| Thì hiện tại đơn | dùng đúng thì cho việc làm hằng ngày; tiếp diễn chấp nhận nếu mô tả việc tạm thời |
 | Từ vựng IT | dùng đúng: API, backend, deploy, flow |
-| Tự nhiên | không đọc như đang đọc giấy |
+| Tự nhiên | **chỉ chấm khi có ghi âm nói** — không đọc như đang đọc giấy. Bài viết: bỏ dòng này |
 
 ## Điều không tính là lỗi
 

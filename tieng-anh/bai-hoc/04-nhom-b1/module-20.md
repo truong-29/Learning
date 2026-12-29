@@ -216,12 +216,24 @@ Không nhìn tài liệu: nói 2 câu kế hoạch cho một trở ngại bạn 
 | at most / up to | nhiều nhất | Khi chắc chắn không quá |
 | a couple of | khoảng hai | Việc rất nhỏ |
 | in a day or two | trong một hai ngày | Mốc ngắn, chưa chắc |
-| by Friday | trước thứ Sáu | Hạn chốt |
+| **by** Friday | **không muộn hơn** thứ Sáu — có thể nộp đúng thứ Sáu | Hạn chót |
+| **before** Friday | **trước khi** thứ Sáu tới — tức là muộn nhất thứ Năm | Mốc sớm hơn hạn |
+| **until** Friday | **kéo dài đến** thứ Sáu rồi dừng | Khoảng liên tục |
 | I'll need to check | tôi cần kiểm tra lại | Khi chưa đủ thông tin |
 
 Nguyên tắc nghề nghiệp: **không hứa chắc khi chưa biết**. Nói "about two days" tốt hơn "two days" nếu bạn chưa chắc. Nói "I'll need to check and confirm by tomorrow" tốt hơn đoán bừa.
 
 Lỗi hay gặp: "It takes about two days ago" (sai — "ago" chỉ dùng cho quá khứ đã xong). Đúng: "It took about two days" hoặc "It will take about two days."
+
+**Ba từ hạn chót — đừng dịch chung thành "trước":**
+
+| Câu | Nghĩa chính xác |
+|---|---|
+| *I need it **by** 5 p.m.* | Nộp **muộn nhất** 5 giờ. Đúng 5 giờ **vẫn được** |
+| *I need it **before** 5 p.m.* | Nộp **trước** 5 giờ. 5 giờ là **quá muộn** |
+| *I'll be in meetings **until** 5 p.m.* | Họp **liên tục đến** 5 giờ rồi hết |
+
+Nếu đề chỉ nói *by Friday* mà không nói giờ, **đừng tự thêm giờ kết thúc** — "cuối ngày thứ Sáu" là một giả định, không phải điều đề nói. Cần chính xác thì hỏi lại: *By Friday — does that include Friday afternoon?*
 
 ### Bước 3 — Sáu câu ước lượng (15 phút)
 
@@ -229,7 +241,8 @@ Viết 6 câu ước lượng cho 6 việc thật, mỗi câu dùng một cụm 
 
 Điều kiện:
 
-- Có ít nhất 2 câu nói rõ **vì sao chưa chắc** (ví dụ: "because the API is not documented").
+- Mỗi câu ghi **mức chắc chắn**: *chắc* / *khá chắc* / *chưa chắc*.
+- Câu nào bạn ghi *chưa chắc* thì nói rõ **vì sao** (ví dụ: "because the API is not documented"). **Không bắt buộc phải có câu "chưa chắc"** — nếu bạn có căn cứ vững cho cả 6 việc, ghi *chắc* và bỏ phần lý do.
 - Không câu nào cam kết chắc chắn cho việc bạn chưa từng làm.
 
 ### Bước 4 — Trả lời khi được hỏi (5 phút)

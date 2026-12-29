@@ -19,6 +19,17 @@
 | `10-hop-ngan.md` | Họp standup, ghi action item | Mô-đun 22 | đã soạn |
 | `11-phong-van.md` | Phỏng vấn IT | Mô-đun 23, 29 | đã soạn |
 
+## Kho đề ở thư mục khác
+
+**Kho đề tự soạn dùng cho luyện và một số đánh giá nội bộ** nằm ở `so-danh-gia/de-mo-phong-writing.md` (mã `MP-W1`…`MP-W10`, nhãn `mô phỏng`). Đặt cạnh kế hoạch tài nguyên để quản lý phân bổ — không phải vì nó chỉ dùng để đánh giá.
+
+Phân biệt hai thứ khi ghi sổ:
+
+- **Nhãn nguồn:** `mô phỏng` — đề tự soạn, chưa hiệu chuẩn, không quy band.
+- **Chế độ thực hiện:** `đã luyện` (có trợ giúp, làm lại) hoặc `đã đánh giá` (một lần, đúng giờ, không trợ giúp).
+
+Cùng một kho đề có cả hai chế độ: phần lớn phiên ở module 34 là luyện; 31.6, 34.6 và 36.2 là đánh giá nội bộ.
+
 ## Nguyên tắc biên soạn
 
 - Bối cảnh: người học làm IT, dự án cá nhân/AI/web (theo `MUC-TIEU.md`).

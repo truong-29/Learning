@@ -17,7 +17,9 @@ Sau 6 phiên, bạn có thể:
 5. Đặt 4 câu hỏi ngược cho nhà tuyển dụng — câu hỏi cho thấy bạn hiểu công việc
 6. Hoàn thành một buổi phỏng vấn thử 15 phút, có ghi âm và tự nhận xét
 
-**Điều kiện qua mô-đun:** hoàn thành phỏng vấn thử 15 phút **có ghi âm**, trả lời được 5 câu hỏi hành vi theo STAR, và CV không có thành tích bịa.
+**Điều kiện qua mô-đun:** hoàn thành phỏng vấn thử 15 phút **có ghi âm**, trả lời được **2 câu** hỏi hành vi theo STAR **trong buổi thử**, và CV không có thành tích bịa.
+
+> **Ba con số khác nhau, đừng lẫn:** **chuẩn bị 3** câu chuyện STAR (29.4 Bước 2–4) → **dùng 2** câu trong buổi phỏng vấn thử (29.6) → **tổng mô-đun 3** câu đã luyện. Trước đây mục tiêu ghi 5, điều kiện ghi 5, bài thử dùng 2 — nay chốt như trên.
 
 ## Kiến thức nền
 
@@ -243,7 +245,7 @@ Ghi "Phiên 29.3 — phần nói chưa đánh giá". Nộp từ khóa 4 phần. 
 
 **Lỗi phổ biến:** dành quá nhiều thời gian cho S, quá ít cho A. Người phỏng vấn chấm phần **A** — đó là phần cho thấy bạn làm gì.
 
-### Bước 2 — Chuẩn bị 5 câu chuyện thật (20 phút)
+### Bước 2 — Chọn 1 trong 5 câu hỏi, dựng từ khóa STAR (20 phút)
 
 Năm câu hỏi hành vi hay gặp nhất:
 
@@ -267,12 +269,22 @@ Nếu vượt 2 phút: cắt phần S xuống còn 1 câu.
 
 Nghe lại và trả lời **một** câu: phần A có bao nhiêu hành động cụ thể?
 
-Nếu ít hơn 3: thêm chi tiết. Sau đó lặp lại Bước 2–3 cho **hai** câu hỏi khác trong danh sách, mỗi câu 8 phút.
+Nếu ít hơn 3: thêm chi tiết.
+
+**Hai câu hỏi còn lại là việc NGOÀI 8 phút này.** Chúng không nằm trong nhãn thời lượng của bước:
+
+- Làm ở nhà, mỗi câu **8 phút** (lập từ khóa STAR) + **2 phút** ghi âm = **10 phút/câu**.
+- Hai câu → **20 phút bài bổ sung**, **ngoài** phiên 50 phút.
+- Hoặc làm ở một phiên ôn riêng.
+- Ghi rõ "làm ngoài phiên" khi báo cáo.
+
+**Con số đúng:** phiên 29.4 = **50 phút**. Nếu làm cả 3 câu trong cùng buổi: 50 + 20 = **70 phút**. Ghi rõ thời gian thực tế đã dùng.
 
 ### Sản phẩm cần nộp
 
-- Từ khóa STAR cho **3** câu chuyện
-- 3 bản ghi âm 90–120 giây
+- Từ khóa STAR cho **1** câu chuyện **trong phiên** (Bước 2–3)
+- **2** câu chuyện còn lại: từ khóa + bản ghi âm, làm **ngoài phiên** (bài bổ sung, 20 phút) — ghi rõ
+- Tổng: 3 bộ từ khóa + 3 bản ghi âm 90–120 giây
 
 ### Tiêu chí nhận xét
 
@@ -303,7 +315,11 @@ Ba loại câu hỏi và tác dụng:
 | Về nhóm | Cách làm việc, ai review code, ai quyết định | Bạn sẽ hòa nhập được |
 | Về quy trình | Release thế nào, on-call ra sao | Bạn hiểu công việc thật |
 
-**Không** hỏi ở phiên đầu: lương chi tiết, nghỉ phép, làm thêm giờ — trừ khi họ hỏi trước hoặc đã đến vòng đàm phán.
+**Gợi ý về thời điểm** (không phải lỗi tiếng Anh): ở vòng đầu, câu hỏi về **nội dung công việc** thường tạo ấn tượng tốt hơn câu hỏi về lương/nghỉ phép. Nhưng:
+
+- Nếu **họ hỏi trước**, hoặc đã tới vòng đàm phán, hỏi lương là **bình thường**.
+- Ở nhiều nơi, hỏi rõ chế độ on-call hoặc làm thêm giờ ở vòng đầu là **dấu hiệu chuyên nghiệp**, không phải lỗi.
+- Đây là **lời khuyên phụ thuộc tình huống**, không phải quy tắc chấm ngôn ngữ.
 
 ### Bước 2 — Viết 4 câu hỏi (15 phút)
 
@@ -321,13 +337,23 @@ Viết 4 câu của bạn theo hướng cột phải.
 
 Đọc to 4 câu hỏi. Ghi âm.
 
-Chú ý: câu hỏi phải lên giọng ở cuối và **không** nghe như câu khẳng định. Đây là lỗi phổ biến khi nói câu hỏi tiếng Anh.
+**Ngữ điệu câu hỏi — xu hướng, không phải luật một chiều:**
+
+| Loại câu hỏi | Ngữ điệu thường gặp |
+|---|---|
+| Yes/No (*Do you…?*) | lên giọng cuối câu |
+| Có từ hỏi (*What…?*, *How…?*) | **xuống giọng** cuối câu |
+| Câu hỏi lịch sự dài | có thể lên nhẹ ở cuối để nghe mềm |
+
+Vì vậy *How does the team decide when a change is ready to ship?* nói với giọng **xuống** ở cuối là **tự nhiên**, không phải lỗi. Đừng luyện cho mọi câu hỏi đều lên giọng — đó là dấu hiệu của người mới học, và nghe không tự nhiên với câu có từ hỏi.
+
+Điều cần tránh là nói câu hỏi **hoàn toàn phẳng**, nghe như câu khẳng định. Với câu có từ hỏi, hãy nhấn **từ hỏi** và xuống giọng cuối.
 
 ### Bước 4 — Chuẩn bị câu trả lời nếu họ hỏi ngược (5 phút)
 
 Chuẩn bị **một** câu trả lời cho: `Do you have any concerns about the role?`
 
-Không trả lời `No`. Nêu một điều bạn muốn làm rõ, theo hướng tích cực.
+Không trả lời `No` trần trụi. Nêu **một điều bạn muốn làm rõ**, theo hướng tích cực — **nếu thật sự có**. Nếu bạn không có điều gì cần làm rõ, câu trả lời đúng vẫn có nội dung: nói điều bạn đã kiểm và thấy ổn (ví dụ *"Nothing major — I've read the job description and the team structure, and it's what I'm looking for"*). Không bịa ra lo ngại cho đủ bài.
 
 ### Sản phẩm cần nộp
 
@@ -338,9 +364,9 @@ Không trả lời `No`. Nêu một điều bạn muốn làm rõ, theo hướng
 ### Tiêu chí nhận xét
 
 - 4 câu hỏi cụ thể, không chung chung
-- Không hỏi lương/nghỉ phép ở vòng đầu
-- Câu hỏi lên giọng đúng, không nghe như câu khẳng định
-- Câu trả lời `concerns` không phải `No`
+- Không hỏi lương/nghỉ phép ở vòng đầu **nếu** chưa tới vòng đàm phán — đây là **gợi ý theo tình huống**, không phải lỗi tiếng Anh
+- Ngữ điệu khớp loại câu: Yes/No lên giọng; câu có từ hỏi xuống giọng — **không** bắt mọi câu lên giọng
+- Câu trả lời `concerns` không phải `No` trần trụi — có thể nêu một điều cần làm rõ, hoặc nói rõ là không có gì vướng; cả hai đều đạt
 
 ---
 
@@ -370,6 +396,8 @@ Cấu trúc phiên thử:
 
 Ghi âm toàn bộ 15 phút. Nếu học một mình: tự đặt câu hỏi, chờ 3 giây, rồi trả lời — đừng trả lời ngay để giữ nhịp thật.
 
+**Giới hạn của bằng chứng:** tự đặt câu hỏi rồi tự trả lời = bằng chứng **tạo câu**, không phải **tương tác ứng biến**. Câu hỏi do bạn tự soạn vẫn không tự thành bất ngờ, kể cả khi đã che đi. Muốn có bằng chứng tương tác cần người/mentor thật đặt câu hỏi tiếp nối **chưa biết trước** dựa trên câu bạn vừa nói. Không có thì ghi `chưa kiểm tương tác ứng biến` ở bảng tự đánh giá — không điền "đạt" nhờ một file ghi âm. Giọng đều không phải bằng chứng đọc giấy.
+
 **Quan trọng:** không đọc script. Chỉ dùng từ khóa.
 
 ### Phần 3 — Tự đánh giá (20 phút)
@@ -383,7 +411,7 @@ Nghe lại toàn bộ. Ghi vào `so-danh-gia/module-29.md`:
 | Hai câu trả lời hành vi theo STAR | | |
 | Đặt được 2–3 câu hỏi ngược cụ thể | | |
 | Không bịa thành tích ở bất kỳ phần nào | | |
-| Nói liên tục 15 phút không im lặng quá 5 giây | | |
+| Giữ được nhịp phỏng vấn — có khoảng dừng cho người hỏi và thời gian nghĩ, không cần độc thoại liên tục | | |
 
 ### Sản phẩm cần nộp
 
@@ -401,7 +429,7 @@ Nghe lại toàn bộ. Ghi vào `so-danh-gia/module-29.md`:
 ### Điều kiện qua mô-đun 29
 
 - Hoàn thành phỏng vấn thử 15 phút **có ghi âm**
-- Trả lời ít nhất 2 câu hành vi theo STAR, phần A có từ 3 hành động
+- Trả lời **2 câu** hành vi theo STAR trong buổi thử (đã chuẩn bị 3 ở 29.4), phần A có từ 3 hành động
 - Đặt được 2–3 câu hỏi ngược cụ thể
 - CV và câu trả lời **không** có thành tích bịa
 
@@ -421,4 +449,4 @@ Nếu không có bản ghi âm: ghi **chưa đánh giá** toàn bộ phần nói
 - Lỗi phổ biến: phần S quá dài, phần A quá ngắn. Sửa bằng cách bấm giờ từng phần.
 - Nếu người học nói nhanh khi lo lắng: cho phép nói chậm. Ở B2, rõ ràng quan trọng hơn nhanh.
 - Không chấm phát âm chi tiết nếu chỉ nghe được nội dung. Ghi rõ giới hạn đó.
-- Ghi vào `so-danh-gia/de-giu-lai.md` các câu hỏi phỏng vấn **chưa dùng** để lần đánh giá sau không lặp lại.
+- Ghi vào **sổ đề chung** `so-on/de-luyen.md`: câu hỏi phỏng vấn **chưa dùng** ghi trạng thái `dự trữ`; câu đã dùng ghi `đã luyện` hoặc `đã đánh giá`. Sổ này nhận mọi trạng thái — đã lộ thì không quay lại "chưa gặp".

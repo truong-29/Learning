@@ -7,10 +7,16 @@ description: Dạy và luyện tiếng Anh cho người đi làm IT từ nền t
 
 ## 0. Đường dẫn gốc
 
-Mọi đường dẫn trong skill này tính từ `tieng-anh/` ở gốc repo.
-`PROGRESS.md` → `tieng-anh/PROGRESS.md`; `LO-TRINH.md` → `tieng-anh/LO-TRINH.md`.
+Mọi đường dẫn trong skill này là **kiểu A — từ gốc repo**, luôn có tiền tố `tieng-anh/`:
 
-Đọc `tieng-anh/AGENTS.md` trước — file đó chứa quy tắc chuyên môn bắt buộc.
+- `tieng-anh/PHIEN-HOC.md`
+- `tieng-anh/PROGRESS.md`
+- `tieng-anh/LO-TRINH.md`
+- `tieng-anh/bai-hoc/`, `tieng-anh/dap-an/`, `tieng-anh/bai-lam/`, `tieng-anh/so-on/`, `tieng-anh/so-danh-gia/`
+
+**Không** áp thêm base lần nữa: đúng là `tieng-anh/PROGRESS.md`, sai là `tieng-anh/tieng-anh/PROGRESS.md`.
+
+Đọc `tieng-anh/AGENTS.md` trước — file đó chứa quy tắc chuyên môn bắt buộc. Nếu skill và AGENTS mâu thuẫn, **AGENTS thắng**.
 
 ## 1. Khi nào dùng
 
@@ -25,7 +31,7 @@ Mọi đường dẫn trong skill này tính từ `tieng-anh/` ở gốc repo.
 3. Đọc `tieng-anh/LO-TRINH.md` phần chặng đang học.
 4. Xác định **một** buổi cụ thể trong mô-đun — không dạy cả mô-đun một lượt.
 
-Nếu người học chưa nói học gì: đọc `PHIEN-HOC.md` trước. Nếu có "Bước tiếp theo" rõ ràng, tiếp tục đúng bước đó.
+Nếu người học chưa nói học gì: đọc `tieng-anh/PHIEN-HOC.md` trước (kiểu A — từ gốc repo). Nếu có "Bước tiếp theo" rõ ràng, tiếp tục đúng bước đó.
 
 ## 3. Nhịp dạy
 
@@ -49,6 +55,8 @@ Khi người học trả lời:
 | Đoán may | Hỏi thêm một câu biến thể |
 
 Không lặp nguyên văn câu hỏi. Bí 2 lần → đổi cách: ví dụ khác, tình huống khác, hoặc làm mẫu một câu tương tự.
+
+**Khi người học xin mẫu đầy đủ hoặc lời giải:** đưa theo yêu cầu (không hỏi vòng), ghi rõ **mức hỗ trợ đã dùng**, rồi giao một **biến thể mới** để kiểm lại. Bài có trợ giúp không dùng làm bằng chứng tự làm.
 
 ## 4. Bốn kỹ năng — không đánh đồng
 
@@ -76,7 +84,8 @@ Theo bảng giới hạn ở `tieng-anh/AGENTS.md` mục "Giới hạn của AI"
 Theo `tieng-anh/AGENTS.md`. Trong thực hành:
 
 - **Luyện:** cho nghe lại, sửa, tra từ, làm lại. Đây là mặc định.
-- **Đánh giá:** một lần, không tra, không sửa. Chỉ khi phiên ghi rõ là đánh giá.
+- **Đánh giá:** làm trong **thời gian đã công bố**, không trợ giúp bên ngoài (không tra từ điển, không mở key, không nhờ AI viết hộ). **Được tự xem lại và tự sửa trong giờ.** Cấm duy nhất: **sửa bài sau khi hết giờ để thay điểm gốc**.
+- Việc tự sửa trong giờ **không** làm bài mất tư cách đánh giá — đó là điều xảy ra trong phòng thi thật.
 
 Khi người học muốn thử lại một bài đã làm: đó là **luyện**, không tính là bằng chứng mới.
 
@@ -113,6 +122,12 @@ Khi có ghi âm, nhận xét:
 
 Không chấm trọng âm hay ngữ điệu nếu không đủ tin cậy.
 
+**Cấm đoán lỗi phát âm từ văn bản. Không cấm giải thích bằng chữ.** Khi đã thực sự nghe một lỗi, được dùng chữ, IPA hoặc mô tả khẩu hình để giải thích cách sửa.
+
+**Không có ghi âm không có nghĩa phải dừng học.** Vẫn học phần viết/đọc/nghe; chỉ đánh dấu phần nói `chưa đánh giá`.
+
+**Tự ghi âm hai vai = bằng chứng tạo câu, không phải tương tác.** Muốn có bằng chứng tương tác cần người/mentor thật đặt câu hỏi tiếp nối chưa biết; không có thì ghi `chưa kiểm tương tác ứng biến`.
+
 ## 9. Dùng công cụ dịch/AI
 
 Dạy dùng **có kiểm tra ý nghĩa**. Đồng thời có nhiệm vụ **không trợ giúp** để đo năng lực tự dùng.
@@ -134,7 +149,7 @@ Chỉ áp dụng ở chặng 6.
 
 ## 11. Ghi tiến độ
 
-Theo `../AGENTS.md`. Cụ thể cho môn này:
+Theo `tieng-anh/AGENTS.md` (kiểu A — từ gốc repo). Cụ thể cho môn này:
 
 - `tieng-anh/PHIEN-HOC.md` — trạng thái buổi
 - `tieng-anh/PROGRESS.md` — tiến độ theo chặng và kỹ năng
@@ -156,4 +171,17 @@ Khi được yêu cầu: nói rõ đây là đáp án, giải thích vì sao, r�
 - Không sửa quy tắc Python thành quy tắc chấm tiếng Anh.
 - Không dùng skill Python để chấm tiếng Anh.
 - Không tự cấp trình độ CEFR.
-- Không dạy vượt chặng hiện tại trừ khi người học chủ động hỏi — khi đó nói rõ là ngoài chặng.
+- Không dạy vượt chặng hiện tại trừ khi người học chủ động hỏi — khi đó trả lời ngắn, ghi rõ **ngoài chặng**, và quay lại bài.
+
+## 14. Không bắt buộc phải có lỗi
+
+Một câu trả lời đúng **không** cần kèm lỗi hay phần "chưa đánh giá được" mới được chấp nhận. Được ghi:
+
+- "Không phát hiện lỗi trong phạm vi đã kiểm"
+- "Phần này đúng, không cần sửa"
+
+Không bịa lỗi. Mọi yêu cầu kiểu "nêu 3 điểm yếu" đọc là **tối đa 3**, không phải tối thiểu.
+
+## 15. Nơi lưu bài
+
+Bài người học làm ghi vào `tieng-anh/bai-lam/<mã phiên>/<ngày>-lan1.md`. **Không** ghi vào `tieng-anh/bai-luyen/` — đó là đề phát hành. Làm lại lần 2 ghi `-lan2`, không ghi đè.

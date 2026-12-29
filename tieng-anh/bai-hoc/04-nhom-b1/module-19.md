@@ -14,7 +14,7 @@ Sau 6 phiên, bạn có thể:
 4. Kể một dự án đã làm trong 8 câu, có mở đầu, phần việc và kết quả
 5. Kể tiến trình nghề nghiệp của mình trong 8 câu, không nhìn mẫu
 
-**Điều kiện qua mô-đun:** kể được một dự án **chưa luyện** trong 8 câu liên tục, trong đó có ít nhất 3 câu hiện tại hoàn thành và 3 câu quá khứ đơn, dùng đúng chỗ.
+**Điều kiện qua mô-đun:** kể được một dự án **chưa luyện** trong 8 câu liên tục, trong đó có **đúng 2 câu** hiện tại hoàn thành và **3 câu** quá khứ đơn, dùng đúng chỗ.
 
 ## Kiến thức nền
 
@@ -80,7 +80,9 @@ Chọn 6 động từ trong bảng trên. Viết 6 câu **have/has + V3** về k
 
 Điều kiện:
 
-- Mỗi câu phải là việc bạn thật sự đã làm. Không viết việc bạn chưa từng làm.
+- Mỗi câu khẳng định phải là việc bạn **thật sự đã làm**. Không bịa trải nghiệm.
+- **Câu phủ định được nói về trải nghiệm bạn CHƯA có** — đây là chỗ dễ mâu thuẫn: *I haven't worked with Kubernetes* là câu đúng, dù bạn chưa từng làm việc đó.
+- **Câu hỏi được hỏi về người khác**, không cần là trải nghiệm của bạn: *Have you worked with Kafka?*
 - Không nêu mốc thời gian đã kết thúc (yesterday, in 2023) trong câu hiện tại hoàn thành.
 - Có ít nhất 1 câu phủ định và 1 câu hỏi.
 
@@ -120,15 +122,24 @@ Không nhìn tài liệu: nói 3 câu hiện tại hoàn thành về kinh nghi�
 
 | Dùng quá khứ đơn khi | Dùng hiện tại hoàn thành khi |
 |---|---|
-| Có mốc thời gian **đã kết thúc**: yesterday, last week, in 2023, two days ago, this morning (đã qua) | Không có mốc, hoặc mốc **còn kéo tới hiện tại**: since, for, so far, recently, ever, never, already, yet |
-| Việc đã xong và không còn liên quan tới hiện tại | Kết quả còn ảnh hưởng tới hiện tại |
-| Kể một chuỗi việc theo thứ tự | Nói kinh nghiệm tính đến nay |
+| Có mốc thời gian **đã kết thúc**: yesterday, last week, in 2023, two days ago | Giai đoạn **còn mở tới hiện tại**: since 2020, so far, recently, up to now |
+| Bạn **kể một sự việc cụ thể** đã xong, không nói gì về hiện tại | Bạn nói **kết quả/kinh nghiệm tính đến nay** |
 
-Câu sai điển hình và cách nghĩ đúng:
+**Ba điểm cần hiểu đúng — đừng dùng mẹo từ khóa:**
 
-- "I have worked there in 2023." → có mốc đã kết thúc thì phải dùng quá khứ đơn.
-- "We have deployed it yesterday." → "yesterday" buộc dùng quá khứ đơn.
-- "I work here since 2020." → "since" buộc dùng hiện tại hoàn thành.
+1. **`for three years` chỉ là một khoảng dài ba năm.** Tự nó **không** chứng minh khoảng đó kéo đến hiện tại.
+   - *I worked there for three years before moving here.* → quá khứ đơn, đúng.
+   - *I've worked there for three years.* → hiện tại hoàn thành, cũng đúng — nhưng vì **ngữ cảnh** (tôi còn làm ở đó), không phải vì chữ *for*.
+
+2. **Quá khứ đơn không có nghĩa "không còn liên quan tới hiện tại".** *I lost my key yesterday* vẫn liên quan tới hiện tại (giờ tôi không vào được nhà). Điều quyết định là bạn **kể sự việc** hay **nói kết quả**.
+
+3. **`ever` không phải lệnh sửa.** *Did you ever work with Terraform?* đúng khi hỏi về một **giai đoạn đã kết thúc** ("hồi ở công ty cũ, bạn có từng dùng Terraform không?"). *Have you ever worked with Terraform?* đúng khi hỏi **kinh nghiệm đến nay**. Cả hai đúng — khác ngữ cảnh.
+
+**Câu sai thật (không phải câu đúng theo ngữ cảnh khác):**
+
+- *I have worked there in 2023.* → có mốc đã đóng (2023) mà vẫn dùng hiện tại hoàn thành: sai.
+- *We have deployed it yesterday.* → *yesterday* đã đóng: sai.
+- *I work here since 2020.* → *since* mở tới hiện tại mà dùng hiện tại đơn: sai.
 
 ### Bước 3 — Chọn dạng đúng (15 phút)
 
@@ -147,11 +158,41 @@ Sau khi chọn xong, với mỗi câu tự trả lời: **dấu hiệu nào** tr
 
 ### Bước 4 — Sửa câu sai (5 phút)
 
-Ba câu sau đều sai. Viết lại cho đúng, giữ nguyên ý:
+**Hai câu đầu sai thật. Câu 3 cần đọc kỹ ngữ cảnh trước khi sửa.**
 
+```
 1. I have joined this company in 2021.
-2. Did you ever work with Terraform?
-3. We are working on this feature since last Monday.
+2. We are working on this feature since last Monday.
+3. Did you ever work with Terraform?
+```
+
+Với mỗi câu: viết lại (nếu cần), rồi ghi **một dòng** nói câu đó sai ở đâu — hoặc **đúng trong ngữ cảnh nào**.
+
+**Gợi ý cho câu 3:** nếu người nói đang hỏi về **công ty cũ, giai đoạn đã kết thúc**, câu này đúng và **không cần sửa**. Nếu đang hỏi kinh nghiệm **đến nay** (phỏng vấn), dạng tự nhiên hơn là *Have you ever worked with Terraform?*
+
+#### Cấu trúc mới cần cho câu 2: *have been working*
+
+Câu 2 cần một dạng bạn **chưa học** ở các mô-đun trước. Đọc 4 dòng này là đủ dùng:
+
+```
+have / has + been + V-ing
+```
+
+| Dùng khi | Ví dụ |
+|---|---|
+| Việc bắt đầu trong quá khứ, **còn tiếp diễn**, và bạn muốn nhấn **khoảng thời gian** | *We **have been working** on this feature since last Monday.* |
+| Muốn nhấn **kết quả** thay vì tính liên tục | *We **have finished** the feature.* |
+
+Ba điểm cần nhớ:
+
+1. Vẫn dùng **since/for** như hiện tại hoàn thành thường.
+2. Dùng khi bạn muốn nhấn **quá trình kéo dài hoặc lặp lại**, không phải một lần hoàn tất. **Không có danh sách động từ bị cấm** — cùng một động từ có thể dùng được hay không tùy ngữ cảnh:
+   - *We**'ve been deploying** updates every day this week.* → đúng: nhiều lần, kéo dài
+   - *We**'ve deployed** the update.* → đúng: một lần đã xong
+   - *I**'ve been finishing** the report* → không tự nhiên, vì *finish* là điểm kết thúc, không phải quá trình
+
+   Cách kiểm: hỏi **"việc này diễn ra suốt/lặp lại một khoảng, hay chỉ xảy ra một lần rồi xong?"** — không tra danh sách.
+3. **Câu 2 ở Bước 4 chấp nhận cả hai:** *have been working* (nhấn liên tục — tự nhiên hơn) và *have worked* (nhấn kết quả). Cả hai đúng; ghi rõ bạn chọn nghĩa nào.
 
 ### Sản phẩm cần nộp
 
@@ -191,6 +232,13 @@ Câu hỏi thường dùng: **How long have you ...?**
 
 Lỗi hay gặp: "since three years" (sai — phải là for), "for 2021" (sai — phải là since).
 
+**Nhưng `for` không tự quyết định thì.** *For three years* chỉ là một khoảng dài ba năm. Thì do **ngữ cảnh**:
+
+- *I worked there **for three years** before moving here.* → quá khứ đơn (khoảng đã đóng)
+- *I've worked there **for three years**.* → hiện tại hoàn thành (vẫn còn làm)
+
+Vì vậy đừng sửa mọi câu có *for* thành hiện tại hoàn thành. Kiểm xem khoảng đó **còn mở** hay **đã đóng**.
+
 ### Bước 3 — Điền for hoặc since (15 phút)
 
 1. I have worked at this company ______ 2021.
@@ -221,7 +269,8 @@ Ghi âm phần trả lời.
 
 - Đúng 6/6 câu điền
 - Câu trả lời có cả thì đúng và giới từ đúng
-- Không dùng "since" với khoảng thời gian
+- Không dùng "since" với **khoảng** thời gian (*since three years* sai); "for" với **mốc** (*for 2021* sai)
+- Với câu trả lời của bạn: thì phải khớp việc còn tiếp diễn hay đã đóng — không chỉ khớp chữ *for/since*
 
 ---
 
@@ -326,13 +375,13 @@ In the next two years, I want to ______.
 
 ### Bước 4 — Nói 2 phút (5 phút)
 
-Nói lại toàn bộ, không nhìn giấy. Ghi âm. Nghe lại một lần và ghi ra 2 chỗ bạn tự thấy chưa rõ.
+Nói lại toàn bộ, không nhìn giấy. Ghi âm. Nghe lại một lần và ghi ra **mọi** chỗ bạn tự thấy chưa rõ — **có thể là 0**. Không có chỗ nào thì ghi *"nghe lại, không thấy chỗ nào chưa rõ"*.
 
 ### Sản phẩm cần nộp
 
 - Đường thời gian 4 mốc
 - Đoạn 8 câu viết
-- Bản ghi âm 2 phút + 2 chỗ tự nhận xét
+- Bản ghi âm 2 phút + ghi chú các chỗ tự nhận xét (có thể là 0)
 
 ### Tiêu chí nhận xét
 
@@ -362,7 +411,7 @@ Không nhìn tài liệu, trả lời bằng lời:
 Kể lại trong **8 câu liên tục**, không nhìn giấy, ghi âm. Yêu cầu:
 
 - 3 câu quá khứ đơn cho việc đã làm
-- 2 câu hiện tại hoàn thành cho kết quả còn tới nay
+- 2 câu hiện tại hoàn thành cho kết quả còn tới nay (**đúng 2**, khớp với tổng 8 câu)
 - 1 câu có for hoặc since
 - 1 câu nêu khó khăn
 - 1 câu nêu bài học
@@ -381,7 +430,7 @@ Ghi vào `so-danh-gia/module-19.md`:
 | Dùng đúng have/has + V3 | | |
 | Phân biệt quá khứ đơn và hiện tại hoàn thành | | |
 | Dùng đúng for/since | | |
-| Kể dự án 8 câu có đủ 4 phần | | |
+| Kể dự án 8 câu: **đúng 3** quá khứ đơn + **đúng 2** hiện tại hoàn thành + for/since + khó khăn + bài học | | |
 | Nói không nhìn giấy | | |
 | Trả lời được 2 câu hỏi tiếp nối | | |
 
@@ -401,7 +450,7 @@ Ghi vào `so-danh-gia/module-19.md`:
 ### Điều kiện qua mô-đun 19
 
 - Kể được dự án mới trong 8 câu liên tục
-- Có ít nhất 3 câu hiện tại hoàn thành và 3 câu quá khứ đơn dùng đúng chỗ
+- Có **đúng 2 câu** hiện tại hoàn thành và **3 câu** quá khứ đơn dùng đúng chỗ — khớp với đề ở Phần 2 (tổng 8 câu)
 - Trả lời được 2 câu hỏi tiếp nối mà không đổi sang thì sai
 - Làm đúng bài chọn 8 câu **không** đủ để qua mô-đun. Bằng chứng phải là đoạn nói mới.
 

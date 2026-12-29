@@ -15,7 +15,7 @@ Sau 6 phiên, bạn có thể:
 5. Duy trì một nhật ký lỗi nghe phân theo dạng bài
 6. Làm một bài nghe mới trong điều kiện có thời gian và ghi lỗi ngay sau khi làm
 
-**Điều kiện qua mô-đun:** có ít nhất 4 biên bản nghe mới, mỗi biên bản ghi dạng bài, số câu đúng, loại lỗi; nhật ký lỗi có ít nhất 3 loại lỗi khác nhau được gọi tên.
+**Điều kiện qua mô-đun:** có ít nhất 4 biên bản nghe mới, mỗi biên bản ghi dạng bài, số câu đúng, và **mọi** loại lỗi quan sát được (có thể là 0 ở một biên bản). Nhật ký lỗi ghi **tất cả** loại lỗi đã quan sát, tối đa 3 loại chính — không bắt phải đủ 3 loại mới qua mô-đun.
 
 ## Kiến thức nền
 
@@ -75,45 +75,71 @@ Bước này quan trọng: người làm bài giỏi không nghe rồi mới đo
 
 Nghe một lần, điền ngay, không dừng, không quay lại.
 
-Nếu nghe sót, để trống — **không** đoán bừa rồi sửa sau. Chỗ trống trung thực có giá trị hơn chỗ điền sai.
+Nếu nghe sót: cứ **chọn phương án tốt nhất** cho câu đó — bỏ trống luôn mất điểm, còn đoán có cơ hội đúng. Ghi **mức tin cậy** (`chắc` / `đoán`) vào một cột riêng bên cạnh đáp án; cột đó dùng để phân tích sau, **không** trừ điểm câu đúng vì đã đoán.
+
+Nếu làm ở chế độ luyện có chấm dẫn chứng: chỉ khi đó mới yêu cầu "chưa chắc thì để trống". Đó là drill, không phải cách làm mock.
 
 ### Bước 3 — Đối chiếu đáp án (10 phút)
 
-Mở answer key của chính task đó trên S18. Chấm từng câu, ghi một trong bốn nhãn:
+Mở answer key của chính task đó trên S18. Chấm từng câu, ghi một trong **sáu** nhãn:
 
 | Nhãn | Nghĩa |
 |---|---|
 | `đúng` | Đúng nội dung và đúng giới hạn từ |
 | `đúng nội dung, sai giới hạn` | Nghĩa đúng nhưng viết thừa/thiếu từ |
-| `sai do distractor` | Chọn phương án bị sửa lại |
-| `sót` | Không nghe ra |
+| `sai do distractor` | Chọn phương án bị người nói sửa lại |
+| `sót` | Không nghe ra từ đó |
+| `sai nội dung khác` | Hiểu sai nghĩa, không rõ vì sao |
+| `chưa rõ nguyên nhân` | Biết sai nhưng chưa đủ bằng chứng để phân loại |
 
-Bốn nhãn này là nền của nhật ký lỗi ở phiên 32.5.
+Sáu nhãn này là nền của nhật ký lỗi ở phiên 32.5.
 
 ### Bước 4 — Nghe lại và chỉ ra chỗ sửa (15 phút)
 
-Nghe lại lần hai, có transcript nếu có. Với mỗi câu sai, tìm đúng câu trong transcript và **gạch chân từ đã sửa đáp án** (ví dụ "actually", "sorry", "I mean", "rather", "not ... but").
+Nghe lại lần hai, có transcript nếu có. Với **mỗi câu sai**, ghi **ba** thứ:
 
-Ghi vào `so-on/loi-nghe.md`: câu số mấy, từ sửa là gì, đáp án bạn chọn là gì.
+1. **Vị trí mang đáp án** trong transcript (số dòng hoặc trích 3–5 từ)
+2. **Dấu hiệu sửa** — **nếu có** (*actually*, *sorry*, *I mean*, *rather*, *not … but*)
+3. **Nguyên nhân** — chỉ ghi khi đủ bằng chứng; không rõ thì ghi `chưa rõ nguyên nhân`
+
+**Không phải mọi câu sai đều do distractor tự sửa.** Câu sai vì không biết từ, vì nói nhanh, vì mất tập trung — đều là lý do hợp lệ. Ghi đúng cái đã xảy ra.
+
+Ghi vào `so-on/loi-nghe.md`: câu số mấy, vị trí đáp án, dấu hiệu (nếu có), nguyên nhân (nếu rõ).
 
 ### Sản phẩm cần nộp
 
 - Bảng dự đoán loại từ ở Bước 1
-- Bài làm đã chấm với bốn nhãn
-- Danh sách từ sửa đáp án tìm được trong transcript
+- Bài làm đã chấm với sáu nhãn
+- Bảng ghi vị trí đáp án + dấu hiệu sửa (nếu có) + nguyên nhân (nếu rõ) cho mỗi câu sai
 
 ### Tiêu chí nhận xét
 
 - Dự đoán loại từ khớp với đáp án ở ít nhất một nửa số chỗ
 - Phân biệt được "sai nội dung" với "đúng nội dung sai giới hạn từ"
-- Chỉ ra được ít nhất một từ sửa đáp án trong transcript
+- Chỉ ra được **vị trí mang đáp án** trong transcript cho mỗi câu sai; **dấu hiệu sửa** chỉ ghi khi thật sự có (không bắt buộc mỗi câu đều có)
 - Không ghi điểm band khi bài dưới 40 câu
 
 ### Nếu không phát được audio
 
-Ghi: *"Phiên 32.1 — không có audio, phần nghe **chưa đánh giá**."*
+Ghi đúng **ba trục** ở bảng dưới, không ghi gộp. Ba tình huống khác nhau, ba kết luận khác nhau:
 
-Phương án bù: nhờ người khác đọc to phần transcript, bạn điền vào chỗ trống khi nghe. Ghi rõ đây là bài đọc thay, không phải bài nghe đã chuẩn hóa. Không dùng kết quả này làm bằng chứng đánh giá Listening.
+| Tình huống | Kết luận đúng |
+|---|---|
+| **Không nghe được gì** (không có người đọc, TTS lỗi) | `Listening: chưa đánh giá` |
+| **Người/TTS đọc transcript bạn CHƯA từng xem** | `nghe hiểu mô phỏng` — có bằng chứng nghe hiểu của bài đó, **không** quy band, **không** gọi là "đề S18 hiệu chuẩn" |
+| **Bạn đã đọc transcript trước** rồi mới nghe | `diễn tập với nội dung quen` — không cộng vào "nghe mới" |
+
+**Không** dùng kết quả nghe mô phỏng để thay bằng chứng Listening trên đề chuẩn hóa. Nhưng cũng **không** ghi "chưa đánh giá" khi bạn thật sự đã nghe một nội dung mới.
+
+**Ba trục tách rời** — ghi riêng từng trục, đừng gộp thành một câu "không có Listening":
+
+| Trục | Câu hỏi | Cách ghi |
+|---|---|---|
+| Có thật sự nghe? | Audio được phát, bạn nghe, chưa đọc transcript trước | nghe / không nghe |
+| Nội dung có mới? | Chưa gặp bài/đoạn/transcript đó | mới / đã quen |
+| Nguồn có chuẩn hoá? | Đề S18 hiệu chuẩn / bài tự soạn / TTS / người đọc | ghi đúng nguồn |
+
+Người khác hoặc TTS đọc **nội dung bạn chưa biết** → có bằng chứng nghe hiểu của bài mô phỏng, **không** suy ra band IELTS. Đã đọc script trước → chỉ còn là **diễn tập với nội dung quen**. Có file audio mà bạn/agent không nghe được → **không** được tự chấm âm, chỉ ghi `chưa đánh giá`.
 
 ---
 
@@ -123,7 +149,11 @@ Phương án bù: nhờ người khác đọc to phần transcript, bạn điề
 
 ### Bước 1 — Vì sao đây là kỹ năng gốc (10 phút)
 
-Đề thi không dùng lại từ của audio. Nếu đề viết "the price of the course", audio sẽ nói "how much the course costs" hoặc "the fee". Người tìm từ khóa y nguyên sẽ không tìm thấy gì.
+Đề thi **thường** diễn đạt lại ý của audio, nhưng **không phải luôn luôn**. Nếu đề viết "the price of the course", audio có thể nói "how much the course costs" hoặc "the fee". Người chỉ tìm từ khóa y nguyên sẽ trượt.
+
+**Nhưng đừng tuyệt đối hóa:** tên riêng, số liệu, thuật ngữ và một số từ khóa **vẫn được giữ nguyên**. Ví dụ đề ghi *"the Marie Curie scholarship"* thì audio cũng nói *"Marie Curie"*. Nếu bạn loại bỏ mọi từ trùng, bạn sẽ bỏ mất chỗ dễ nhất.
+
+Cách làm đúng: **định vị bằng từ khóa** (kể cả từ trùng), rồi **kiểm nghĩa** bằng câu xung quanh.
 
 Ba kiểu diễn đạt lại hay gặp:
 
@@ -238,11 +268,15 @@ Nghe lại lần hai. Lần này **không** làm bài, chỉ giơ tay (hoặc đ
 
 | Kiểu ghi trong đề | Cho phép | Không cho phép |
 |---|---|---|
-| `ONE WORD ONLY` | 1 từ | 2 từ, cụm, số viết bằng chữ nếu đề không cho |
+| `ONE WORD ONLY` | **1 từ** | 2 từ trở lên; cụm |
 | `NO MORE THAN TWO WORDS` | 1 hoặc 2 từ | 3 từ trở lên |
-| `ONE WORD AND/OR A NUMBER` | 1 từ, hoặc 1 số, hoặc 1 từ + 1 số | 2 từ + 1 số |
+| `ONE WORD AND/OR A NUMBER` | 1 từ, **hoặc** 1 số, **hoặc** 1 từ + 1 số | 2 từ + 1 số |
 
-Điểm dễ sai: `AND/OR A NUMBER` **không** có nghĩa là được thêm một từ. "a number" là một chữ số, không phải một danh từ.
+**Ba điểm dễ sai — đọc kỹ:**
+
+1. **"a number" không phải "a digit".** `125` là **một** số, dù nó có ba chữ số. Đừng loại `125` vì "có ba chữ số" — nó vẫn là một number.
+2. **`AND/OR` không cho thêm từ.** `ONE WORD AND/OR A NUMBER` cho tối đa **một từ + một số**. Không được hai từ + một số.
+3. **Số viết bằng chữ trong `ONE WORD ONLY`:** đừng áp luật tuyệt đối. Một số đề chấp nhận *nine* hoặc *9*; một số chỉ chấp nhận một dạng. **Đọc chỉ dẫn và key của chính câu đó**, không suy từ một ví dụ.
 
 Ghi ba dòng này vào sổ bằng lời của bạn.
 
@@ -318,6 +352,8 @@ Ghi một câu kết luận duy nhất: *"Loại lỗi chiếm nhiều nhất c�
 
 Chỉ một loại. Nếu hai loại bằng nhau, chọn loại nào **dễ sửa hơn** — vì mục đích là chọn việc làm tiếp.
 
+**Nếu không có lỗi nào:** ghi *"Không phát hiện lỗi trong ba bài đã chấm"* và chuyển sang Bước 4 với việc nâng độ khó (bài dài hơn, tốc độ thật, dạng khó hơn). Không bịa lỗi cho đủ bảng, và không cần đủ 3 loại lỗi mới được coi là xong phiên.
+
 ### Bước 4 — Chọn một việc sửa (10 phút)
 
 Với loại lỗi nhiều nhất, viết **một** hành động cụ thể cho tuần sau. Ví dụ:
@@ -330,10 +366,10 @@ Một việc, không ba việc.
 
 ### Sản phẩm cần nộp
 
-- Bảng lỗi đủ ba bài, đủ cột
+- Bảng lỗi đủ ba bài, đủ cột (cột lỗi có thể trống nếu bài không lỗi)
 - Số lỗi theo nhãn, đã xếp hạng
-- Một câu kết luận về loại lỗi chính
-- Một hành động sửa cụ thể
+- Một câu kết luận về loại lỗi chính, hoặc ghi rõ không phát hiện lỗi
+- Một hành động sửa cụ thể (hoặc việc nâng độ khó nếu không có lỗi)
 
 ### Tiêu chí nhận xét
 
@@ -380,6 +416,8 @@ Ghi vào sổ: tên task, dạng bài, số câu đúng / tổng, thời gian.
 
 Chấm bài. Ghi ngay vào `so-on/loi-nghe.md` theo bảng của phiên 32.5, dùng đúng sáu nhãn.
 
+**Ba bản bằng chứng, không gộp:** `bản lượt đầu (trong giờ)` = bài nộp ngay sau lần nghe một lượt, chưa sửa · `lượt nghe/làm thêm (nếu có)` · `bản sau key/đã chữa` = bản sửa theo transcript. Điểm và số câu đúng lấy từ **bản lượt đầu**; bản chữa vẫn lưu làm bằng chứng học, **không** dùng thay điểm. Nếu sau đó phát hiện chấm nhầm: bổ sung **đính chính có lý do**, không âm thầm sửa lịch sử.
+
 Rồi trả lời một câu: loại lỗi chính có **giống** nhận định ở phiên 32.5 không?
 
 - Giống → hành động sửa đang đúng hướng, tiếp tục
@@ -415,7 +453,7 @@ Ghi vào `so-danh-gia/module-32.md`:
 ### Điều kiện qua mô-đun 32
 
 - Ít nhất 4 biên bản nghe mới (32.1, 32.3, 32.4, 32.6)
-- Nhật ký lỗi có ít nhất 3 loại lỗi được gọi tên
+- Nhật ký lỗi ghi **tất cả** loại lỗi đã quan sát được, có thể là 0 hoặc 1 loại — không bắt đủ 3 loại mới qua mô-đun
 - 10 cặp paraphrase không đổi nghĩa
 - Không câu nào trong bài nộp cuối vượt giới hạn từ
 
@@ -428,14 +466,18 @@ Nếu không có audio suốt mô-đun: ghi `Listening chưa đánh giá`, hoàn
 ### Giới hạn đánh giá — phải nêu mỗi phiên
 
 - **Điểm AI là ước lượng.** Số câu đúng là dữ kiện; mọi nhận xét về "mức độ nghe" là suy luận có căn cứ, không phải band.
-- **Mỗi nhận xét phải có phần không đánh giá được.** Ví dụ: không đánh giá được khả năng nghe trong môi trường có tạp âm, không đánh giá được vì bản ghi âm không rõ, hoặc không đủ bài để nói về một dạng cụ thể.
+- **Ghi phần không đánh giá được khi thật sự có.** Ví dụ: không đánh giá được khả năng nghe trong môi trường có tạp âm, bản ghi âm không rõ, hoặc không đủ bài để nói về một dạng cụ thể. Nếu đã đủ bằng chứng cho một nhận xét, **không** bắt bịa thêm một giới hạn — ghi *"không có phần nào bắt buộc để trống"*.
 - **Không hứa band.** Không nói "làm xong mô-đun này bạn lên 6.5 Listening". Chương trình không có căn cứ cho câu đó.
 - **Số câu đúng không phải hằng số.** S19 ghi rõ số câu cần thiết thay đổi theo từng đề. Không dùng một bảng quy đổi cố định.
 - **Bài dưới 40 câu không quy đổi band.** Sample task là một phần của kỹ năng, không phải cả bài.
 - **Transcript không phải bằng chứng nghe.** Nếu người học đọc transcript rồi nói "đã hiểu", phần nghe vẫn `chưa đánh giá`.
-- **Bài luyện khác bài đánh giá.** Nghe lại nhiều lần = luyện. Chỉ bài nghe một lần, không dừng, mới dùng làm bằng chứng.
+- **Bài luyện khác bài đánh giá.** Ba mức, đừng gộp:
+  - **Bài đánh giá Listening:** nghe **một lần, không dừng**, không trợ giúp bên ngoài. **Được tự sửa đáp án trong lúc làm** — tự sửa **không** làm mất tư cách đánh giá và **không** biến bài thành bài luyện.
+  - **Bài luyện:** nghe lại nhiều lần, dừng lại, tra từ, hoặc mở transcript/đáp án **trong lúc làm**.
+  - **Bản chữa sau giờ:** lưu **riêng**, không thay bản nghe-một-lần và không thay điểm gốc.
 - **Đề đã xem đáp án không dùng lại để đánh giá.** Nếu hết đề chưa gặp, ghi thiếu dữ liệu.
 - **Bài tự soạn là mô phỏng.** Nếu mentor tự đọc transcript cho người học nghe, ghi nhãn `mô phỏng`, không phải đề chuẩn hóa.
+- **Nghe bài mình tự đọc/tự thu hoặc đã xem script = diễn tập với nội dung quen.** Hữu ích để luyện, nhưng **không** cộng vào biên bản "nghe mới" và không dùng làm bằng chứng nghe hiểu nội dung chưa gặp. Muốn đánh giá nghe mới: người khác/mentor chọn dữ kiện mới và phát **trước khi** mở transcript/key. Không cần khoá file kỹ thuật — quy trình rõ và ghi điều kiện trung thực là đủ.
 
 ### Nhịp dạy
 
@@ -455,5 +497,6 @@ Nếu không có audio suốt mô-đun: ghi `Listening chưa đánh giá`, hoàn
 ### Không làm
 
 - Không chép transcript hoặc đề vào repo; chỉ ghi mã task và liên kết S18.
-- Không đặt ra "mẹo" kiểu nghe từ khóa rồi chọn — đi ngược nguyên tắc của mô-đun.
+- Không đặt ra "mẹo" kiểu chỉ khớp từ khóa rồi chọn mà không kiểm nghĩa — nghe/đọc phải xác nhận nội dung, không chỉ khớp mặt chữ.
+- Không cấm người học **quét từ khóa để định vị** rồi đọc kỹ xác nhận nghĩa: đó là cách làm hợp lệ. Cái sai là dừng ở khớp từ mà không hiểu câu.
 - Không đánh dấu hoàn thành mô-đun khi chưa có bài nghe thật.

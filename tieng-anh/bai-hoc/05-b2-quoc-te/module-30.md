@@ -50,7 +50,7 @@ Ngày kiểm link: 2026-12-29. Đã mở được trang danh mục; **chưa phá
 - Mỗi phiên: đọc tình huống **một lần**, ghi 3–4 từ khóa, rồi **nói ngay**. Không chuẩn bị câu.
 - Ghi âm mọi phiên. Nghe lại **sau** khi nói xong, không nghe giữa lúc nói.
 - Mỗi lượt một yêu cầu. Trong mô phỏng, nếu một lượt có hai yêu cầu thì tách ra.
-- Ghi lỗ hổng vào `so-on/lo-hong-chang-5.md` ngay sau mỗi phiên. Không để đến cuối chặng mới nhớ.
+- Ghi lỗ hổng vào `so-on/lo-hong-chang-5.md` ngay sau mỗi phiên. Không để đến cuối chặng mới nhớ. **File này do bạn tạo ở phiên 30.1** (chưa có sẵn trong bộ) — mở trình soạn, tạo mới, đặt đúng tên.
 - Chấp nhận làm chưa tốt. Mô-đun này **được thiết kế để bạn thấy lỗ hổng** — thấy được là mục tiêu, không phải thất bại.
 
 ---
@@ -81,24 +81,28 @@ Không viết câu hỏi hoàn chỉnh ở bước này — chỉ ghi cụm.
 
 ### Bước 3 — Nói 10 lượt (22 phút)
 
-Ghi âm. Bạn đóng cả hai vai: sếp (S) và bạn (B). Mỗi lượt **một** câu.
+Ghi âm. Bạn đóng cả hai vai: sếp (S) và bạn (B). **Một lượt = một phát ngôn của một người** — có thể một hoặc hai câu ngắn, miễn không gộp hai ý khác nhau vào một lượt.
 
-```
-S: (nêu yêu cầu — dùng lại lời trong tình huống)
-B: (xác nhận bạn hiểu yêu cầu)
-S: (trả lời ngắn)
-B: (hỏi một điều chưa biết — câu hỏi đầu tiên)
-S: ...
-B: ...
-S: ...
-B: (hỏi về rủi ro hoặc nguồn lực)
-S: ...
-B: (đề nghị bước tiếp theo cụ thể)
-S: (đồng ý hoặc điều chỉnh)
-B: (xác nhận lại lần cuối)
-```
+**Khung 10 lượt** (một lượt = một phát ngôn của một người):
 
-**Quy tắc:** mỗi lượt của bạn chỉ **một** câu hỏi. Không gộp ba câu hỏi vào một lượt — đó là lỗi phổ biến khiến người nghe không trả lời được.
+| Lượt | Ai | Nội dung |
+|---:|---|---|
+| 1 | S | Nêu yêu cầu (dùng lời trong tình huống) |
+| 2 | B | Xác nhận bạn hiểu yêu cầu |
+| 3 | S | Trả lời ngắn |
+| 4 | B | Hỏi điều chưa biết thứ nhất |
+| 5 | S | Trả lời |
+| 6 | B | Hỏi điều chưa biết thứ hai |
+| 7 | S | Trả lời |
+| 8 | B | Hỏi về rủi ro hoặc nguồn lực |
+| 9 | S | Trả lời (nêu rủi ro/nguồn lực) |
+| 10 | B | Đề nghị bước tiếp theo cụ thể + xác nhận lại (một lượt, hai câu ngắn) |
+
+**Sửa so với bản cũ:** bản trước có **ba dòng 8–9–10 liền nhau đều của B** — nhưng ba câu liên tiếp của cùng một người **không phải ba lượt**, vì không có lần đổi người nói. Nay thêm lượt 9 của sếp để đổi người, và gộp phần chốt của bạn vào lượt 10.
+
+Đừng đếm "10 lượt" thành "10 câu của bạn" — chỉ **5 lượt** là của bạn (2, 4, 6, 8, 10).
+
+**Quy tắc:** mỗi lượt của bạn chỉ **một** câu hỏi. Không gộp ba câu hỏi vào một lượt — đó là lỗi phổ biến khiến người nghe không trả lời được. Một lượt có thể có **câu hỏi + câu xác nhận ngắn** (như lượt 10) — đó vẫn là một lượt.
 
 Gợi ý khung câu (chọn theo tình huống, không chép cả loạt):
 
@@ -131,7 +135,8 @@ Ghi vào `so-on/lo-hong-chang-5.md`:
 - Hỏi ít nhất 3 trong 4 điều chưa biết
 - Không hứa deadline trước khi biết deadline chính xác
 - Lượt cuối có bước tiếp theo cụ thể
-- Mỗi lượt một câu hỏi, không gộp
+- Mỗi lượt **một** câu hỏi, không gộp; lượt chốt được phép có câu hỏi + xác nhận ngắn
+- Đếm đúng **10 lượt người nói** (không phải 10 câu của bạn)
 
 ### Nếu không ghi âm được
 
@@ -393,40 +398,49 @@ Ghi vào `so-danh-gia/module-30.md`. Với mỗi kỹ năng, chọn **một** m�
 
 ### Bước 3 — Tìm lỗ hổng theo loại (10 phút)
 
-Đọc lại `so-on/lo-hong-chang-5.md`. Phân loại mỗi lỗ hổng vào **một** trong bốn loại:
+Đọc lại `so-on/lo-hong-chang-5.md`. Phân loại mỗi lỗ hổng theo **hai trục** đã đặt trong sổ — **kỹ năng trước, nguyên nhân sau**. Có thể chỉ có một loại, hoặc **không có lỗ hổng nào**.
 
-| Loại | Ví dụ |
+**Trục 1 — kỹ năng/nhiệm vụ:**
+
+| Nhãn | Nghĩa |
 |---|---|
-| Ngữ pháp | sai thì khi kể việc đã xong |
-| Dùng từ | dùng `issue` khi cần `incident` |
-| Phát âm quan sát được | chỉ ghi khi thật sự nghe rõ trong bản ghi âm |
-| Phong cách | đúng nhưng chưa tự nhiên, quá dài dòng |
+| Nghe hiểu | nghe sai nội dung, bỏ sót ý |
+| Đọc hiểu | hiểu sai câu hỏi, suy luận sai, không tìm được dẫn chứng |
+| Nói | tạo câu, phát âm, trôi chảy |
+| Viết | cấu trúc, mạch, độ dài |
+| Nhiệm vụ | bỏ một vế đề, sai định dạng, không tương tác |
+
+**Trục 2 — nguyên nhân (có thể để trống):** ngữ pháp · dùng từ · phát âm **quan sát được trong bản ghi** · phong cách · **chưa rõ** · **khác (mô tả)**.
+
+**Vì sao phải tách:** một câu Reading sai vì hiểu nhầm câu hỏi **không phải** lỗi ngữ pháp. Một âm không nghe ra trong audio **không tự động** là lỗi phát âm của người học. Ghi `chưa rõ` khi chỉ biết "sai" mà chưa biết vì sao — đó là dữ liệu trung thực.
 
 Đếm số lỗ hổng mỗi loại. Loại nào nhiều nhất **không** tự động là ưu tiên — ưu tiên là loại **làm sai nghĩa** nhiều nhất.
 
-### Bước 4 — Chọn 3 ưu tiên (5 phút)
+### Bước 4 — Chọn tối đa 3 ưu tiên (5 phút)
 
-Chọn **ba** điểm cần sửa trước, theo thứ tự. Mỗi điểm phải:
+Chọn **tối đa ba** điểm cần sửa trước, theo thứ tự. Mỗi điểm phải:
 
 - Thuộc một loại ở Bước 3
 - Có bằng chứng cụ thể (phiên nào, lượt nào)
 - Sửa được trong 2 tuần
 
-Viết ba dòng. Không chọn 10 điểm — không ai sửa được 10 điểm cùng lúc.
+**Có thể ít hơn 3.** Nếu bạn chỉ thấy 1–2 điểm thật sự cần sửa, chọn chừng đó và ghi *"chưa thấy điểm thứ ba"*. **Không** nâng một góp ý phong cách thành "ưu tiên" cho đủ ba dòng.
+
+Không chọn 10 điểm — không ai sửa được 10 điểm cùng lúc.
 
 ### Sản phẩm cần nộp
 
 - Bảng bằng chứng 4 kỹ năng
 - Bảng chấm 4 kỹ năng (có "chưa đánh giá" ở chỗ thiếu)
-- Phân loại lỗ hổng theo 4 loại
-- 3 ưu tiên
+- Phân loại lỗ hổng theo **hai trục** (kỹ năng + nguyên nhân), có thể là 0 lỗ hổng
+- Tối đa 3 ưu tiên (có thể ít hơn)
 
 ### Tiêu chí nhận xét
 
 - Mỗi mức đều có bằng chứng cụ thể, không có mức nào chỉ dựa trên cảm giác
 - Có ít nhất một kỹ năng ghi "chưa đánh giá" nếu thật sự thiếu bằng chứng
 - Không ghi nhãn CEFR
-- 3 ưu tiên sửa được trong 2 tuần
+- Mọi ưu tiên đã chọn đều sửa được trong 2 tuần; chọn 1–2 điểm thật cần sửa vẫn đạt, không bắt đủ 3
 
 ---
 
@@ -438,7 +452,7 @@ Viết ba dòng. Không chọn 10 điểm — không ai sửa được 10 điể
 
 ### Phần 1 — Ôn nhanh (8 phút)
 
-Không nhìn tài liệu, làm **một** việc: viết ra 3 ưu tiên bạn chọn ở phiên 30.5.
+Không nhìn tài liệu, làm **một** việc: viết ra các ưu tiên bạn chọn ở phiên 30.5 (tối đa 3).
 
 ### Phần 2 — Kiểm tra chuyển giao (27 phút)
 
@@ -470,7 +484,7 @@ Nghe lại cả hai bản ghi âm. Ghi vào `so-danh-gia/module-30.md`:
 | Nói không đọc script | | |
 | Dùng được cấu trúc từ mô-đun 25–29 | | |
 
-Sau đó lập **kế hoạch ôn** trong `so-on/ke-hoach-on-chang-5.md`:
+Sau đó lập **kế hoạch ôn** trong `so-on/ke-hoach-on-chang-5.md` (**file bạn tạo ở bước này**):
 
 | Ưu tiên | Kỹ năng | Bài ôn cụ thể | Thời gian | Cách kiểm đã sửa |
 |---|---|---|---|---|
@@ -489,7 +503,7 @@ Sau đó lập **kế hoạch ôn** trong `so-on/ke-hoach-on-chang-5.md`:
 - Bản ghi âm hội thoại 8 lượt (nhiệm vụ 1)
 - Bản ghi âm kế hoạch 3 phút (nhiệm vụ 2)
 - Bảng tự đánh giá đã điền
-- `so-on/ke-hoach-on-chang-5.md` với 3 ưu tiên
+- `so-on/ke-hoach-on-chang-5.md` với các ưu tiên đã chọn (tối đa 3, có thể ít hơn)
 
 ### Tiêu chí nhận xét
 
@@ -502,7 +516,7 @@ Sau đó lập **kế hoạch ôn** trong `so-on/ke-hoach-on-chang-5.md`:
 
 - Hoàn thành nhiệm vụ giao tiếp **mới** ở Phần 2 (không dùng lại tình huống đã luyện)
 - Bảng tự đánh giá 4 kỹ năng có bằng chứng, có "chưa đánh giá" ở chỗ thiếu
-- Kế hoạch ôn có 3 ưu tiên, mỗi ưu tiên trỏ đến bài cụ thể và có cách kiểm
+- Kế hoạch ôn có ưu tiên (tối đa 3, có thể ít hơn), mỗi ưu tiên trỏ đến bài cụ thể và có cách kiểm
 
 **Không** chuyển chặng vì đã làm hết 6 phiên. Chuyển khi có bằng chứng ở Phần 2 và kế hoạch ôn dùng được.
 
@@ -522,6 +536,6 @@ Nếu không có bản ghi âm: ghi **chưa đánh giá** phần nói, và **kh�
 - Lỗ hổng ghi được là **kết quả tốt**, không phải thất bại. Nói rõ điều này với người học.
 - Không chấm phát âm chi tiết nếu chỉ nghe được nội dung. Ghi rõ giới hạn.
 - Không ghi nhãn CEFR vào `so-danh-gia/`. Nhãn B2 trong `LO-TRINH.md` là hướng phát triển.
-- Không dùng lại tình huống 30.1–30.4 cho bài kiểm tra 30.6. Ghi tình huống đã dùng vào `so-danh-gia/de-giu-lai.md`.
+- Không dùng lại tình huống 30.1–30.4 cho bài kiểm tra 30.6. Ghi tình huống đã dùng vào **sổ đề chung** `so-on/de-luyen.md` với trạng thái `đã đánh giá` — đã lộ thì không quay lại "chưa gặp". Trùng được nhận diện theo **bài đọc/bản ghi**, không theo URL hay dạng câu hỏi.
 - Nếu người học chưa sẵn sàng qua chặng 5: giữ nguyên kế hoạch ôn, hẹn kiểm lại sau 2 tuần. Không chuyển sang chặng 6 khi phần nói còn chưa đánh giá.
 - Chặng 6 là IELTS Academic. Không tự quy đổi kết quả chặng 5 thành một band điểm.

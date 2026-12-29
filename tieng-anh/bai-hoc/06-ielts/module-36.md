@@ -60,7 +60,7 @@ Một full mock đúng nghĩa gồm Listening 30 phút + Reading 60 phút + Writ
 
 ## Cách học mô-đun này
 
-Mỗi phiên 55–75 phút, riêng 36.1 và 36.2 dài hơn. Sắp lịch riêng nếu cần.
+Mỗi phiên 55–75 phút. **Ba phiên dài hơn khung:** 36.1 (130), 36.2 (90), 36.6 (95). Sắp lịch riêng, không ghép thêm phiên khác trong cùng buổi.
 
 Nguyên tắc: **làm đúng điều kiện, ghi trung thực, không sửa điểm**. Một con số thấp có ích hơn một con số đẹp.
 
@@ -81,11 +81,11 @@ Nguyên tắc: **làm đúng điều kiện, ghi trung thực, không sửa đi�
 >
 > Lưu ý: bài thi thật Listening 30 + Reading 60 = 90 phút. Phiên này thêm 40 phút chuẩn bị, nghỉ, và chấm bài nên dài hơn. Nghỉ 5 phút **có tính** trong 130 phút (vì là một bước riêng).
 
-> **Trước khi bắt đầu:** kiểm tra `so-danh-gia/de-giu-lai.md`. Phiên này phải dùng đề **chưa gặp**. Nếu danh sách trống hoặc chỉ có đề đã làm, **dừng** và ghi thiếu dữ liệu — không lấy đề đã nhớ.
+> **Trước khi bắt đầu:** kiểm tra sổ đề chung `so-on/de-luyen.md` — tìm dòng có trạng thái `dự trữ`. Phiên này phải dùng đề **chưa gặp**. Nếu không còn dòng `dự trữ` nào, **dừng** và ghi thiếu dữ liệu — không lấy đề đã nhớ.
 
 ### Bước 1 — Ghi điều kiện vào sổ (10 phút)
 
-Ghi vào `so-danh-gia/de-giu-lai.md`, mục "Lần dùng":
+Cập nhật dòng đề trong sổ đề chung `so-on/de-luyen.md` (từ `dự trữ` → `đã đánh giá`), và ghi chi tiết:
 
 - Ngày, giờ bắt đầu
 - Đề nào (mã hoặc tên), kỹ năng nào
@@ -147,7 +147,16 @@ Bắt buộc ghi thêm ba dòng:
 
 ### Bước 1 — Chọn đề và ghi điều kiện (10 phút)
 
-Cần **hai** đề: một Task 1, một Task 2, cùng một bộ nếu có.
+Cần **hai** đề **chưa xuất hiện ở bất kỳ phiên nào trước đó**:
+
+- **MP-W9** — Task 1 (bảng số liệu khách tham quan bốn loại hình văn hoá)
+- **MP-W10** — Task 2 (*discuss both views*: đại học chỉ nên dạy môn ra việc làm)
+
+Cả hai nằm trong `so-danh-gia/de-mo-phong-writing.md`, nhãn `mô phỏng`, và **chưa được giao ở phiên nào** — đó là lý do chúng được soạn riêng cho 36.2.
+
+> **Không dùng W1/W2 của S18.** File *Responses to Sample Part 2 with band scores and examiner comments* trên S18 chứa bài giải của **chính hai task trong sample Writing test** (đã mở PDF: có cả Task 1 và Task 2, mỗi phần hai bài thí sinh kèm nhận xét giám khảo). Module 34 bắt buộc đọc file đó ở **34.5** — nên nội dung W1/W2 đã lộ trước 36.2. Gọi chúng là "chưa gặp" sẽ sai.
+
+> **Kiểm lại trong `so-on/de-luyen.md`:** MP-W9 và MP-W10 phải đang ở trạng thái `dự trữ` (chưa mở). Nếu một trong hai đã `đã nhìn`/`đã luyện`: **dừng**, ghi *"thiếu đề Writing chưa gặp"* — không dùng đề đã lộ để chấm như đề mới.
 
 Ghi vào sổ: ngày, đề, hình thức (tay/máy), xác nhận chưa viết đề này.
 
@@ -164,14 +173,15 @@ Có thể đổi thành 18/42 hoặc 22/38, nhưng phải ghi lý do. **Không**
 
 ### Bước 3 — Viết liền 60 phút (60 phút)
 
-Bấm giờ. Viết Task 1 trước, Task 2 sau (đúng thứ tự đề thật).
+Bấm giờ. Viết Task 1 trước, Task 2 sau — **quy ước luyện của chương trình**, không phải luật thi. Đề thi cho bạn tự chọn thứ tự.
 
 Luật:
 
-- Không từ điển
-- Không mở đáp án, không đọc bài mẫu
-- Không nhờ ai sửa trong lúc viết
+- Không từ điển, không mở đáp án, không đọc bài mẫu
+- Không nhờ ai viết hộ hay sửa hộ
+- **Được tự xem lại và tự sửa trong 60 phút** — đây là một phần của bài thi thật, không phải gian lận
 - Hết 60 phút là dừng, kể cả Task 2 chưa xong
+- **Không** sửa bài sau khi hết giờ để thay điểm gốc. Nếu phát hiện lỗi sau đó, ghi vào `so-on/loi-lap-lai.md` — không sửa bài đã nộp
 
 Ghi: số từ mỗi bài, thời gian thực tế mỗi bài.
 
@@ -186,7 +196,7 @@ Nhận xét: [mạnh / yếu cụ thể]
 Không đánh giá được: [điều gì, vì sao]
 ```
 
-Bắt buộc có dòng "không đánh giá được" cho ít nhất hai tiêu chí.
+Dòng "không đánh giá được" **chỉ ghi khi thật sự có**. Nếu bạn đánh giá được cả bốn tiêu chí từ bài mình viết, ghi *"không có tiêu chí nào cần để trống"* — đó là kết quả hợp lệ. Không bịa giới hạn cho đủ số.
 
 ### Sản phẩm cần nộp
 
@@ -213,7 +223,9 @@ Nếu không có: ghi vào `so-danh-gia/module-36.md`: *"Writing chưa có đố
 
 ## Phiên 36.3 — Mock Speaking
 
-**Thời lượng:** khoảng 50 phút
+**Thời lượng:** khoảng 50 phút (10 + 15 + 10 + 15)
+
+> **Ghi chú thời gian:** phần nghe lại chỉ 10 phút, **không** đủ nghe toàn bộ bản 11–14 phút. Xem cách làm ở Bước 3.
 
 > Điều kiện: đề **chưa dùng**, có thiết bị ghi âm hoạt động.
 
@@ -232,20 +244,29 @@ Thứ tự và thời lượng như đề thật:
 | Phần | Thời lượng | Việc |
 |---|---|---|
 | Part 1 | 4–5 phút | 5 câu về bản thân |
-| Part 2 | 3–4 phút | 1 phút chuẩn bị, 2 phút nói |
+| Part 2 | 3–4 phút | 1 phút chuẩn bị, nói **1–2 phút** (khuyến khích gần 2 phút) |
 | Part 3 | 4–5 phút | 4–5 câu thảo luận |
 
 Ghi âm **liên tục**, không cắt, không nghe lại giữa chừng.
 
 Nếu không có người đóng giám khảo: ghi âm câu hỏi trước rồi phát. Ghi rõ cách làm.
 
-### Bước 3 — Nghe lại một lần, ghi mốc thời gian (10 phút)
+**Giới hạn của bằng chứng:** tự ghi âm câu hỏi rồi tự trả lời = bằng chứng **tạo câu**, không phải **tương tác ứng biến**. Muốn có bằng chứng tương tác cần người/mentor thật hỏi tiếp câu **chưa biết trước** dựa trên câu bạn vừa nói. Không có thì ghi `chưa kiểm tương tác ứng biến` trong `so-danh-gia/module-36.md`. Giọng đều không phải bằng chứng đọc giấy.
 
-Chỉ nghe, chưa chấm. Ghi lại:
+### Bước 3 — Nghe lại, ghi mốc thời gian (10 phút)
+
+**Không nghe lại toàn bộ trong 10 phút này** — bản ghi 11–14 phút, cộng thời gian ghi mốc thì không vừa. Cách làm:
+
+1. Nghe **nhanh** để ghi mốc đầu/cuối mỗi phần (3–4 phút) — có thể kéo thanh tua, không cần nghe liền
+2. Nghe lại **đoạn đã đánh dấu** để ghi chi tiết (5–6 phút)
+
+Ghi lại:
 
 - Giây bắt đầu và kết thúc mỗi phần
-- Ba chỗ ngập ngừng dài nhất (giây thứ mấy)
-- Ba chỗ phát âm khó nghe nhất (giây thứ mấy, từ nào)
+- **Mọi** chỗ ngập ngừng quan sát được (giây thứ mấy) — **có thể là 0**
+- **Mọi** chỗ phát âm khó nghe (giây thứ mấy, từ nào) — **có thể là 0**
+
+Muốn nghe lại toàn bộ: làm **ngoài phiên**, ghi rõ "nghe lại toàn bộ ngoài phiên".
 
 ### Bước 4 — Tự chấm bốn tiêu chí (15 phút)
 
@@ -255,7 +276,7 @@ Bắt buộc thêm ba dòng:
 
 - `Bản ghi âm:` có / không
 - `Chất lượng:` rõ / nhiễu / không rõ
-- `Phần chưa đánh giá:` ...
+- `Phần chưa đánh giá:` ... (kèm `chưa kiểm tương tác ứng biến` nếu tự ghi câu hỏi)
 
 **Quy tắc cứng:** không có bản ghi âm → `Speaking: chưa đánh giá`. Không suy từ bất kỳ nguồn nào khác.
 
@@ -263,7 +284,7 @@ Bắt buộc thêm ba dòng:
 
 - Đề mock + nguồn
 - Bản ghi âm liên tục 3 phần
-- Mốc thời gian và ba chỗ ngập ngừng / ba chỗ khó nghe
+- Mốc thời gian và **mọi** chỗ ngập ngừng / khó nghe quan sát được (có thể là 0)
 - Bảng tự chấm + ba dòng bắt buộc
 
 ### Tiêu chí nhận xét
@@ -272,7 +293,7 @@ Bắt buộc thêm ba dòng:
 - Ghi âm liên tục, không cắt
 - Đủ ba phần, thời lượng gần đúng
 - Có mốc thời gian cụ thể, không nhận xét chung
-- Có ghi rõ phần không đánh giá được
+- Ghi rõ phần không đánh giá được **nếu có**; nếu tự ghi câu hỏi, ghi `chưa kiểm tương tác ứng biến`
 
 ---
 
@@ -330,14 +351,16 @@ Ghi bảng:
 |---|---|---|---|---|---|---|
 | … | … | … | … | … | … | … |
 
-Chỉ chọn **ba** lỗi ưu tiên 1. Nhiều hơn ba là không sửa được trong hai tuần.
+Chỉ chọn **tối đa ba** lỗi ưu tiên 1. Nhiều hơn ba là không sửa được trong hai tuần.
+
+**Có thể ít hơn ba, kể cả 0.** Nếu dữ liệu chỉ cho thấy 1–2 lỗi thật sự đáng sửa, chọn chừng đó và ghi *"chưa thấy lỗi thứ ba trong phạm vi dữ liệu hiện có"*. Nếu **không có lỗi nào** đạt 3/3, ghi rõ *"không có lỗi ưu tiên 1 trong phạm vi đã kiểm"* và chuyển sang nâng độ khó (đề mới, dạng khó hơn) — **không** nâng một lỗi 2/3 thành 3/3 cho đủ bảng, không bịa lỗi.
 
 ### Bước 4 — Viết một câu kết luận trung thực (10 phút)
 
 Viết đúng một đoạn, khoảng 4 câu, theo mẫu nội dung sau (bằng lời của bạn):
 
 1. Kỹ năng nào có nhiều bằng chứng nhất, kỹ năng nào ít nhất
-2. Ba lỗi ưu tiên
+2. Các lỗi ưu tiên (tối đa ba, có thể ít hơn hoặc không có)
 3. Điều **chưa** kết luận được vì thiếu dữ liệu
 4. Điều sẽ làm ở phiên 36.5
 
@@ -354,9 +377,9 @@ Không viết "tôi đang ở band X". Không viết "tôi cần lên 7.0 trong 
 
 - Mỗi lỗi có bằng chứng từ biên bản
 - Kỹ năng dưới hai biên bản được ghi "chưa đủ dữ liệu"
-- Đúng ba lỗi ưu tiên 1
+- Tối đa ba lỗi ưu tiên 1; ít hơn ba, hoặc 0, đều đạt nếu khớp dữ liệu
 - Không có kết luận về band
-- Có nêu phần chưa kết luận được
+- Có nêu phần chưa kết luận được **nếu có**
 
 ---
 
@@ -366,7 +389,7 @@ Không viết "tôi đang ở band X". Không viết "tôi cần lên 7.0 trong 
 
 ### Bước 1 — Chọn bài tập bù (10 phút)
 
-Với **mỗi** trong ba lỗi ưu tiên 1, chọn **một** bài tập. Bài tập phải:
+Với **mỗi** lỗi ưu tiên 1 (tối đa ba, có thể ít hơn), chọn **một** bài tập. Bài tập phải:
 
 - Làm được trong 15–20 phút
 - Có đầu ra kiểm được (không phải "đọc thêm")
@@ -389,7 +412,7 @@ Bảng chọn:
 
 ### Bước 2 — Làm bài tập bù (45 phút)
 
-Làm cả ba, mỗi bài 15 phút. Bấm giờ.
+Làm các bài đã chọn, mỗi bài 15 phút. Bấm giờ. (Nếu chỉ có 1–2 lỗi ưu tiên 1, làm chừng đó và dùng thời gian còn lại cho nhiệm vụ chuyển giao ở Bước 3.)
 
 Ghi kết quả từng bài: làm được gì, còn sai gì.
 
@@ -411,14 +434,14 @@ Vào `so-danh-gia/module-36.md`:
 
 ### Sản phẩm cần nộp
 
-- Ba bài tập bù đã chọn, có lý do
+- Các bài tập bù đã chọn (theo số lỗi ưu tiên 1, tối đa ba), có lý do
 - Kết quả từng bài
 - Một nhiệm vụ chuyển giao mới
 - Bảng ghi lại
 
 ### Tiêu chí nhận xét
 
-- Ba bài tập nhắm đúng ba lỗi ưu tiên 1
+- Mọi bài tập đều nhắm đúng một lỗi ưu tiên 1 (không bắt phải đủ ba bài)
 - Mỗi bài làm trong thời gian đặt ra
 - Có nhiệm vụ chuyển giao **mới**, không lặp bài vừa luyện
 - Ghi trung thực bài nào chưa chuyển được
@@ -429,7 +452,7 @@ Vào `so-danh-gia/module-36.md`:
 
 **Thời lượng:** 95 phút (10 + 60 + 15 + 5 + 5), chia hai chặng
 
-> **Điều kiện bắt buộc:** phải dùng đề **chưa gặp**. Kiểm `so-danh-gia/de-giu-lai.md` trước. Nếu không còn đề chưa gặp, **dừng** và ghi thiếu dữ liệu — đây là kết quả hợp lệ, không phải thất bại.
+> **Điều kiện bắt buộc:** phải dùng đề **chưa gặp**. Kiểm sổ đề chung `so-on/de-luyen.md` trước — tìm dòng `dự trữ`. Nếu không còn, **dừng** và ghi thiếu dữ liệu — đây là kết quả hợp lệ, không phải thất bại.
 
 ### Bước 1 — Kiểm đề trước khi làm (10 phút)
 
@@ -467,29 +490,53 @@ Ghi: số câu đúng / tổng, thời gian, điều kiện.
 
 ### Bước 3 — So sánh với các lần trước (15 phút)
 
-Đây là phần chính của phiên. Lập bảng:
+> **Lưu ý thời gian:** nghe lại **toàn bộ** một bản mock dài 11–14 phút **không vừa 10 phút**. Bước này chỉ nghe **đoạn đã đánh dấu** (2–3 phút), không nghe lại toàn bộ. Muốn nghe toàn bộ thì làm ngoài phiên, ghi rõ.
 
-| Kỹ năng | Lần 1 (ngày) | Lần 2 (ngày) | Lần 3 (ngày) | Chênh lệch |
+Đây là phần chính của phiên.
+
+**Listening / Reading — so bằng số câu đúng, nhưng chỉ khi so được:**
+
+| Kỹ năng | Lần 1 (ngày) | Lần 2 (ngày) | Mẫu số | Cùng dạng đề? | Chênh lệch |
+|---|---|---|---|---|---|
+| Reading | …/40 | …/40 | 40 | có / không | … câu |
+| Listening | …/40 | …/40 | 40 | có / không | … câu |
+
+**Chỉ so khi đủ ba điều:** cùng **mẫu số** (cùng 40 câu), **cùng điều kiện** (một lần, đúng giờ), **dạng bài tương đương**. Nếu một lần là 8/10 bài luyện ngắn và lần kia 30/40 full test, **không** đặt cạnh nhau — ghi *"không so được"*.
+
+**Writing / Speaking — so bằng profile bốn tiêu chí, KHÔNG bằng số câu đúng:**
+
+| Kỹ năng | Tiêu chí | Lần 1 | Lần 2 | Bằng chứng thay đổi |
 |---|---|---|---|---|
-| … | … | … | … | … |
+| Writing | Task Response | | | trích câu |
+| Writing | Coherence & Cohesion | | | trích câu |
+| Writing | Lexical Resource | | | trích câu |
+| Writing | Grammatical Range & Accuracy | | | trích câu |
+| Speaking | Fluency & Coherence | | | mốc thời gian trong bản ghi |
+| Speaking | Lexical Resource | | | trích |
+| Speaking | Grammatical Range & Accuracy | | | trích |
+| Speaking | Pronunciation | | | mốc thời gian |
 
-Ghi **số câu đúng**, không ghi band.
+Mỗi ô ghi **nhận xét + bằng chứng**, không ghi band. Không có "…/40" cho Writing hay Speaking.
 
-Rồi trả lời ba câu:
+Rồi trả lời bốn câu:
 
-1. Kết quả có **ổn định** không? (chênh lệch trong khoảng bao nhiêu câu?)
-2. Nếu chênh nhiều, khác biệt nằm ở đâu — độ khó đề, hay sức tập trung, hay một dạng bài cụ thể?
-3. Có kỹ năng nào **chưa đủ ba lần**? Ghi rõ.
+1. Kết quả có **ổn định** không? (chênh lệch trong khoảng bao nhiêu, và **ở mức nào**?)
+2. Mức đó **cách mục tiêu bao xa**? Đối chiếu với **profile B (đích)** ở `MUC-TIEU.md` — không chỉ profile A (mốc trung gian). Nêu rõ đang ở đâu so với **đích overall ≥7.0**: tính **trung bình bốn kỹ năng rồi làm tròn 0.5**, và ghi **cả hai** con số (thô và sau làm tròn). 6.75 thô cho overall **7.0**.
+3. Nếu chênh nhiều, khác biệt nằm ở đâu — độ khó đề, sức tập trung, hay một dạng bài cụ thể?
+4. Có kỹ năng nào **chưa đủ hai lần**? Ghi rõ.
+
+> **"Ổn định" một mình không đủ.** Ba bài 10/40 đều nhau là **ổn định ở mức thấp** — không phải bằng chứng sẵn sàng thi. Phải ghi cả **mức** và **độ ổn định**.
 
 ### Bước 4 — Kết luận có giới hạn (5 phút)
 
 Viết vào `so-danh-gia/module-36.md` đoạn kết luận cuối chặng. Bắt buộc có đủ năm phần:
 
 1. **Số lần làm bài mới** cho mỗi kỹ năng
-2. **Mức hiện tại** — mô tả bằng số câu đúng và khoảng chênh lệch, không bằng band
-3. **Phần chưa đánh giá** — kỹ năng nào thiếu bằng chứng, tiêu chí nào không chấm được
-4. **Đối chiếu độc lập** — có hay chưa, cho Writing và Speaking
-5. **Điều không kết luận được** — ví dụ: *"Không kết luận được overall vì Writing và Speaking chưa có đối chiếu độc lập, và Listening mới có hai lần làm."*
+2. **Mức hiện tại** — LR bằng số câu đúng + mẫu số + nguồn; WS bằng profile bốn tiêu chí + bằng chứng. Không ghi band.
+3. **Khoảng cách tới mục tiêu** — so với profile ở `MUC-TIEU.md`, nêu rõ mức hiện tại cách mức mục tiêu bao xa. Đây là **lựa chọn của chương trình**, không phải yêu cầu của nơi tiếp nhận nào.
+4. **Phần chưa đánh giá** — kỹ năng nào thiếu bằng chứng, tiêu chí nào không chấm được. **Có thể là 0** nếu bạn chấm được cả bốn.
+5. **Đối chiếu độc lập** — có hay chưa, cho Writing và Speaking
+6. **Điều không kết luận được** — chỉ ghi khi thật sự có. Ví dụ: *"Không kết luận được overall vì Writing và Speaking chưa có đối chiếu độc lập."* Nếu đã có đủ bằng chứng cho cả bốn kỹ năng, ghi *"không có điều nào bắt buộc phải để trống"*.
 
 ### Bước 5 — Quyết định bước tiếp (5 phút)
 
@@ -497,9 +544,11 @@ Ba lựa chọn, chọn một, ghi lý do:
 
 | Lựa chọn | Khi nào |
 |---|---|
-| Tiếp tục chặng 6, ôn thêm | Còn lỗi ưu tiên 1 chưa chuyển được |
-| Chuyển sang luyện đề ngoài chương trình | Đã ổn định, cần thêm đề |
-| Chuẩn bị thi thật | Đã ổn định, đã có đối chiếu độc lập, đã có ngày thi |
+| Tiếp tục chặng 6, ôn thêm | Còn lỗi ưu tiên 1 chưa chuyển được, **hoặc** mức hiện tại còn xa **profile B (đích)** |
+| Chuyển sang luyện đề ngoài chương trình | Đã **gần** mức mục tiêu **và** ổn định, cần thêm đề |
+| Chuẩn bị thi thật | Đã **gần** mức mục tiêu, **ổn định**, có đối chiếu độc lập, có ngày thi |
+
+**"Đã ổn định" một mình không đủ cho hai lựa chọn cuối.** Phải có **mức** gần **profile B (đích)**, và **overall sau làm tròn** phải **≥ 7.0** — trung bình bốn kỹ năng rồi làm tròn 0.5, nên **6.75 thành 7.0**. Ba bài 10/40 đều nhau **không** mở được lựa chọn "chuẩn bị thi thật". Tổ hợp 7/7/6/6 cho overall 6.5 — vẫn **chưa** đủ; tổ hợp 7/7/6.5/6.5 cho overall **7.0** — **đủ** phần mức.
 
 Ghi rõ điều kiện còn thiếu cho lựa chọn đã chọn.
 
@@ -515,18 +564,21 @@ Ghi rõ điều kiện còn thiếu cho lựa chọn đã chọn.
 ### Tiêu chí nhận xét
 
 - Đề thực sự chưa gặp, có xác nhận
-- So sánh bằng số câu đúng, không bằng band
-- Có nêu kỹ năng chưa đủ ba lần
+- LR so bằng số câu đúng **khi cùng mẫu số + cùng điều kiện + dạng tương đương**; nếu không, ghi "không so được"
+- WS so bằng **profile bốn tiêu chí + bằng chứng**, **không** điền số câu đúng/40
+- Có nêu **mức** hiện tại **và** độ ổn định; có so với **profile B (đích)** và phép tính overall
+- Có nêu kỹ năng chưa đủ hai lần (nếu có)
 - Có nêu tình trạng đối chiếu độc lập
-- Có ít nhất một điều được ghi là "không kết luận được"
 - Không có câu nào khẳng định đạt 7.0
 
 ### Điều kiện qua chặng 6
 
 - Nhiều lần làm bài **mới**, đủ bốn kỹ năng (mỗi kỹ năng ít nhất hai lần; ba lần là mức đủ để nói về độ ổn định)
 - Có đối chiếu độc lập khi có thể, hoặc ghi rõ chưa có
-- Bảng so sánh độ ổn định có số liệu thật
-- Đoạn kết luận có đủ năm phần, kể cả phần "không kết luận được"
+- Bảng so sánh độ ổn định có số liệu thật, **và** có ghi mức hiện tại
+- Mức hiện tại đã **gần profile B (đích)** ở `MUC-TIEU.md` **và** **overall sau làm tròn ≥ 7.0** — tính trung bình bốn kỹ năng rồi làm tròn 0.5. Tổ hợp 7/7/6.5/6.5 cho 6.75 → **7.0**, đạt. Nếu overall sau làm tròn dưới 7.0, chưa kết luận sẵn sàng thi
+- Nếu chương trình áp thêm **ngưỡng dự phòng trung bình thô ≥ 7.0**, ghi rõ đó là mức cao hơn mục tiêu, và nêu **cả hai** kết luận: đạt/không đạt overall, đạt/không đạt dự phòng
+- Đoạn kết luận có đủ sáu phần (phần "không kết luận được" ghi khi có)
 - **Không** kết luận đạt 7.0 từ một bài viết hay một bài đọc
 
 Nếu thiếu đề chưa gặp: chặng 6 **chưa hoàn thành phần đánh giá**, dù các bài luyện đã làm. Ghi đúng như vậy.
@@ -542,7 +594,11 @@ Nếu thiếu đề chưa gặp: chặng 6 **chưa hoàn thành phần đánh gi
 - **Không kết luận từ một bài.** Một bài đọc 32/40, một bài viết tốt, một lượt nói trôi — không cái nào đủ.
 - **Overall khác từng kỹ năng.** Chỉ tính overall khi cả bốn kỹ năng có bằng chứng **cùng loại**. Nếu Writing và Speaking chưa có đối chiếu độc lập, ghi `overall: chưa kết luận`.
 - **Số câu đúng không phải hằng số.** S19 ghi rõ số câu cần thiết thay đổi theo từng đề. Ghi số câu đúng là số liệu gốc; band chỉ là ước lượng có ghi chú.
-- **Bài luyện khác bài đánh giá.** Nghe lại, xem đáp án, sửa giữa bài → bài luyện. Chỉ bài một lần, đúng giờ, không trợ giúp mới là bài đánh giá.
+- **Bài luyện khác bài đánh giá.** Ba mức, đừng gộp:
+  - **Bài đánh giá:** làm một lần, đúng giờ, **không trợ giúp bên ngoài**. **Được tự xem lại và tự sửa trong thời gian quy định** — kể cả tự sửa một câu trước khi hết giờ; việc này **không** làm mất tư cách đánh giá.
+  - **Bài luyện:** có tra cứu, mở key/đáp án/bài mẫu, hoặc nhận trợ giúp **trong lúc làm**; nghe lại nhiều lần ngoài quy định của bài; hoặc làm lại sau khi đã biết đáp án.
+  - **Bản chữa sau giờ:** lưu **riêng**, không thay bản đánh giá trong giờ và không thay điểm gốc.
+  - **Lưu ý riêng cho Listening:** "nghe một lần" là **luật của bài đánh giá Listening**, không phải luật chung cho mọi kỹ năng. Nghe lại trong bài luyện là đúng; tự sửa đáp án trong lúc nghe một lần **vẫn** là bài đánh giá.
 - **Đề mẫu khác full mock.** Ba phiên mock rời không phải một full mock liền. Nếu muốn full mock, sắp lịch riêng khoảng 2 giờ 45 phút và ghi ngày giờ.
 - **Bài tự soạn là mô phỏng.** Ghi nhãn `mô phỏng`.
 - **Đề giữ lại phải chưa gặp.** Hết đề chưa gặp → nêu thiếu dữ liệu. Đây là kết quả hợp lệ, không phải lỗi cần che.

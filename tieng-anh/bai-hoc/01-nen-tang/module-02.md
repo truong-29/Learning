@@ -390,13 +390,22 @@ Xong câu 1 mới sang câu 2.
 
 **Tình huống mới:** Công ty có người mới tên **QUANG**, làm tester, ngồi phòng QA ở tầng 3, quản lý trực tiếp là chị **MAI**.
 
-Bạn là người giới thiệu Quang cho một đồng nghiệp khác. Làm **5 cặp hỏi–đáp** về Quang, mỗi cặp một thông tin:
+**Chốt vai trước khi viết:** bạn đang nói **về** Quang với một đồng nghiệp khác. Vì vậy chủ ngữ trong câu hỏi là **he**, không phải *you*.
+
+| Vai | Dạng câu hỏi | Ví dụ |
+|---|---|---|
+| Nói **về** Quang (bài này) | *What's **his** name?* · *Where **is he** from?* | đúng |
+| Hỏi **trực tiếp** Quang | *What's **your** name?* | **khác vai** — không dùng ở đây |
+
+Làm **5 cặp hỏi–đáp** về Quang, mỗi cặp một thông tin:
 
 1. Tên
 2. Công việc
 3. Bộ phận hoặc tầng
 4. Quản lý
-5. Một câu phủ định đúng sự thật (ví dụ: anh ấy không ở đây hôm nay)
+5. **Một câu phủ định** — dùng đúng một trong các dữ kiện đã cho: *he isn't in the office today* (nếu bạn chọn giả định này), *he isn't on the second floor* (anh ấy ở tầng 3), hoặc *his manager isn't Ms. Lan* (quản lý là chị Mai)
+
+> **Về câu 5:** bài **không nói** Quang có mặt hôm nay hay không. Nếu bạn dùng *"he isn't here today"*, ghi rõ đó là **giả định của bạn**. Cách an toàn hơn: dùng dữ kiện **đã có** — sai tầng, sai tên quản lý.
 
 Mỗi cặp phải có **câu hỏi của bạn** và **câu trả lời**. Không dùng lại câu mẫu trong bài — đổi từ, đổi trật tự thông tin.
 
@@ -424,8 +433,9 @@ Ghi vào `so-danh-gia/module-02.md`:
 ### Tiêu chí nhận xét
 
 - Đủ 5 cặp, mỗi cặp một thông tin khác nhau, không trùng
+- Câu hỏi dùng **he/his** (nói về Quang), không lẫn sang *you/your*
 - Câu hỏi đúng trật tự, câu trả lời ngắn đúng dạng
-- Có ít nhất một câu phủ định đúng cấu trúc be
+- Có ít nhất một câu phủ định đúng cấu trúc be, **dựa trên dữ kiện đã cho** hoặc ghi rõ giả định
 - Không đọc lại câu mẫu trong bài — câu phải do bạn tạo
 - Bảng tự đánh giá ghi bằng chứng cụ thể, không ghi "đã làm" chung chung
 

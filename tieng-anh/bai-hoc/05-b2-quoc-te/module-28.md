@@ -37,11 +37,12 @@ Ngày kiểm link: 2026-12-29. Đã mở được trang danh mục; **chưa mở
 
 ## Cách học mô-đun này
 
-- Mỗi phiên viết **một phần** của cùng một báo cáo, rồi ghép lại ở phiên 28.6. Không viết báo cáo mới mỗi phiên.
+- Phiên 28.1–28.5: mỗi phiên viết **một phần** của **cùng một** báo cáo, dùng **cùng một** sự cố. Không viết báo cáo mới mỗi phiên.
+- Phiên 28.6: **hai việc tách biệt** — (a) **lắp** báo cáo cũ đã viết ở 28.1–28.5 để kiểm tính liền mạch (8 phút, có trong Phần 1); (b) viết **một sự cố mới** trong thời gian giới hạn để kiểm chuyển giao. Đọc kỹ phiên 28.6 để biết phần nào tính là đánh giá.
 - Chọn **một sự cố thật** bạn từng gặp ở chỗ làm (hoặc một sự cố giả định rõ ràng nếu bạn chưa gặp). Dùng cùng sự cố suốt mô-đun.
 - Viết bằng tiếng Anh, không viết tiếng Việt rồi dịch. Nếu bí từ, dùng từ đơn giản hơn — đúng nghĩa quan trọng hơn đẹp.
 - Mỗi bước một yêu cầu. Không vừa viết vừa sửa câu chữ.
-- Lưu bài vào `bai-luyen/05-bao-cao-su-co.md`.
+- Lưu bài vào `bai-lam/28/<ngày>-su-co-1.md` (sự cố chính) và `...-su-co-2.md` (sự cố ở 28.6). Không ghi vào `bai-luyen/`.
 
 ---
 
@@ -151,9 +152,12 @@ Gợi ý từ nối thời gian: `At first`, `Then`, `Shortly after`, `By 15:00`
 
 ### Bước 4 — Tự kiểm (7 phút)
 
-Đọc lại 5 câu và trả lời **một** câu: có câu nào nói về **người** thay vì **việc** không?
+Đọc lại 5 câu và trả lời **hai** câu — đây là hai việc khác nhau:
 
-Nếu có, viết lại câu đó.
+1. Có câu nào **quy kết trách nhiệm** cho một cá nhân không? (*"Nam forgot to check the config"* → viết lại thành *"The config change was not reviewed"*.) Nếu có, viết lại.
+2. Có câu nào **thiếu tác nhân** khi tác nhân là dữ kiện quan trọng không? (*"The deployment was rolled back"* — ai làm, lúc nào?) Nếu có, thêm tác nhân **trung tính**.
+
+**Báo cáo blameless không có nghĩa xóa mọi tên người.** *"The on-call engineer rolled back the deployment at 14:45"* là câu đúng: nêu **việc** và **ai làm**, không quy kết lỗi. Câu sai là *"Nam caused the outage"* — quy kết khi chưa đủ căn cứ.
 
 ### Sản phẩm cần nộp
 
@@ -165,7 +169,7 @@ Nếu có, viết lại câu đó.
 ### Tiêu chí nhận xét
 
 - 5 câu theo trình tự thời gian, không nhảy
-- Không có tên người trong câu nêu lỗi
+- **Không quy kết trách nhiệm** cho cá nhân khi chưa đủ căn cứ. **Được** nêu tác nhân trung tính khi đó là dữ kiện (*the on-call engineer rolled back…*)
 - Thì dùng đúng: việc kết thúc dùng quá khứ đơn
 - Có ít nhất một mốc thời gian cụ thể
 
@@ -240,14 +244,26 @@ Nếu không có, thêm vào.
 
 ### Bước 1 — Động từ hành động (8 phút)
 
-Ở báo cáo sự cố, động từ phải cụ thể. Đọc bảng và chọn **3** động từ bạn sẽ dùng:
+Ở báo cáo sự cố, động từ phải cụ thể. Nhưng **cụ thể không có nghĩa là thay từ tùy thích** — mỗi động từ mô tả **một việc khác nhau**. Chọn đúng việc bạn đã làm:
 
-| Động từ chung | Thay bằng |
-|---|---|
-| fixed | restored, rolled back, patched, reverted |
-| checked | verified, reproduced, compared logs |
-| told | notified, informed, escalated to |
-| stopped | disabled, paused, blocked |
+| Động từ chung | Có thể thay bằng | **Chỉ khi** bạn thật sự làm việc đó |
+|---|---|---|
+| fixed | restored, rolled back, patched, reverted | Bạn khôi phục / quay lui / vá / đảo thay đổi |
+| checked | **verified** | Bạn xác nhận lại một điều đã biết là đúng |
+| checked | **reproduced** | Bạn **làm lại được** lỗi |
+| checked | **compared logs** | Bạn **đặt hai bản log cạnh nhau** để tìm khác biệt |
+| told | notified, informed, escalated to | Bạn báo cho ai, hoặc đẩy lên cấp trên |
+| stopped | disabled, paused, blocked | Bạn tắt / tạm dừng / chặn |
+
+**Ba từ này KHÔNG thay nhau được:**
+
+- *I **compared** the logs* — bạn đọc hai bản log. **Không** có nghĩa bạn tái hiện được lỗi.
+- *I **reproduced** the bug* — bạn làm lỗi xuất hiện lại. **Không** có nghĩa bạn đã so log.
+- *I **verified** the fix* — bạn kiểm và thấy đúng. **Không** có nghĩa bạn đã sửa.
+
+Viết sai một trong ba là **báo cáo sai sự thật**, không phải lỗi phong cách.
+
+Đọc bảng và chọn **3** động từ bạn **thật sự đã làm** trong sự cố của mình.
 
 ### Bước 2 — Phân biệt việc xong và việc đang làm (10 phút)
 
@@ -289,7 +305,8 @@ Nếu có, viết lại câu đó trung tính hơn.
 
 - Dùng động từ cụ thể, không dùng `fixed` cho mọi việc
 - Phân biệt rõ việc xong / đang làm / sẽ làm
-- Không có câu nhận công hoặc đổ lỗi
+- Không **đổ lỗi** cho cá nhân — nhưng **vẫn nêu người thực hiện** bằng cách trung tính. *The on-call engineer rolled back the deployment at 14:45* là câu đúng: nêu việc, không quy kết trách nhiệm
+- Không nhận công thay người khác; ghi đúng ai làm gì
 
 ---
 
@@ -359,9 +376,11 @@ I will send an update on 2027-01-05.
 > Đọc D11 sau khi đã viết xong bài của mình — dùng để **so sánh**, không để chép.
 > D11 là bài C1, nâng cao. Nếu quá khó, bỏ phần so sánh và ghi rõ.
 
-### Phần 1 — Ôn nhanh (8 phút)
+### Phần 1 — Lắp báo cáo cũ + ôn nhanh (8 phút)
 
-Không nhìn tài liệu, làm **một** việc: viết ra 4 phần của báo cáo sự cố và 3 từ không được dùng trong phần bước tiếp theo.
+**Việc 1 (4 phút): lắp báo cáo cũ.** Ghép 4 phần đã viết ở 28.1–28.5 thành **một** báo cáo hoàn chỉnh trong `bai-lam/28/<ngày>-su-co-1.md`. Đọc liền một lượt, đánh dấu chỗ nào đứt mạch hoặc lặp ý. Ghi 1 dòng: *"chỗ đứt mạch: ___"*.
+
+**Việc 2 (4 phút): ôn nhanh.** Không nhìn tài liệu: viết ra 4 phần của báo cáo sự cố và 3 từ không được dùng trong phần bước tiếp theo.
 
 ### Phần 2 — Kiểm tra chuyển giao (27 phút)
 
@@ -392,6 +411,7 @@ Sau khi viết xong:
 
 ### Sản phẩm cần nộp
 
+- Báo cáo cũ đã lắp (4 phần ghép lại) + 1 dòng ghi chỗ đứt mạch
 - Báo cáo sự cố mới, 200–250 từ, đủ 4 phần
 - 1 điểm D11 làm tốt hơn bạn + 1 điểm bạn phù hợp hơn
 - Bảng tự đánh giá đã điền

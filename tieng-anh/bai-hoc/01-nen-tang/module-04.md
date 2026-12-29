@@ -310,10 +310,10 @@ Cùng một từ, có "the" hay không là khác nghĩa. Đây là lỗi **dùng
 
 Viết 8 câu về công việc của bạn. Trong 8 câu:
 
-- 4 câu **có** "the" (mỗi trường hợp ở Bước 1 ít nhất một câu)
-- 4 câu **không** có mạo từ (mỗi trường hợp ở Bước 2 ít nhất một câu)
+- **4 câu có "the"** — phủ **ít nhất 2 trong 3** trường hợp dùng *the* ở Bước 1 (ba trường hợp: đã nhắc tới · duy nhất · được cụm sau xác định)
+- **4 câu không có mạo từ** — phủ **ít nhất 2 trong 5** trường hợp bỏ mạo từ ở Bước 2 (năm dòng: số nhiều chung · không đếm được chung · tên riêng · bữa ăn/thứ · ngôn ngữ/môn học)
 
-Với mỗi câu, ghi **một dòng** giải thích vì sao có hoặc không có "the".
+Với mỗi câu, ghi **một dòng** giải thích vì sao có hoặc không có "the", và **trường hợp nào** câu đó minh họa.
 
 Mẫu:
 
@@ -483,8 +483,11 @@ Ghi vào `so-danh-gia/module-04.md`:
 
 - Đủ 5 câu, có ít nhất một danh từ số nhiều và một danh từ không đếm được
 - Dùng đúng cả a/an và the, mạo từ khớp với âm đầu và với việc người nghe đã biết vật đó chưa
-- Bảng giải thích nêu được lý do cho **từng** câu, không chỉ câu khó
-- Nếu viết đúng nhưng không giải thích được: ghi **chưa đạt** (nhớ mẫu, chưa hiểu quy tắc)
+- **Bằng chứng hiểu — chọn một trong hai, không bắt buộc cả hai:**
+  - (a) **Giải thích bằng lời** được lý do cho ít nhất 3/5 câu, **hoặc**
+  - (b) **Áp dụng đúng trên câu mới**: viết thêm 3 câu mới (chưa có trong bài) dùng a/an/the đúng — đây là bằng chứng mạnh hơn việc phát biểu quy tắc
+- Viết đúng mà **không** giải thích được **và** không làm được câu mới → ghi **chưa đạt**
+- Viết đúng, không giải thích được, **nhưng làm đúng 3 câu mới** → **đạt**. Không kết luận "chỉ học thuộc" khi người học dùng đúng trong ngữ cảnh mới
 
 ### Biến thể kiểm tra chuyển giao
 
@@ -499,10 +502,10 @@ Yêu cầu: ít nhất 4/5 câu mạo từ đúng **và** giải thích đúng l
 ### Điều kiện qua mô-đun 04
 
 - Mô tả được 5 đồ vật với mạo từ đúng
-- Giải thích được **vì sao** chọn a/an/the ở từng câu
+- Có **một** trong hai bằng chứng hiểu: giải thích được lý do **hoặc** áp dụng đúng trên 3 câu mới
 - Không thêm "s" vào danh từ không đếm được
 
-Nếu người học viết đúng nhưng không giải thích được, ghi **chưa đạt** — vì đó là nhớ mẫu, chưa phải hiểu quy tắc.
+**Vì sao không bắt buộc giải thích:** người học dùng đúng nhiều biến thể mới vẫn có thể không phát biểu được quy tắc thành lời. Đó là **thiếu siêu ngôn ngữ**, không phải thiếu năng lực. Chỉ khi người học vừa không giải thích được **vừa** sai ở câu mới thì mới kết luận là nhớ mẫu.
 
 ---
 
@@ -513,5 +516,6 @@ Nếu người học viết đúng nhưng không giải thích được, ghi **c
 - **Không dạy "the" với so sánh nhất, "the" trong tên sông/núi, hay mạo từ trong cụm thành ngữ.** Nội dung đó ở chặng sau.
 - Nếu người học đã vững a/an: rút ngắn 04.3, dành thời gian cho 04.4 (phần bỏ "the" mới là chỗ khó).
 - **Sửa lỗi dùng từ trước lỗi phong cách.** "an information" là lỗi dùng từ (sai loại danh từ), phải sửa. Cách nói "some information" hay "a piece of information" đều đúng, không ép một cách.
+- **Không bắt mọi câu phải kèm lời giải thích quy tắc.** Ưu tiên kiểm bằng **câu mới**: đưa 2–3 câu chưa có trong bài, xem người học chọn mạo từ đúng không. Đó là bằng chứng sát mục tiêu giao tiếp hơn việc phát biểu "vì u là nguyên âm".
 - D05 có phần "things in general" và "particular groups" — dùng đúng hai phần này cho 04.4, bỏ các ví dụ về động vật, thời tiết không liên quan công việc.
 - Không dạy danh từ ghép (compound noun) hay sở hữu cách ('s) ở mô-đun này.

@@ -89,7 +89,7 @@ Warning: do not turn off "Security alerts". You will not receive login warnings.
 
 ### Bước 3 — Phân loại (10 phút)
 
-Chép lại tài liệu trên thành ba cột trong `bai-luyen/17-ba-phan.md`:
+Chép lại tài liệu trên thành ba cột trong `bai-lam/17.1/<ngày>-lan1.md`:
 
 | Prerequisites | Steps | Warnings |
 |---|---|---|
@@ -111,6 +111,16 @@ Chép lại tài liệu trên thành ba cột trong `bai-luyen/17-ba-phan.md`:
 - Nhận ra *Note* và *Warning* khác mức độ
 - Câu trả lời 2 nêu đúng hậu quả
 - Không cần dịch toàn bộ — chỉ cần hiểu đúng
+
+**Cách kiểm (đáp án nằm ngay trong bài đọc — đây là bài nhận diện, không phải bài kiểm độc lập):**
+
+| Cột | Phải có |
+|---|---|
+| Prerequisites | 2 dòng: *a test account and the latest version of the app* · *permission to change settings* |
+| Steps | 5 dòng, đúng thứ tự 1→5 |
+| Warnings | 2 dòng: *Note: the change applies only to your own account* · *Warning: do not turn off Security alerts* |
+
+Vì đáp án nằm trong bài, **đừng coi bài này là bằng chứng đọc hiểu độc lập**. Nó là bài **nhận diện cấu trúc**. Bằng chứng đọc hiểu thật nằm ở 17.2 (làm theo hướng dẫn) và 17.5 (giải thích lại).
 
 ---
 
@@ -144,11 +154,13 @@ Warning: if you choose the role "Admin" by mistake, the new user can change all 
 
 ### Bước 2 — Tóm tắt 5 bước bằng lời mình (20 phút)
 
-Viết lại 5 bước bằng tiếng Anh, **không chép nguyên văn**. Mỗi bước một câu ngắn, bắt đầu bằng động từ.
+Viết lại **5 bước** bằng tiếng Anh, **không chép nguyên văn**. Mỗi bước một câu ngắn, bắt đầu bằng động từ.
+
+> **Được gộp bước.** Bước 3 trong tài liệu gốc (*click "Add user" and fill in the email*) và bước 4 (*choose the role*) có thể gộp thành một bước nếu bạn viết *Add a user with the Tester role and an email address* — miễn **đủ 5 thao tác**: mở trang Users · bấm Add user · nhập email · chọn role · bấm Create. Ghi rõ nếu bạn gộp.
 
 Sau đó tra 3 từ đã ghi ở Bước 1 và ghi nghĩa vào cạnh.
 
-Viết vào `bai-luyen/17-tom-tat-5-buoc.md`.
+Viết vào `bai-lam/17.2/<ngày>-lan1.md`.
 
 ### Bước 3 — Kiểm lại (5 phút)
 
@@ -185,26 +197,42 @@ Viết lại 5 bước đó cho **một người không biết tiếng Anh**, d�
 | unless | trừ khi, nếu không | *The app will not start unless you run the setup first.* |
 | provided (that) | với điều kiện là | *You can deploy today, provided that the tests pass.* |
 
-**Cấu trúc cần dùng ở chặng này — chỉ một dạng:**
+**Cấu trúc cần dùng ở chặng này:**
 
 ```
-If + hiện tại đơn , will / can / must + động từ nguyên mẫu
+If/Unless/Provided + hiện tại đơn , (will / can / must + V)  hoặc  (mệnh lệnh)  hoặc  (hiện tại đơn)
 ```
 
-Ví dụ: *If the test fails, you **must** tell the team.*
+Ví dụ: *If the test fails, you **must** tell the team.* · *If the test fails, **tell** the team.*
 
 Không dùng *would* hay *had* trong câu điều kiện ở mô-đun này.
 
-### Bước 2 — *Unless* = *if not* (8 phút)
+### Bước 2 — *Unless* mang nghĩa "trừ khi" (8 phút)
 
-*Unless* đã có nghĩa phủ định bên trong. Vì vậy **không** thêm *not* sau *unless*.
+*Unless* = "trừ khi / nếu không". **Mệnh đề sau *unless* đã mang nghĩa phủ định**, nên **thường** không cần *not*:
 
-| Đúng | Sai |
+| Câu | Nghĩa | Ghi chú |
+|---|---|---|
+| *Unless you save the file, the change is lost.* | Nếu bạn **không** lưu, thay đổi mất | Dạng chuẩn, hay gặp nhất |
+| *You cannot log in unless you confirm your email.* | Bạn không đăng nhập được **trừ khi** xác nhận email | Dạng chuẩn |
+
+**Nhưng `unless + not` không bị cấm tuyệt đối.** Có câu cần phủ định để đúng nghĩa:
+
+```
+Keep the current setup unless it doesn't meet the new requirement.
+```
+
+Nghĩa: giữ nguyên **trừ khi** nó **không** đáp ứng yêu cầu mới. Bỏ *not* sẽ thành "trừ khi nó đáp ứng" — **đảo nghĩa**. Vì vậy đừng xóa *not* một cách máy móc; hãy đọc **nghĩa của cả hai mệnh đề**.
+
+Lỗi thật cần sửa là **phủ định thừa làm đảo nghĩa**, ví dụ *Unless you don't save the file…* khi ý muốn nói "nếu bạn không lưu".
+
+**Mệnh đề chính không chỉ có *will/can/must*.** Ba dạng đều đúng và bài này dùng cả ba:
+
+| Dạng mệnh đề chính | Ví dụ |
 |---|---|
-| *Unless you save the file, the change is lost.* | *Unless you don't save the file...* |
-| *You cannot log in unless you confirm your email.* | *...unless you don't confirm...* |
-
-Đọc to 2 câu đúng.
+| *will / can / must* + V | *If the build fails, you **must** check the logs.* |
+| **Mệnh lệnh** (V nguyên mẫu) | *If the build fails, **check** the logs.* |
+| **Hiện tại đơn** (sự thật chung) | *If the tests pass, the build **goes** to staging.* |
 
 ### Bước 3 — Viết 8 câu (20 phút)
 
@@ -214,7 +242,9 @@ Viết 8 câu điều kiện về công việc IT. Yêu cầu:
 - 2 câu dùng *unless*
 - 2 câu dùng *provided that*
 
-Mỗi câu nêu một điều kiện và một việc cần làm. Viết vào `bai-luyen/17-dieu-kien.md`.
+Mỗi câu nêu một điều kiện và một việc cần làm. Viết vào `bai-lam/17.3/<ngày>-lan1.md`.
+
+**Đa dạng mệnh đề chính:** dùng ít nhất **hai** trong ba dạng ở bảng trên (will/can/must · mệnh lệnh · hiện tại đơn).
 
 ### Sản phẩm cần nộp
 
@@ -224,13 +254,15 @@ Mỗi câu nêu một điều kiện và một việc cần làm. Viết vào `b
 
 - Đủ 8 câu, đúng tỉ lệ 4/2/2
 - Mệnh đề *if/unless/provided* dùng hiện tại đơn
-- Mệnh đề chính dùng *will/can/must* + động từ nguyên mẫu
-- Không có *not* sau *unless*
-- Không dùng *would* hay *had* + V3
+- Mệnh đề chính thuộc một trong ba dạng đã học
+- **Nghĩa hai mệnh đề khớp nhau** — đây là tiêu chí chính, quan trọng hơn việc có hay không có *not* sau *unless*
+- Không dùng *would* hay *had* + V3 (ngoài phạm vi mô-đun này)
 
 ### Biến thể kiểm tra chuyển giao
 
 Viết lại 2 câu dùng *if* thành câu dùng *unless* mà **nghĩa không đổi**.
+
+Ví dụ: *If you don't confirm your email, you cannot log in.* → *You cannot log in unless you confirm your email.*
 
 ---
 
@@ -246,11 +278,17 @@ Viết lại 2 câu dùng *if* thành câu dùng *unless* mà **nghĩa không đ
 | Caution | trung bình | có thể gây lỗi hoặc mất dữ liệu nhỏ | Làm sai thì phải sửa lại |
 | Warning | cao | có thể mất dữ liệu, mất quyền, hoặc hỏng hệ thống | Làm sai thì hậu quả khó lấy lại |
 
-Ba từ này **không** thay thế nhau. Tài liệu dùng *Warning* khi hậu quả nặng.
+Ba từ này **không** thay thế nhau trong tài liệu đang luyện. Nhưng **thứ tự Note < Caution < Warning là quy ước của bài này**, không phải chuẩn chung cho mọi công ty.
+
+Thực tế: nhiều tài liệu dùng *Note* cho mọi ghi chú, *Warning* cho mọi cảnh báo, và **không dùng** *Caution*; một số lại đặt *Caution* nặng hơn *Warning*. Khi đọc tài liệu thật, **đọc định nghĩa của chính tài liệu đó** thay vì áp bảng này.
+
+Bài luyện dùng thứ tự trên để bạn có một hệ quy chiếu nhất quán — ghi rõ điều đó khi báo cáo kết quả.
 
 ### Bước 2 — Đọc 6 cảnh báo và xếp mức (15 phút)
 
 Sáu câu dưới đây. Với mỗi câu, ghi mức (Note / Caution / Warning) và lý do một dòng.
+
+> **Lưu ý về bài này:** mỗi câu **đã có sẵn nhãn** ở đầu (*Note:*, *Warning:*, *Caution:*). Vì vậy đây là bài **nhận diện nhãn**, không phải bài phân loại độc lập. Đừng coi kết quả 6/6 là bằng chứng bạn tự phân loại được. Bước 3 (tự viết 2 cảnh báo) mới là phần đo kỹ năng đó.
 
 1. *Note: this setting is saved for your account only.*
 2. *Warning: this action deletes all test data permanently.*
@@ -259,7 +297,7 @@ Sáu câu dưới đây. Với mỗi câu, ghi mức (Note / Caution / Warning) 
 5. *Warning: do not share this token with anyone.*
 6. *Caution: the import may take several minutes.*
 
-Viết vào `bai-luyen/17-canh-bao.md`.
+Viết vào `bai-lam/17.4/<ngày>-lan1.md`.
 
 ### Bước 3 — Viết 2 cảnh báo của bạn (10 phút)
 
@@ -277,10 +315,11 @@ Mỗi cảnh báo một câu, mở đầu đúng từ.
 
 ### Tiêu chí nhận xét
 
-- Xếp đúng mức ít nhất 5/6
+- Xếp đúng mức ít nhất 5/6 **theo quy ước của bài này** — bài này nhãn có sẵn nên đây là kiểm nhận diện, không phải kiểm phân loại độc lập
 - Lý do dựa vào **hậu quả**, không dựa vào độ dài câu
 - Cảnh báo tự viết dùng đúng từ mở đầu
 - Không dùng *Warning* cho việc nhỏ
+- Nếu bạn xếp khác vì tài liệu công ty bạn quy ước khác: **vẫn tính đúng** nếu bạn nêu được quy ước đó
 
 ---
 
@@ -307,7 +346,7 @@ Viết 5 câu giải thích tài liệu đó cho một đồng nghiệp mới, *
 4. Một điều cần chú ý (dùng *if* hoặc *unless*)
 5. Cảnh báo quan trọng nhất
 
-Viết vào `bai-luyen/17-giai-thich.md`.
+Viết vào `bai-lam/17.5/<ngày>-lan1.md`.
 
 ### Bước 3 — Nói và ghi âm (15 phút)
 
@@ -371,9 +410,11 @@ Caution: any test data you created today will be deleted.
 Warning: never run this on the production server.
 ```
 
-Đọc tài liệu trên. Sau đó viết **4 câu** giải thích lại 4 bước chính cho đồng nghiệp, bằng lời mình, không chép nguyên văn.
+Đọc tài liệu trên. Sau đó viết **5 câu** giải thích lại **5 thao tác** cho đồng nghiệp, bằng lời mình, không chép nguyên văn.
 
-Viết vào `bai-luyen/17-kiem-tra.md`.
+**Được gộp hai thao tác vào một câu** nếu chúng liền nhau và cùng một việc (ví dụ *"open the admin panel and click Database"*) — miễn **đủ 5 thao tác**: mở admin panel · chọn Database → Reset · gõ RESET · chờ "Ready" · chạy script dữ liệu mẫu. Ghi rõ nếu bạn gộp.
+
+Viết vào `bai-lam/17.6/<ngày>-lan1.md`.
 
 ### Phần 3 — Tự đánh giá (5 phút)
 
@@ -386,24 +427,24 @@ Ghi vào `so-danh-gia/module-17.md`:
 | Viết 8 câu điều kiện | | |
 | Phân biệt note/caution/warning | | |
 | Giải thích lại 5 câu, có ghi âm | | (ghi "chưa đánh giá" nếu không có ghi âm) |
-| Giải thích 4 bước từ tài liệu mới | | |
+| Giải thích đủ 5 thao tác từ tài liệu mới | | |
 
 ### Sản phẩm cần nộp
 
 - 4 câu trả lời ôn nhanh viết ra giấy
-- 4 câu giải thích lại các bước từ tài liệu mới
+- 5 câu giải thích lại **5 thao tác** từ tài liệu mới (được gộp, miễn đủ 5 thao tác)
 - Bảng tự đánh giá đã điền
 
 ### Tiêu chí nhận xét
 
 - Đủ 4 câu ôn nhanh
-- 4 câu giải thích đúng thứ tự các bước
+- Giải thích đúng thứ tự, **đủ 5 thao tác** (kể cả khi gộp hai thao tác vào một câu)
 - Không chép nguyên văn tài liệu
 - Bảng tự đánh giá có bằng chứng cho từng dòng
 
 ### Điều kiện qua mô-đun 17
 
-- Đọc tài liệu **chưa luyện** và giải thích lại đúng 4 bước
+- Đọc tài liệu **chưa luyện** và giải thích lại đúng **5 thao tác**
 - Không chép nguyên văn
 - Dùng đúng cấu trúc điều kiện đã học
 - Phân biệt được mức độ ba từ cảnh báo

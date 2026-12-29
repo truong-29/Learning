@@ -26,7 +26,8 @@ tieng-anh/
 ├── PROGRESS.md         ← tiến độ theo chặng và kỹ năng
 ├── PHIEN-HOC.md        ← trạng thái buổi đang làm
 ├── bai-hoc/            ← bài học theo chặng
-├── bai-luyen/          ← bài luyện công việc tự biên soạn
+├── bai-luyen/          ← ĐỀ phát hành (đọc, không ghi vào)
+├── bai-lam/            ← BÀI CỦA BẠN: <mã phiên>/<ngày>-lan1.md
 ├── dap-an/             ← đáp án và gợi ý, tách riêng
 ├── so-on/              ← sổ ôn, lỗi lặp lại, đề đã luyện
 └── so-danh-gia/        ← điểm, nhận xét, đề giữ lại để đánh giá
@@ -45,8 +46,8 @@ tieng-anh/
 
 Tổng: **36 mô-đun, 216 phiên, 153,0 giờ dự kiến**. Mỗi phiên 30–75 phút, trung bình 42 phút.
 
-> **152 giờ là tổng thời lượng dự kiến của các hoạt động đã soạn** — không phải thời gian đã đo trên người học, không phải cam kết đạt IELTS 7.0.
-> 4 phiên mock dài hơn khung (75–120 phút) — xem `LICH-HOC.md` mục "Ngoại lệ thời lượng".
+> **153,0 giờ là tổng thời lượng dự kiến của các hoạt động đã soạn** — không phải thời gian đã đo trên người học, không phải cam kết đạt IELTS 7.0.
+> **5 phiên** dài hơn 75 phút (90, 90, 95, 120, 130) — xem `LICH-HOC.md` mục "Ngoại lệ thời lượng".
 
 **Ba đơn vị khác nhau** — đừng lẫn:
 
@@ -70,6 +71,17 @@ Nguồn chính là British Council LearnEnglish, freeCodeCamp, IELTS.org. Danh m
 
 **Về tài khoản:** một số nguồn cần tài khoản để lưu tiến độ. Chưa thực hiện đăng ký. Không tự đăng ký thay bạn.
 
+## Nơi lưu bài — đừng ghi vào file đề
+
+| Thư mục | Là gì | Ai ghi |
+|---|---|---|
+| `bai-luyen/` | Đề phát hành — đọc và làm theo | Chương trình soạn; **bạn không ghi vào** |
+| `bai-lam/` | Bài bạn làm: câu trả lời, đoạn viết, bản ghi âm | Bạn |
+
+Tên file: `bai-lam/<mã phiên>/<ngày>-lan1.md`. Làm lại lần 2 ghi `-lan2` — **không ghi đè** lần 1, vì cần giữ cả hai để thấy tiến bộ.
+
+Ví dụ: `bai-lam/01.3/2026-12-30-lan1.md`.
+
 ## Đọc tiến độ
 
 `PROGRESS.md` ghi hai chiều:
@@ -88,10 +100,31 @@ Không suy ra tiến độ từ số bài đã làm. Không gán mức CEFR cho 
 - **Không coi AI tự chấm là điểm chính thức.**
 - **Không dùng điểm Python làm bằng chứng cho tiếng Anh.**
 
+## Kiểm chứng — cách đọc các con số trong bộ này
+
+Các con số hình thức **không** chứng minh nội dung đúng. Chúng chỉ chứng minh cấu trúc khớp. Phân biệt **bốn** mức — đừng gộp hai mức đầu:
+
+| Mức | Nghĩa | Ví dụ trong bộ này |
+|---|---|---|
+| **Kiểm hình thức** | Đếm bằng script: số phiên, tổng phút, fence, encoding, nhãn vs tổng bước | 216 phiên; 216/216 nhãn = tổng bước; 0 fence lẻ; 0 ký tự `U+FFFD` |
+| **Static assertions** | So khớp **chuỗi/dòng** trên file thật, mỗi ca có **phản chứng** (bản sai phải bị bắt) | `check_content.py` 28 ca; `audit3.py` 21 cặp mâu thuẫn + kiểm mã đề liên file |
+| **Kiểm nội dung** | Đọc cả đoạn, diễn tình huống, chấm bài thật theo rubric | Hội thoại 06.6 diễn được bằng hai vai; bài 2 câu perfect qua mọi gate; Matching Information có dẫn chứng từng câu |
+| **Chạy thật** | Có người/thiết bị thực hiện | Playback audio; đăng nhập IELTS Ready; một phiên học thật |
+
+**Static assertions không thay được kiểm nội dung.** Chúng bắt được đúng những gì được viết thành chuỗi; từ đồng nghĩa, câu viết lại, hoặc mâu thuẫn nằm ở hai file khác nhau thì **không** bị bắt. Khi báo kết quả, phải nói rõ ca nào thuộc mức nào.
+
+**Mức thứ tư chưa được thực hiện trong bộ này.** Các mục đó ghi `chưa kiểm` ở `NGUON-TAI-LIEU.md` và `so-danh-gia/KE-HOACH-TAI-NGUYEN.md`, không ghi "đã sẵn sàng".
+
+Khi báo cáo, ghi rõ con số thuộc mức nào và **cách đếm**. Ví dụ: *"216/216 nhãn = tổng bước — script so `**Thời lượng:**` với tổng `### Bước … (X phút)`"*, không ghi "đã kiểm toàn bộ".
+
 ## Điều chưa có
 
 - Chưa đánh giá trình độ bốn kỹ năng
 - Chưa kiểm playback audio trên máy này
+- Chưa đăng nhập / kiểm mã 2 full mock IELTS Ready
+- Chưa mở được player của mục **IELTS practice experience** trên S18 (trang công bố Listening 40 câu / Reading 40 câu; **chưa** xác nhận nội dung, key, playback)
+- Chưa xác minh bài practice experience có **độc lập** với 2 mock IELTS Ready hay không
+- Chưa chạy một phiên học thật (153,0 giờ là **nhãn dự kiến**, chưa đo)
 - Chưa có ngày thi
 - Chưa chọn sách/bộ đề trả phí
 - Chưa có phiên học nào

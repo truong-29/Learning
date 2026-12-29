@@ -62,7 +62,9 @@ Mỗi phiên 30–40 phút. Làm theo thứ tự. Đừng bỏ phiên 16.5 — �
 | severity | mức độ nghiêm trọng | *Severity: high.* |
 | workaround | cách xử lý tạm | *Workaround: use the old form.* |
 
-Chú ý phát âm: *error* /ˈer.ər/ — trọng âm đầu; *reproduce* /ˌriː.prəˈdjuːs/ — trọng âm giữa.
+Chú ý phát âm: *error* /ˈer.ər/ — trọng âm **âm đầu**; *reproduce* /ˌriː.prəˈdjuːs/ (UK) · /ˌriː.prəˈduːs/ (US) — trọng âm **âm cuối**, âm tiết thứ ba.
+
+> Đừng đọc *reproduce* thành "ri-PRO-duce". Dấu ˈ trong IPA đứng ngay trước /djuːs/, tức là âm cuối mới là âm mạnh.
 
 ### Bước 2 — Phân biệt cặp dễ lẫn (8 phút)
 
@@ -91,7 +93,7 @@ Mười hai câu dưới đây, mỗi câu thiếu một từ trong bảng. Vi�
 11. The screen ___ for five seconds, then it works again.
 12. The page shows an ___ in red.
 
-Viết vào `bai-luyen/16-tu-vung-loi.md`.
+Viết vào `bai-lam/16.1/<ngày>-lan1.md`.
 
 ### Sản phẩm cần nộp
 
@@ -105,7 +107,9 @@ Viết vào `bai-luyen/16-tu-vung-loi.md`.
 
 ### Biến thể kiểm tra chuyển giao
 
-Viết 3 câu **mới** dùng 3 từ **chưa dùng** trong 12 câu trên, nói về một lỗi bạn từng gặp.
+Viết 3 câu **mới** nói về một lỗi bạn từng gặp. Mỗi câu dùng **một** từ trong bảng từ vựng — **được dùng lại** từ đã xuất hiện ở 12 câu trên (bảng chỉ có 12 từ, không đủ để bắt buộc 3 từ mới).
+
+Gợi ý: chọn 3 từ **khác nhau** trong bảng và đặt vào ngữ cảnh **mới** của bạn. Đó mới là bằng chứng dùng được từ, không phải đếm từ chưa xuất hiện.
 
 ---
 
@@ -145,7 +149,7 @@ Năm tình huống mô phỏng dưới đây. Với mỗi tình huống, viết 
 4. Tệp tải lên 20 MB báo lỗi, tệp 2 MB thì được
 5. Ô tìm kiếm trả về kết quả của hôm qua thay vì hôm nay
 
-Viết vào `bai-luyen/16-hien-tuong.md`.
+Viết vào `bai-lam/16.2/<ngày>-lan1.md`.
 
 ### Bước 3 — Tự kiểm (5 phút)
 
@@ -182,9 +186,18 @@ Actual: the form shows the same page again, and the data is lost.
 Hai điểm cần chú ý:
 
 - **Expected** mô tả điều **đúng ra** phải xảy ra — dùng hiện tại đơn
-- **Actual** mô tả điều **đang** xảy ra — cũng dùng hiện tại đơn, không dùng quá khứ
+- **Actual** mô tả điều **quan sát được** — thường dùng hiện tại đơn, **nhưng quá khứ cũng đúng** khi bạn đang kể một lần kiểm thử cụ thể
 
-Lỗi hay gặp: viết *Actual: it crashed.* Quá khứ làm người đọc hiểu là lỗi đã hết.
+**Đừng suy tình trạng bug từ thì:**
+
+```
+Actual: the app crashes when I click Save.        ← hành vi lặp lại, hiện tại đơn
+Actual: the app crashed when I clicked Save at 10:15 today.  ← một lần quan sát, quá khứ đơn
+```
+
+Cả hai đều đúng. Câu thứ hai **không** có nghĩa "bug đã được sửa" — nó chỉ nói bạn thấy hiện tượng đó lúc 10:15. Nếu muốn nói bug đã hết, phải nói rõ: *This is fixed in build 42.*
+
+Chọn thì theo **điều bạn muốn nói**: hành vi tái hiện (hiện tại đơn) hay một lần quan sát (quá khứ đơn).
 
 ### Bước 2 — Viết 5 cặp câu (20 phút)
 
@@ -196,7 +209,7 @@ Năm tình huống. Với mỗi tình huống, viết một cặp **Expected / A
 4. Nhập số điện thoại có chữ — đúng ra báo lỗi định dạng, thực tế lưu được
 5. In hoá đơn — đúng ra hiện hộp thoại in, thực tế không có gì xảy ra
 
-Viết vào `bai-luyen/16-mong-doi-thuc-te.md`, dạng bảng hai cột.
+Viết vào `bai-lam/16.3/<ngày>-lan1.md`, dạng bảng hai cột.
 
 ### Bước 3 — Đổi một cặp thành câu văn (5 phút)
 
@@ -210,7 +223,7 @@ Chọn 1 trong 5 cặp, viết lại thành **một đoạn hai câu liền** kh
 ### Tiêu chí nhận xét
 
 - Đủ 5 cặp, mỗi cặp nói về **cùng một** hành động
-- Cả hai vế dùng hiện tại đơn
+- Mỗi vế dùng thì **nhất quán với điều muốn nói**: hành vi tái hiện → hiện tại đơn; một lần quan sát → quá khứ đơn
 - Cặp câu phân biệt rõ đúng/sai, không lặp lại cùng một câu
 - Đoạn viết lại dùng đúng *should* cho mong đợi
 
@@ -238,12 +251,15 @@ Mẫu dưới đây là **mẫu của bài luyện**, viết cho mục đích d�
 ```
 Steps to reproduce:
 1. Log in as a normal user.
-2. Open the checkout page and add one item to the cart.
-3. Click the "Pay" button twice quickly.
-4. Look at the order list.
+2. Open the checkout page.
+3. Add one item to the cart.
+4. Click the "Pay" button twice quickly.
+5. Open the order list.
 ```
 
-Chú ý: mỗi bước bắt đầu bằng **động từ nguyên mẫu** (*log in*, *open*, *click*, *look*). Không dùng *I* hay *you*.
+Chú ý: mỗi bước bắt đầu bằng **động từ nguyên mẫu** (*log in*, *open*, *add*, *click*). Không dùng *I* hay *you*.
+
+> **Mẫu này đã tách bước 2 thành hai bước.** Bản cũ gộp *"open the checkout page and add one item"* — hai thao tác trong một bước, trái với quy tắc "mỗi bước một hành động". Nếu bạn đã viết bước gộp như vậy, đó vẫn là **góp ý phong cách**, không phải lỗi ngữ pháp: người đọc vẫn làm theo được. Ghi rõ "bước gộp 2 thao tác".
 
 ### Bước 3 — Viết 4 bước cho 2 tình huống (25 phút)
 
@@ -253,7 +269,7 @@ Chọn **hai** trong ba tình huống dưới đây. Với mỗi tình huống, 
 2. Lỗi: nút "Xoá" trên một dòng trong bảng xoá **dòng đầu tiên** thay vì dòng được chọn
 3. Lỗi: sau khi đổi ngôn ngữ sang tiếng Anh, menu vẫn hiện tiếng Việt cho tới khi tải lại trang
 
-Viết vào `bai-luyen/16-buoc-tai-hien.md`.
+Viết vào `bai-lam/16.4/<ngày>-lan1.md`.
 
 ### Sản phẩm cần nộp
 
@@ -308,7 +324,20 @@ Extra notes:
 <anything else, screenshot name, workaround>
 ```
 
-Bảy mục. Không mục nào bỏ trống. Nếu không biết, ghi *unknown* — đừng bỏ trống.
+**Bảy mục**, không mục nào bỏ trống. Nếu không biết, ghi *unknown* — đừng bỏ trống.
+
+| # | Mục | Ghi chú |
+|---:|---|---|
+| 1 | Title | |
+| 2 | Environment (3 dòng con) | 3 dòng con **không tính** là 3 mục riêng |
+| 3 | Steps to reproduce | |
+| 4 | Expected | |
+| 5 | Actual | |
+| 6 | Severity | |
+| 7 | Frequency | |
+| 8 | Extra notes | **tùy chọn** — có thể để trống |
+
+Vì vậy: **7 mục bắt buộc + 1 mục tùy chọn**. Nếu bạn đếm thành 8 mục bắt buộc thì sẽ chấm oan; nếu đếm thành 6 thì thiếu Frequency.
 
 ### Bước 2 — Đọc mẫu đã điền (5 phút)
 
@@ -349,7 +378,7 @@ Chọn **một** tình huống:
 - **(a)** Một lỗi bạn thật sự gặp ở sản phẩm bạn dùng hằng ngày (không phải hệ thống nội bộ của công ty)
 - **(b)** Tình huống mô phỏng: *ô tìm kiếm ở trang sản phẩm trả về kết quả của lần tìm trước, khi bạn xoá hết chữ và bấm tìm lại*
 
-Điền đủ 7 mục vào `bai-luyen/16-bao-loi.md`.
+Điền đủ 7 mục bắt buộc vào `bai-lam/16.5/<ngày>-lan1.md`.
 
 ### Sản phẩm cần nộp
 
@@ -357,7 +386,7 @@ Chọn **một** tình huống:
 
 ### Tiêu chí nhận xét
 
-- Đủ 7 mục, không mục nào trống
+- Đủ **7 mục bắt buộc**, không mục nào trống (*Extra notes* được để trống)
 - Title một dòng, nói rõ lỗi là gì
 - Steps to reproduce làm lại được
 - Expected và Actual nói về **cùng một** hành động
@@ -381,7 +410,7 @@ Không nhìn tài liệu:
 1. Kể 6 từ chỉ lỗi
 2. Nói cặp *Expected / Actual* cho một lỗi bạn nhớ
 3. Nói bốn đặc điểm của một bộ steps to reproduce tốt
-4. Kể 7 mục của báo lỗi
+4. Kể 7 mục **bắt buộc** của báo lỗi (và nói mục nào tùy chọn)
 
 ### Phần 2 — Kiểm tra chuyển giao (25 phút)
 
@@ -391,7 +420,7 @@ Không nhìn tài liệu:
 
 Viết một báo lỗi hoàn chỉnh từ mô tả trên, đủ 7 mục. Tự nghĩ các bước tái hiện — mô tả trên **không** cho sẵn các bước.
 
-Viết vào `bai-luyen/16-kiem-tra.md`.
+Viết vào `bai-lam/16.6/<ngày>-lan1.md`.
 
 ### Phần 3 — Tự đánh giá (5 phút)
 
@@ -436,7 +465,7 @@ Không đánh giá chẩn đoán kỹ thuật. Nếu người học ghi sai nguy
 - **Không coi lỗi lập trình là lỗi tiếng Anh.** Đây là quy tắc bắt buộc của mô-đun. Nếu người học viết "the API returns 500" mà thực tế là 404, đó không phải lỗi ngôn ngữ.
 - **Mẫu báo lỗi ở 16.5 là bài tự soạn.** Khi báo cáo tiến độ, ghi rõ "mẫu tự soạn", không ghi là lấy từ S06 hay nguồn khác.
 - **Lỗi cần sửa trước:**
-  - dùng quá khứ trong *Actual* (*it crashed* thay vì *it crashes*)
+  - thì **lẫn lộn trong cùng một cặp** (Expected hiện tại đơn, Actual quá khứ mà không nói rõ là một lần quan sát). Bản thân *it crashed* **không** phải lỗi — chỉ sai khi người học muốn mô tả hành vi tái hiện
   - steps to reproduce dùng *I* hoặc *you*
   - nhiều hành động trong một bước
   - Expected và Actual nói về hai việc khác nhau
