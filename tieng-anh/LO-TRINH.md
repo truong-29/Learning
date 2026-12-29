@@ -25,9 +25,11 @@ Xem `LICH-HOC.md` để biết cách ghép phiên thành buổi và tổng giờ
 | 5 | B2, làm việc quốc tế | 25–30 | 36 | 26,6 | Thuyết trình, lập luận, phỏng vấn |
 | 6 | Chuẩn bị IELTS Academic 7.0 | 31–36 | 36 | 35,4 | Bốn kỹ năng thi, mock |
 
-**Tổng: 36 mô-đun, 216 phiên, 152 giờ.**
+**Tổng: 36 mô-đun, 216 phiên, 152 giờ dự kiến.**
 
-Số giờ tính từ thời lượng thực tế ghi trong từng phiên, không phải ước lượng.
+> **152 giờ là tổng thời lượng dự kiến của các hoạt động đã soạn** — cộng trường `Thời lượng` trong từng phiên.
+> **Không phải** thời gian đã đo trên người học, **không phải** cam kết đạt IELTS 7.0.
+> Xem `LICH-HOC.md` mục "Ngoại lệ thời lượng — phiên mock" cho 4 phiên dài hơn khung.
 
 ---
 

@@ -30,7 +30,11 @@ Không phải ngày nào cũng giống nhau. Có ngày 2 phiên, có ngày 3 phi
 | Phiên / ngày | 2–3 | — |
 | Ngày học | **~85–100** | ~120 phút |
 
-216 phiên × 42 phút ≈ **152 giờ** tổng.
+216 phiên × 42 phút ≈ **152 giờ**.
+
+> **Đây là tổng thời lượng dự kiến của các hoạt động đã soạn** — tính bằng cách cộng trường `Thời lượng` ghi trong từng phiên.
+> **Không phải** thời gian đã đo trên người học, **không phải** cam kết đạt IELTS 7.0, **không phải** dự báo thời gian thi thật.
+> Thời gian học thực tế sẽ khác — phụ thuộc trình độ, tốc độ, và việc có phát được audio hay không.
 
 ## Tổng giờ dự kiến theo chặng
 
@@ -43,6 +47,25 @@ Không phải ngày nào cũng giống nhau. Có ngày 2 phiên, có ngày 3 phi
 | 5 — B2 quốc tế | 36 | 1.595 | **26,6** | 2 | 18 |
 | 6 — IELTS 7.0 | 36 | 2.125 | **35,4** | 2 | 18–20 |
 | **Tổng** | **216** | **9.120** | **152,0** | | **~90–110** |
+
+### Ngoại lệ thời lượng — phiên mock
+
+4 phiên dưới đây **vượt khung 30–75 phút** vì bản chất là làm bài thi mô phỏng. Không phải phiên học thường, không ghép thêm phiên khác trong cùng buổi:
+
+| Phiên | Thời lượng | Vì sao dài | Cách sắp lịch |
+|---|---:|---|---|
+| 31.6 — Đánh giá đầu chặng | **120 phút** | Làm 4 kỹ năng để biết đang ở đâu | Chia 2 chặng có nghỉ; không ghép |
+| 36.1 — Mock Listening + Reading | **100 phút** | Thời gian thi thật Listening ~30' + Reading 60' | Ngồi liền, không dừng |
+| 36.6 — Đánh giá độ ổn định | **90 phút** | Làm lại bộ đề chưa gặp | Chia 2 chặng |
+| 36.5 — Ôn theo điểm yếu | **75 phút** | Bài tập bù nhiều kỹ năng | Có thể chia 2 lần |
+
+**Hệ quả khi tính ngày học:**
+
+- Ngày có phiên mock: **1 phiên = cả buổi**, không đạt 120 phút bằng cách ghép
+- Nếu phiên mock ngắn hơn dự kiến (ví dụ chỉ làm 2 kỹ năng): ghi rõ trong sổ, **không** gọi là "full mock"
+- 4 phiên mock chiếm **385 phút = 6,4 giờ** trong tổng 152 giờ
+
+Phần còn lại: 212 phiên × trung bình 41 phút = **145,6 giờ**, tất cả nằm trong khung 30–75 phút.
 
 **Ghi chú:** Chặng 6 có 4 phiên dài hơn (75, 90, 100, 120 phút) cho mock. Các phiên đó chiếm 385 phút = 6,4 giờ, nên chặng 6 nặng hơn các chặng trước.
 

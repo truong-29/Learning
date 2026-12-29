@@ -6,7 +6,7 @@
 ## Bắt đầu từ đâu
 
 1. Đọc `MUC-TIEU.md` — mục tiêu và điều chưa chốt.
-2. Đọc `LO-TRINH.md` — 6 chặng, 36 mô-đun, **216 phiên**, 152 giờ.
+2. Đọc `LO-TRINH.md` — 6 chặng, 36 mô-đun, **216 phiên**, 152 giờ dự kiến.
 3. Đọc `LICH-HOC.md` — cách chia 2 giờ/ngày.
 4. Mở `PROGRESS.md` — trạng thái hiện tại (chưa đánh giá).
 5. Nói với mentor: **"Bắt đầu buổi làm quen"**.
@@ -43,7 +43,10 @@ tieng-anh/
 | 5 | B2, làm việc quốc tế | 25–30 | 36 | 26,6 |
 | 6 | IELTS Academic 7.0 | 31–36 | 36 | 35,4 |
 
-Tổng: **36 mô-đun, 216 phiên, 152 giờ**. Mỗi phiên 30–75 phút, trung bình 42 phút.
+Tổng: **36 mô-đun, 216 phiên, 152 giờ dự kiến**. Mỗi phiên 30–75 phút, trung bình 42 phút.
+
+> **152 giờ là tổng thời lượng dự kiến của các hoạt động đã soạn** — không phải thời gian đã đo trên người học, không phải cam kết đạt IELTS 7.0.
+> 4 phiên mock dài hơn khung (75–120 phút) — xem `LICH-HOC.md` mục "Ngoại lệ thời lượng".
 
 **Ba đơn vị khác nhau** — đừng lẫn:
 
