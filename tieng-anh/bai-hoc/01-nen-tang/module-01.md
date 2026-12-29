@@ -28,7 +28,7 @@ Mỗi phiên 30–40 phút. Làm theo thứ tự. Đừng bỏ qua phiên ôn.
 
 ## Phiên 01.1 — Bảng chữ cái và âm khó
 
-**Thời lượng:** 35 phút
+**Thời lượng:** 30 phút
 
 ### Bước 1 — Nghe mẫu tên chữ cái (8 phút)
 

@@ -116,7 +116,7 @@ Nếu bạn không nhớ đã tìm ở đâu, nghĩa là bạn đoán. Ghi `đo�
 
 ## Phiên 33.2 — Matching headings
 
-**Thời lượng:** 55 phút
+**Thời lượng:** 50 phút
 
 ### Bước 1 — Ý chính khác chi tiết (10 phút)
 
@@ -300,7 +300,7 @@ Lập bảng:
 
 ## Phiên 33.5 — Quản lý thời gian 60 phút cho 3 bài
 
-**Thời lượng:** 65 phút
+**Thời lượng:** 90 phút
 
 ### Bước 1 — Lập kế hoạch trước khi làm (10 phút)
 

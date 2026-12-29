@@ -119,7 +119,7 @@ Nếu không tự trả lời được câu nào, ghi `chưa rõ` — đó là d
 
 ## Phiên 31.2 — Sáu nhóm dạng câu hỏi Listening
 
-**Thời lượng:** 50 phút
+**Thời lượng:** 45 phút
 
 ### Bước 1 — Đọc danh sách dạng bài (10 phút)
 
@@ -350,8 +350,15 @@ Ghi đường dẫn thư mục lưu bản ghi âm vào sổ. Nếu không ghi â
 
 ## Phiên 31.6 — Đánh giá đầu chặng
 
-**Thời lượng:** khoảng 120 phút, chia hai chặng có nghỉ
+**Thời lượng:** khoảng 120 phút
 
+> **Cấu trúc 120 phút:**
+> - Bước 1 (chuẩn bị + ghi sổ): 10 phút
+> - Bước 2 (làm 2 kỹ năng, mỗi kỹ năng ~45 phút): 90 phút
+> - Bước 3 (chấm + ghi kết quả): 20 phút
+>
+> Nghỉ 5–10 phút giữa hai kỹ năng, **không tính** vào 120 phút làm bài.
+>
 > **Đọc trước khi làm:** đây là **bài đánh giá đầu chặng**, không phải thi thật và không phải band chính thức. Mục đích là biết mình đang ở đâu để chọn việc ôn, không phải để lấy con số.
 
 ### Bước 1 — Chọn đề và ghi vào sổ (10 phút)

@@ -294,7 +294,7 @@ Kiểm 4 thông tin: việc gì, khi nào, bao lâu, kênh nào. Thiếu cái n�
 
 ## Phiên 11.5 — Tin nhắn chat công việc
 
-**Thời lượng:** 30 phút
+**Thời lượng:** 34 phút
 
 ### Bước 1 — Khác biệt email và chat (10 phút)
 

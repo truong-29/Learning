@@ -418,7 +418,7 @@ Thêm một dòng: *"Điều tôi không tự đánh giá được ở bài này
 
 ## Phiên 34.6 — Ôn và kiểm tra
 
-**Thời lượng:** 60 phút
+**Thời lượng:** 70 phút
 
 ### Bước 1 — Ôn nhanh (10 phút)
 

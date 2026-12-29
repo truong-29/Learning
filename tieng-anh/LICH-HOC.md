@@ -28,9 +28,9 @@ Không phải ngày nào cũng giống nhau. Có ngày 2 phiên, có ngày 3 phi
 |---|---:|---:|
 | Phiên | **216** | **42 phút** |
 | Phiên / ngày | 2–3 | — |
-| Ngày học | **~85–100** | ~120 phút |
+| Ngày học | **~95–115** | ~120 phút |
 
-216 phiên × 42 phút ≈ **152 giờ**.
+216 phiên, tổng **9.159 phút ≈ 152,7 giờ**.
 
 > **Đây là tổng thời lượng dự kiến của các hoạt động đã soạn** — tính bằng cách cộng trường `Thời lượng` ghi trong từng phiên.
 > **Không phải** thời gian đã đo trên người học, **không phải** cam kết đạt IELTS 7.0, **không phải** dự báo thời gian thi thật.
@@ -40,30 +40,36 @@ Không phải ngày nào cũng giống nhau. Có ngày 2 phiên, có ngày 3 phi
 
 | Chặng | Phiên | Tổng phút | Tổng giờ | Phiên/ngày | Ngày học |
 |---|---:|---:|---:|---:|---:|
-| 1 — Nền tảng | 36 | 1.250 | **20,8** | 2–3 | 12–18 |
-| 2 — Đời sống & việc | 36 | 1.245 | **20,8** | 2–3 | 12–18 |
+| 1 — Nền tảng | 36 | 1.245 | **20,8** | 2–3 | 12–18 |
+| 2 — Đời sống & việc | 36 | 1.249 | **20,8** | 2–3 | 12–18 |
 | 3 — IT A2 | 36 | 1.360 | **22,7** | 2–3 | 12–18 |
 | 4 — Nhóm B1 | 36 | 1.545 | **25,8** | 2 | 18 |
 | 5 — B2 quốc tế | 36 | 1.595 | **26,6** | 2 | 18 |
-| 6 — IELTS 7.0 | 36 | 2.125 | **35,4** | 2 | 18–20 |
-| **Tổng** | **216** | **9.120** | **152,0** | | **~90–110** |
+| 6 — IELTS 7.0 | 36 | 2.165 | **36,1** | 2 | 18–20 |
+| **Tổng** | **216** | **9.159** | **152,7** | | **~76–95** |
+
+**Cách tính ngày học:** 152,7 giờ ÷ 2 giờ/ngày ≈ **76 ngày thuần học**. Thực tế cần thêm ngày ôn, ngày nghỉ, ngày làm lại bài chưa đạt → ước tính **~95–115 ngày** (~3,5–4 tháng nếu học 6 ngày/tuần).
 
 ### Ngoại lệ thời lượng — phiên mock
 
 4 phiên dưới đây **vượt khung 30–75 phút** vì bản chất là làm bài thi mô phỏng. Không phải phiên học thường, không ghép thêm phiên khác trong cùng buổi:
 
-| Phiên | Thời lượng | Vì sao dài | Cách sắp lịch |
+| Phiên | Thời lượng | Cấu trúc | Vì sao dài |
 |---|---:|---|---|
-| 31.6 — Đánh giá đầu chặng | **120 phút** | Làm 4 kỹ năng để biết đang ở đâu | Chia 2 chặng có nghỉ; không ghép |
-| 36.1 — Mock Listening + Reading | **100 phút** | Thời gian thi thật Listening ~30' + Reading 60' | Ngồi liền, không dừng |
-| 36.6 — Đánh giá độ ổn định | **90 phút** | Làm lại bộ đề chưa gặp | Chia 2 chặng |
-| 36.5 — Ôn theo điểm yếu | **75 phút** | Bài tập bù nhiều kỹ năng | Có thể chia 2 lần |
+| 31.6 — Đánh giá đầu chặng | **120 phút** | 10 chuẩn bị + 90 làm bài + 20 chấm | Làm 2 kỹ năng để biết đang ở đâu |
+| 36.1 — Mock Listening + Reading | **110 phút** | 10 chuẩn bị + 30 Listening + 60 Reading + 10 ghi | Thời gian thi thật |
+| 36.2 — Mock Writing | **90 phút** | 10 chọn đề + 5 phân bổ + 60 viết + 15 tự chấm | Task 1 + Task 2 liền |
+| 36.6 — Đánh giá độ ổn định | **95 phút** | 10 kiểm đề + 60 làm + 15 so sánh + 5 kết luận + 5 quyết định | Làm lại bộ đề chưa gặp |
+
+**Tổng 4 phiên mock: 415 phút = 6,9 giờ.**
+
+> **Lưu ý:** 36.5 (Ôn theo điểm yếu, 70 phút) **không** phải mock — đó là phiên ôn thường, có thể chia 2 lần trong ngày.
 
 **Hệ quả khi tính ngày học:**
 
 - Ngày có phiên mock: **1 phiên = cả buổi**, không đạt 120 phút bằng cách ghép
 - Nếu phiên mock ngắn hơn dự kiến (ví dụ chỉ làm 2 kỹ năng): ghi rõ trong sổ, **không** gọi là "full mock"
-- 4 phiên mock chiếm **385 phút = 6,4 giờ** trong tổng 152 giờ
+- 4 phiên mock chiếm **415 phút = 6,9 giờ** trong tổng thời lượng
 
 Phần còn lại: 212 phiên × trung bình 41 phút = **145,6 giờ**, tất cả nằm trong khung 30–75 phút.
 

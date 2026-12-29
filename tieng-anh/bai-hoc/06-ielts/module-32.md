@@ -57,7 +57,7 @@ Nguyên tắc luyện: **làm bài trước, chữa sau, ghi lỗi ngay**. Đừ
 
 ## Phiên 32.1 — Dạng điền thông tin có kiểm soát thời gian
 
-**Thời lượng:** 50 phút
+**Thời lượng:** 45 phút
 
 ### Bước 1 — Đọc trước khung, chưa nghe (10 phút)
 

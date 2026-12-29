@@ -68,7 +68,17 @@ Nguyên tắc: **làm đúng điều kiện, ghi trung thực, không sửa đi�
 
 ## Phiên 36.1 — Mock Listening + Reading
 
-**Thời lượng:** khoảng 100 phút, chia hai chặng nghỉ ngắn
+**Thời lượng:** 110 phút
+
+> **Cấu trúc 110 phút:**
+> - Bước 1 (ghi điều kiện): 10 phút
+> - Listening: 30 phút làm bài
+> - Reading: 60 phút (đúng thời gian thi)
+> - Ghi kết quả: 10 phút
+>
+> Nghỉ 5 phút giữa Listening và Reading, **không tính** vào 110 phút.
+>
+> Lưu ý: bài thi thật Listening 30 phút + Reading 60 phút = 90 phút. Phiên này thêm 20 phút chuẩn bị/ghi kết quả nên dài hơn.
 
 > **Trước khi bắt đầu:** kiểm tra `so-danh-gia/de-giu-lai.md`. Phiên này phải dùng đề **chưa gặp**. Nếu danh sách trống hoặc chỉ có đề đã làm, **dừng** và ghi thiếu dữ liệu — không lấy đề đã nhớ.
 
@@ -130,7 +140,7 @@ Bắt buộc ghi thêm ba dòng:
 
 ## Phiên 36.2 — Mock Writing
 
-**Thời lượng:** khoảng 75 phút
+**Thời lượng:** 90 phút (10 + 5 + 60 + 15)
 
 > Điều kiện: đề **chưa viết**, chưa đọc bài mẫu hay bài thí sinh khác cho đề đó.
 
@@ -416,7 +426,7 @@ Vào `so-danh-gia/module-36.md`:
 
 ## Phiên 36.6 — Đánh giá độ ổn định
 
-**Thời lượng:** khoảng 90 phút, chia hai chặng
+**Thời lượng:** 95 phút (10 + 60 + 15 + 5 + 5), chia hai chặng
 
 > **Điều kiện bắt buộc:** phải dùng đề **chưa gặp**. Kiểm `so-danh-gia/de-giu-lai.md` trước. Nếu không còn đề chưa gặp, **dừng** và ghi thiếu dữ liệu — đây là kết quả hợp lệ, không phải thất bại.
 

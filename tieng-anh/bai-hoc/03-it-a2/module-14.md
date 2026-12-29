@@ -57,6 +57,8 @@ Lan:  I fixed two bugs in the payment flow. Today I'll review Minh's
 
 **Thời lượng:** 35 phút
 
+> **Nguồn:** bài này **tự soạn**, không dùng nguồn ngoài. Cấu trúc done/doing/next là quy ước của chương trình, mô phỏng standup ở công ty IT — không phải chuẩn bắt buộc ở mọi công ty. Nhiều nơi dùng cấu trúc khác (ví dụ: yesterday/today/blockers).
+
 ### Bước 1 — Ba phần của một bản cập nhật (10 phút)
 
 Một bản cập nhật tiến độ ngắn có ba phần, theo đúng thứ tự:

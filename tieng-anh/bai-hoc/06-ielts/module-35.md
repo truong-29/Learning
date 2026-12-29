@@ -166,7 +166,7 @@ Không thay bằng việc viết câu trả lời ra giấy. Viết ra giấy l�
 
 ## Phiên 35.2 — Part 2: nói 2 phút theo cue card
 
-**Thời lượng:** 55 phút
+**Thời lượng:** 45 phút
 
 ### Bước 1 — Cấu trúc 2 phút (10 phút)
 
