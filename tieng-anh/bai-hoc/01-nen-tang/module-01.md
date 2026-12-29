@@ -264,6 +264,8 @@ Ghi vào `so-on/loi-nghe.md`:
 - Tên nghe sai: ... (nghe thành gì)
 - Vì sao sai: (âm nào khó)
 
+Nếu nghe đúng hết, ghi **"không phát hiện lỗi nghe"** — đó là kết quả hợp lệ, không cần bịa lỗi.
+
 ### Bước 3 — Nghe lại (5 phút)
 
 Nghe lại một lần, giờ đã biết tên. Chú ý cách phát âm tên đó.

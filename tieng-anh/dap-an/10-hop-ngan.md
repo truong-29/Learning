@@ -20,7 +20,9 @@ Nam đang bị chặn, chờ Lan gửi design files.
 
 - **Minh** nói "maybe two more days" — không phải chắc chắn, nhưng đó là ước lượng đưa ra.
 - **Lan** có **hai** việc: bắt đầu signup form VÀ gửi design cho Nam. Nếu chỉ ghi một là thiếu.
-- **Nam** không nói việc mình sẽ làm — chỉ nói đang bị chặn. Đó là thông tin đúng, không phải thiếu.
+- **Nam** có nói việc mình **dự định** làm: "before I can build the profile page" — tức sẽ làm profile page. Nhưng **chưa nêu deadline** cho việc đó, và đang bị chặn nên chưa bắt đầu.
+
+Phân biệt: việc dự định làm (đã nói) ≠ thời hạn (chưa nói).
 
 ## Điều không tính là lỗi
 

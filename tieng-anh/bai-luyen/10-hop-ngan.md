@@ -41,7 +41,7 @@ Ai đang bị chặn, và chờ ai?
 | Đủ 4 người | mỗi người một dòng |
 | Việc đúng | tóm tắt đúng việc, không thêm bớt |
 | Thời hạn đúng | ghi đúng "today", "two more days", "after meeting" |
-| Xác định đúng blocker | Nam chờ Lan gửi design |
+| Xác định đúng blocker | Người bị chặn và người họ đang chờ (xem `../dap-an/10-hop-ngan.md` sau khi tự làm) |
 
 ## Đáp án
 

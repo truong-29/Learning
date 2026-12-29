@@ -89,7 +89,11 @@ Mỗi phiên 45–55 phút. **Mỗi phiên phải có ít nhất một bản ghi
 
 Chuẩn bị trước phiên 35.1: kiểm tra thiết bị ghi âm, tạo thư mục lưu, đặt tên tệp theo mẫu `35.1-part1-lan1.m4a`.
 
-Nguyên tắc luyện: **nói trước, nghe lại sau, không sửa giữa lúc nói**. Sửa giữa lúc nói sẽ tạo thói quen dừng lại — chính là lỗi Fluency.
+Nguyên tắc luyện: **nói trước, nghe lại sau, hạn chế sửa giữa lúc nói**.
+
+> **Đây là quy ước bài luyện, không phải luật IELTS.** Band descriptors không có luật "cứ tự sửa là bị trừ". Người nói tự sửa một hai lần vẫn có thể đạt Fluency cao, nếu tổng thể trôi chảy và không ảnh hưởng hiểu.
+>
+> Luyện không sửa giữa bài giúp quen nói liền mạch. Khi đánh giá thật, nhìn **toàn bài**: mức ngập ngừng, độ liên tục, có ảnh hưởng người nghe không.
 
 ---
 
@@ -324,7 +328,7 @@ Luật:
 
 - Không biết câu hỏi tiếp theo là gì
 - Được hỏi lại một lần
-- Không được im lặng quá 5 giây
+- Hạn chế im lặng quá 5 giây (quy ước luyện, không phải luật chấm)
 
 ### Bước 4 — Nghe lại, đếm (5 phút)
 
@@ -332,7 +336,7 @@ Ghi bốn con số:
 
 1. Số lượt hoàn thành / 10
 2. Số lần phải hỏi lại
-3. Số lần im lặng quá 5 giây
+3. Số lần im lặng dài (ghi theo quan sát, không phải ngưỡng chấm)
 4. Số lần bạn nói "I don't know" rồi dừng (không triển khai)
 
 Con số 4 là quan trọng: nói "không biết" rồi **triển khai** là kỹ năng tốt; nói "không biết" rồi **dừng** là lỗi.
@@ -348,7 +352,7 @@ Con số 4 là quan trọng: nói "không biết" rồi **triển khai** là k�
 
 - Đủ 10 lượt
 - Có ít nhất một lần hỏi lại đúng cách (nếu cần)
-- Không im lặng quá 5 giây
+- Hạn chế im lặng dài (quy ước luyện)
 - Nói "không biết" mà vẫn triển khai được ít nhất một lần
 
 ---

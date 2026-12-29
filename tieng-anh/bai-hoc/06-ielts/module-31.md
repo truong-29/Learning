@@ -74,7 +74,7 @@ Không mở đề làm bài trước phiên 31.6. Nếu đã lỡ làm một đ�
 |---|---|---|---|
 | Listening | khoảng 30 phút | 40 câu, 4 phần | Nghe một lần, ghi đáp án vào phiếu |
 | Academic Reading | 60 phút | 40 câu, 3 bài đọc | Không có thời gian chuyển bài riêng |
-| Academic Writing | 60 phút | 2 bài | Task 1 khoảng 150 từ, Task 2 khoảng 250 từ |
+| Academic Writing | 60 phút | 2 bài | Task 1 **tối thiểu** 150 từ, Task 2 **tối thiểu** 250 từ |
 | Speaking | 11–14 phút | 3 phần | Nói trực tiếp với giám khảo |
 
 Nguồn: S18. Speaking giống nhau cho cả Academic và General Training; Reading và Writing thì khác.
@@ -244,7 +244,7 @@ Reading: 60 phút cho 3 bài, 40 câu. Tính nhanh: trung bình bao nhiêu phút
 | | Task 1 | Task 2 |
 |---|---|---|
 | Thời gian gợi ý | khoảng 20 phút | khoảng 40 phút |
-| Độ dài | khoảng 150 từ | khoảng 250 từ |
+| Độ dài | **tối thiểu** 150 từ | **tối thiểu** 250 từ |
 | Đầu vào | biểu đồ, bảng, sơ đồ quy trình, bản vẽ | một quan điểm, một lập luận, một vấn đề |
 | Việc phải làm | mô tả, tóm tắt, giải thích dữ liệu bằng lời của mình | viết bài luận trả lời đề |
 | Trọng số | thấp hơn | **cao hơn** |

@@ -49,9 +49,14 @@ Mỗi phiên 30–40 phút. Không bỏ phiên 10.6.
 | Tính từ ngắn (1 âm tiết) | thêm **-er** | fast → faster, small → smaller |
 | Tính từ ngắn tận cùng phụ âm + nguyên âm + phụ âm | gấp đôi phụ âm, thêm **-er** | big → bigger, hot → hotter |
 | Tính từ tận cùng **y** | đổi y thành i, thêm **-er** | easy → easier, heavy → heavier |
-| Tính từ dài (2 âm tiết trở lên, không tận cùng **y**) | thêm **more** phía trước | expensive → more expensive, reliable → more reliable |
+| Phần lớn tính từ 2 âm tiết trở lên (không tận cùng **y**) | thêm **more** phía trước | expensive → more expensive, reliable → more reliable |
 
-Ghi chú: tính từ 2 âm tiết tận cùng bằng **-y** vẫn theo nhóm **-er** (easy → easier, happy → happier). Chỉ các tính từ dài khác mới dùng **more**.
+Ghi chú:
+
+- Tính từ 2 âm tiết tận cùng bằng **-y** theo nhóm **-er** (easy → easier, happy → happier).
+- Vài tính từ 2 âm tiết khác **cũng** nhận **-er**: simple → simpler, narrow → narrower, quiet → quieter.
+- Đây là **quy tắc thường gặp**, không tuyệt đối. Cả "more simple" và "simpler" đều đúng; "simpler" phổ biến hơn.
+- Với từ chưa chắc, dùng **more** — an toàn hơn và luôn đúng nghĩa.
 
 Câu so sánh dùng **than**:
 

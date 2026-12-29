@@ -187,7 +187,9 @@ Làm mốc 1 trước, xong mới sang mốc 2. Ghi âm cả 6 mốc.
 
 Nghe lại bản ghi. Với mỗi mốc, tự hỏi: người khác nghe câu này thì ghi ra giấy được mấy giờ?
 
-Nếu bạn nói "quarter to nine" cho 8:45 và người nghe ghi 9:45 — đó là lỗi **làm sai nghĩa**, phải sửa ngay. Đây là loại lỗi nguy hiểm nhất khi hẹn họp.
+Nếu bạn nói "quarter **past** nine" cho 8:45 và người nghe ghi 9:15 — đó là lỗi **làm sai nghĩa**, phải sửa ngay. Đây là loại lỗi nguy hiểm nhất khi hẹn họp.
+
+**Lưu ý:** "quarter to nine" cho 8:45 là **đúng** — còn 15 phút nữa đến 9 giờ. Chỉ "quarter past nine" cho 8:45 mới là sai.
 
 ### Sản phẩm cần nộp
 
@@ -209,7 +211,11 @@ Nếu bạn nói "quarter to nine" cho 8:45 và người nghe ghi 9:45 — đó 
 
 ### Bước 1 — 12 tháng và 7 thứ (12 phút)
 
-Đọc to hai lần. Chú ý trọng âm — tháng và thứ đều nhấn âm đầu.
+Đọc to hai lần.
+
+**Về trọng âm:** phần lớn tên tháng và thứ nhấn âm đầu (JAN-uary, MON-day), nhưng **không phải tất cả**. Ví dụ July và September nhấn âm sau. Đừng áp một quy tắc chung cho cả 12 tháng và 7 thứ.
+
+Với từ bạn chưa chắc, tra phát âm ở từ điển có audio (Cambridge Dictionary) thay vì đoán từ chữ viết.
 
 ```
 Tháng:  January  February  March  April  May  June
@@ -224,7 +230,7 @@ Thứ:    Monday  Tuesday  Wednesday  Thursday
 | Từ | Lỗi hay gặp |
 |---|---|
 | Wednesday | hay đọc thừa âm /d/ ("Wed-nes-day"). Cách đọc đúng là "**WENZ**-day" |
-| February | hay đọc mất âm /r/ ở giữa ("Feb-yoo-ary"). Cách đọc đúng là "**FEB**-roo-ary" |
+| February | có **hai** cách đọc đều được chấp nhận: "**FEB**-roo-ary" (có /r/) và "**FEB**-yoo-ary" (không /r/). Chọn một cách làm mục tiêu luyện, nhưng không chấm cách kia là sai |
 | Thursday | lẫn với Tuesday khi nghe |
 
 Tháng và thứ **luôn viết hoa** chữ đầu trong tiếng Anh. Đây là khác biệt với tiếng Việt.
@@ -520,7 +526,7 @@ Nếu không có audio hoặc người đọc, ghi rõ phần nghe **chưa đán
 ## Ghi chú cho mentor
 
 - **Phiên 03.6 cần người đọc hoặc bản ghi âm.** Nếu không có, đừng chấm phần nghe — chỉ chấm phần hỏi lại và phần viết.
-- **Sửa lỗi làm sai nghĩa trước.** Nói "quarter to nine" cho 8:45 là lỗi nghiêm trọng hơn nhiều so với việc đọc sai trọng âm "thirteen". Ưu tiên sửa giờ và ngày trước.
+- **Sửa lỗi làm sai nghĩa trước.** Nói "quarter **past** nine" cho 8:45 là lỗi nghiêm trọng hơn nhiều so với việc đọc sai trọng âm "thirteen". Ưu tiên sửa giờ và ngày trước. ("Quarter to nine" cho 8:45 là đúng — đừng sửa.)
 - **Không chấm phát âm số khi chỉ có transcript.** Nếu người học chỉ viết ra giấy, chỉ nhận xét cách viết, không nhận xét âm.
 - Nếu người học đã vững số và giờ: rút ngắn 03.1–03.2, dành thời gian cho 03.4 và 03.6.
 - Nếu người học yếu phần nghe giờ: làm thêm 10 mốc giờ, mỗi lần chỉ nghe một lần rồi ghi. Không cho nghe lại ngay.

@@ -27,7 +27,7 @@ Mô-đun này dựa trên:
 - **Mô-đun 11** — cấu trúc email và tin nhắn ngắn
 - **Mô-đun 13** — từ vựng vai trò, *sprint*, *task*, *ticket*
 
-Nếu bạn chưa chắc quá khứ đơn của động từ bất quy tắc (*wrote*, *fixed*, *found*), ôn lại 08.2 trước.
+Nếu bạn chưa chắc quá khứ đơn của động từ bất quy tắc (*wrote*, *found*), ôn lại 08.2 trước. (*fixed* là động từ **có quy tắc**: fix → fixed.)
 
 ## Cách học mô-đun này
 
@@ -69,7 +69,9 @@ Next: I'm going to deploy to staging tomorrow morning.
 
 ### Bước 3 — Xếp lại một bản cập nhật lộn xộn (15 phút)
 
-Năm dòng dưới đây bị xếp sai thứ tự và sai thì. Xếp lại thành một bản cập nhật đúng, và sửa thì nếu cần.
+Năm dòng dưới đây bị **xếp sai thứ tự**. Xếp lại thành một bản cập nhật mạch lạc.
+
+**Lưu ý:** các câu có thể **đã đúng thì** trong ngữ cảnh. Nhiệm vụ chính là sắp thứ tự; chỉ sửa thì nếu bạn thấy câu nào thật sự sai. Không cần tìm ra lỗi thì bằng mọi giá — nếu tất cả đều đúng, ghi "không phát hiện lỗi thì".
 
 ```
 1. I'm going to review the pull request after lunch.
@@ -79,7 +81,7 @@ Năm dòng dưới đây bị xếp sai thứ tự và sai thì. Xếp lại th�
 5. I'm going to ask the tester for a new build.
 ```
 
-Viết bản đã xếp lại vào `bai-luyen/14-done-doing-next.md`. Ghi rõ dòng nào bạn đổi thì và vì sao.
+Viết bản đã xếp lại vào `bai-luyen/14-done-doing-next.md`. Ghi rõ thứ tự bạn chọn và lý do. Nếu có sửa thì, ghi rõ dòng nào và vì sao.
 
 ### Sản phẩm cần nộp
 
@@ -377,7 +379,8 @@ Không yêu cầu phát âm hoàn hảo. Nếu không có audio, ghi rõ phần 
 ## Ghi chú cho mentor
 
 - **Không đánh giá kiến thức lập trình.** Nếu người học gọi sai tên một lỗi kỹ thuật, đó không phải lỗi tiếng Anh.
-- **Lỗi cần sửa trước:** thiếu *am/is/are* trước V-ing; dùng hiện tại đơn cho việc đã xong; dùng *will* khi đã có kế hoạch từ trước; *going to* + V-ing.
+- **Lỗi cần sửa trước:** thiếu *am/is/are* trước V-ing; dùng hiện tại đơn cho việc đã xong; *going to* sai cấu trúc.
+- **Về *will* và *going to*:** bài này **luyện** dùng *going to* cho kế hoạch đã định. Nếu bạn dùng *will*, đó là **chưa đáp ứng yêu cầu luyện mẫu** — không phải sai ngữ pháp. Trong tiếng Anh thật, *will* cho kế hoạch vẫn được dùng, nhất là khi quyết định ngay lúc nói.
 - **Không sửa:** chọn *finished* hay *completed*, *fixed* hay *resolved* — đều đúng.
 - Nếu người học lẫn ba thì: quay lại 14.1, làm thêm một bản xếp lại với 5 dòng **mới**, không lặp lại 5 dòng cũ.
 - Nếu người học viết câu quá dài: yêu cầu tách thành câu ngắn, mỗi câu một ý. Đây là góp ý phong cách, không phải lỗi ngữ pháp.

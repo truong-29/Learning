@@ -137,7 +137,7 @@ Bước 5 là bước quyết định chất lượng. Nhóm theo xu hướng (t
 
 ### Bước 3 — Viết bài (20 phút)
 
-Viết khoảng 150 từ trong 20 phút, bấm giờ.
+Viết **một đoạn thân bài** khoảng 80–100 từ trong 15 phút (bài luyện một phần, không phải Task 1 hoàn chỉnh).
 
 Được dùng từ điển **một lần** cho một từ, ghi lại từ đó. Lần sau không được.
 
@@ -152,7 +152,7 @@ Không chấm điểm. Chỉ đánh dấu có/không:
 | Có so sánh, không chỉ liệt kê | |
 | Không có ý kiến cá nhân, không có nguyên nhân | |
 | Không có dự đoán tương lai (trừ khi biểu đồ có mốc tương lai) | |
-| Đủ khoảng 150 từ | |
+| Đoạn viết đủ ý (không chấm ngưỡng 150 từ của bài thi) | |
 | Không chép nguyên câu đề | |
 
 Với mỗi ô `Không`, ghi một dòng: sẽ sửa thế nào ở bài sau. Không sửa lại bài này.
@@ -161,7 +161,7 @@ Với mỗi ô `Không`, ghi một dòng: sẽ sửa thế nào ở bài sau. Kh
 
 - Ba phần của Task 1 (ghi chú)
 - Dàn ý có 2 xu hướng + cách chia nhóm
-- Bài viết khoảng 150 từ + số từ thực tế + thời gian
+- Đoạn viết + số từ thực tế + thời gian (ghi rõ là luyện một phần)
 - Bảng tự kiểm
 
 ### Tiêu chí nhận xét
@@ -169,7 +169,7 @@ Với mỗi ô `Không`, ghi một dòng: sẽ sửa thế nào ở bài sau. Kh
 - Có câu tổng quan và câu đó **không** chứa số liệu chi tiết
 - Có so sánh, không chỉ đọc số
 - Không có ý kiến cá nhân hoặc nguyên nhân
-- Đạt khoảng 150 từ
+- Viết đủ ý cho đoạn đang luyện (không chấm ngưỡng 150 từ của bài thi)
 - Mỗi ô `Không` có kế hoạch sửa cụ thể
 
 ---
@@ -334,7 +334,7 @@ Ràng buộc: đủ bốn bước trên, và gạch chân câu thực hiện bư
 
 ### Bước 4 — Viết bài hoàn chỉnh (20 phút)
 
-Viết **một** bài Task 2 khoảng 250 từ trong 20 phút. Đây là bài viết nhanh, chưa phải bài thi — mục đích là kiểm tra bạn có dựng được cả bài trong thời gian ngắn không.
+Viết **dàn ý + một đoạn thân bài** trong 20 phút. Đây là bài luyện nhanh, **chưa phải** Task 2 hoàn chỉnh (tối thiểu 250 từ) — mục đích là kiểm tra bạn có dựng được cấu trúc cả bài trong thời gian ngắn không.
 
 Nếu không xong 250 từ, ghi số từ thực tế. Đó là dữ liệu.
 
@@ -431,7 +431,7 @@ Không nhìn sổ:
 
 ### Bước 2 — Viết Task 2 trong 40 phút (40 phút)
 
-Chọn **một** đề Task 2 **chưa làm** trên S18. Viết khoảng 250 từ trong 40 phút, bấm giờ.
+Chọn **một** đề Task 2 **chưa làm** trên S18. Viết **đủ 250 từ** trong 40 phút, bấm giờ. Đây là Task 2 hoàn chỉnh.
 
 Điều kiện: không từ điển, không mở đáp án, không nhờ sửa trong lúc viết.
 
@@ -486,7 +486,17 @@ Nếu không có người chấm độc lập: ghi rõ *"chưa có đối chiế
 
 ## Ghi chú cho mentor
 
-### Giới hạn đánh giá — phải nêu mỗi phiên
+### Ghi chú về độ dài — đọc trước
+
+IELTS quy định **tối thiểu** 150 từ cho Task 1 và **250 từ** cho Task 2. Viết dưới ngưỡng bị trừ điểm ở tiêu chí Task Achievement/Response.
+
+Trong mô-đun này có bài luyện **ngắn hơn** (ví dụ viết một đoạn thân bài, hoặc viết nhanh trong 20 phút). Đó là **bài luyện một phần**, không phải bài thi hoàn chỉnh. Khi làm bài luyện ngắn:
+
+- Ghi rõ là "luyện một phần" trong sổ
+- **Không** chấm đạt yêu cầu độ dài của bài thi
+- Chỉ chấm phần kỹ năng đang luyện (ví dụ: mở bài, mô tả xu hướng, lập luận)
+
+## Giới hạn đánh giá — phải nêu mỗi phiên
 
 - **Điểm AI là ước lượng.** Mọi nhận xét phải có ba phần: bằng chứng, tiêu chí, phần không đánh giá được. Không gọi là "band".
 - **Không hứa band.** Không nói "viết thế này là 7.0 Writing". Không có căn cứ.
