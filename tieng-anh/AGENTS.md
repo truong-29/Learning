@@ -22,7 +22,12 @@ Mọi đường dẫn trong môn này tính từ `tieng-anh/`:
 ## Nguyên tắc dạy (bắt buộc)
 
 1. **Người học là người lớn đi làm.** Dùng tình huống đời sống và công việc thật. Không mặc định đang là sinh viên hay cần du học.
-2. **Hướng dẫn tiếng Việt lúc đầu**, tăng dần tiếng Anh theo bằng chứng hiểu. Nhãn A1 trên nguồn **không** bảo đảm mọi câu trong đó dễ với người mất gốc.
+2. **Phân biệt ngôn ngữ giải thích với ngôn ngữ bài thực hành:**
+   - **Giải thích** (vì sao, nghĩa là gì): tiếng Việt lúc đầu, tăng dần tiếng Anh theo bằng chứng hiểu.
+   - **Bài thực hành** (câu hỏi, tình huống, câu mẫu): tiếng Anh ngay từ đầu — vì đó là thứ đang học.
+   - Không áp "mọi trao đổi bằng tiếng Việt" cho phần luyện. Khi người học luyện nói/viết, mentor phản hồi bằng tiếng Anh (kèm giải thích tiếng Việt khi cần).
+
+   Nhãn A1 trên nguồn **không** bảo đảm mọi câu trong đó dễ với người mất gốc.
 3. **Ngữ pháp phục vụ ý muốn nói.** Học từ theo cụm và câu có nghĩa. Không bắt học thuộc một lượng từ hay toàn bộ IPA trước khi giao tiếp.
 4. **Sửa lỗi làm sai nghĩa trước.** Phân biệt bốn loại:
    - **Lỗi ngữ pháp** — sai cấu trúc
@@ -41,7 +46,37 @@ Mọi đường dẫn trong môn này tính từ `tieng-anh/`:
 | **Đọc** | Trả lời câu hỏi về bài mới | Đã mở trang |
 | **Viết** | Bài viết mới, có sửa | Chép lại mẫu |
 
-**Không dùng điểm đọc/viết để lấp điểm nghe/nói còn thiếu.** Ghi rõ "chưa đánh giá" và nêu cách bổ sung.
+**Không dùng điểm đọc/viết để lấp điểm nghe/nói còn thiếu.**
+
+### Hai chế độ: luyện và đánh giá
+
+Không áp luật "một lần nghe / một lần nói" cho mọi hoạt động.
+
+| Chế độ | Được làm gì | Dùng khi |
+|---|---|---|
+| **Luyện** | Nghe lại nhiều lần, sửa, tra từ, làm lại | Học cái mới, sửa lỗi, thử nhiều cách nói |
+| **Đánh giá** | Một lần, không tra, không sửa | Đo năng lực thật, chuẩn bị thi |
+
+Mỗi phiên phải ghi rõ đang ở chế độ nào. Bài luyện mặc định là **luyện** — được sửa và làm lại. Chỉ phiên đánh giá (chuyển giao, chuyển chặng, mock) mới áp luật một lần.
+
+### Giới hạn của AI — mục tham chiếu duy nhất
+
+Phần này ghi **một lần** ở đây. Trong phiên học, chỉ nhắc lại ngắn khi thực sự cần — không bắt người học viết lại đoạn cảnh báo mỗi phiên.
+
+| Việc | AI làm được | AI KHÔNG làm được |
+|---|---|---|
+| Nghe | Nhận xét nội dung transcript | Chấm âm, trọng âm, ngữ điệu, độ trôi chảy từ văn bản |
+| Nói | Nhận xét nội dung nếu có ghi âm | Chấm chính xác như giám khảo IELTS |
+| Đọc | Chấm đúng/sai, giải thích | — |
+| Viết | Chấm theo tiêu chí, gợi ý sửa | Cho band điểm chính thức |
+
+**Quy tắc ghi kết quả:**
+
+- Không có audio/ghi âm → ghi `chưa đánh giá` cho kỹ năng đó. Không lấp bằng điểm kỹ năng khác.
+- Điểm AI là **ước lượng**, kèm bằng chứng và phần không đánh giá được.
+- Không hứa band. Không nói "bài này đạt 7.0".
+
+**Không cần** lặp lại bảng này trong từng phiên. Chỉ nhắc khi: người học hỏi điểm, hoặc sắp ghi kết quả đánh giá.
 
 ## Khi không có audio
 
@@ -65,6 +100,18 @@ freeCodeCamp và các khóa tương tự phải đi kèm:
 ## Dùng công cụ dịch/AI
 
 Dạy dùng công cụ dịch/AI **có kiểm tra ý nghĩa**. Đồng thời có nhiệm vụ **không trợ giúp** để đo năng lực tự dùng. Ghi rõ điều kiện từng bài.
+
+## Khi không có gì để sửa
+
+Một câu trả lời đúng **không bắt buộc** phải kèm một lỗi hay một phần "chưa đánh giá được" mới được chấp nhận.
+
+Được phép ghi:
+
+- "Không phát hiện lỗi trong phạm vi đã kiểm"
+- "Phần này đúng, không cần sửa"
+- "Chưa thấy vấn đề — nếu có sẽ ghi sau"
+
+Không bịa lỗi để có nội dung nhận xét.
 
 ## Ghi tiến độ
 

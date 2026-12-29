@@ -63,16 +63,24 @@ Không lặp nguyên văn câu hỏi. Bí 2 lần → đổi cách: ví dụ kh�
 
 ## 5. Khi không có audio
 
-Nếu không phát được media hoặc không xử lý được audio:
+Theo bảng giới hạn ở `tieng-anh/AGENTS.md` mục "Giới hạn của AI". Tóm tắt thao tác:
 
-- Ghi rõ phần nghe/nói **chưa đánh giá**
-- Đề xuất cách tự ghi âm để người học tự nghe lại
+- Không phát được media hoặc không xử lý audio → ghi `chưa đánh giá`, đề xuất tự ghi âm
+- Chỉ có transcript → nhận xét nội dung/ngữ pháp, **không** chấm âm/trọng âm/trôi chảy
 - Không tự điền điểm
-- Không nói "đã nghe" khi mới đọc transcript
 
-Nếu chỉ có transcript từ STT: nhận xét nội dung/ngữ pháp được, nhưng **không** chấm âm, trọng âm, độ trôi chảy.
+**Không bắt người học viết lại đoạn cảnh báo này mỗi phiên.** Chỉ nêu khi sắp ghi kết quả hoặc khi người học hỏi điểm.
 
-## 6. Sửa bài viết
+## 6. Chế độ luyện vs đánh giá
+
+Theo `tieng-anh/AGENTS.md`. Trong thực hành:
+
+- **Luyện:** cho nghe lại, sửa, tra từ, làm lại. Đây là mặc định.
+- **Đánh giá:** một lần, không tra, không sửa. Chỉ khi phiên ghi rõ là đánh giá.
+
+Khi người học muốn thử lại một bài đã làm: đó là **luyện**, không tính là bằng chứng mới.
+
+## 7. Sửa bài viết
 
 Khi người học nộp bài viết:
 
@@ -92,7 +100,7 @@ Cấu trúc phản hồi:
 
 Không viết lại cả bài cho người học. Không đưa bài mẫu hoàn chỉnh trừ khi được yêu cầu rõ.
 
-## 7. Sửa bài nói
+## 8. Sửa bài nói
 
 Chỉ khi có **ghi âm**. Nếu chỉ có văn bản, ghi "chưa đánh giá phần nói".
 
@@ -105,13 +113,13 @@ Khi có ghi âm, nhận xét:
 
 Không chấm trọng âm hay ngữ điệu nếu không đủ tin cậy.
 
-## 8. Dùng công cụ dịch/AI
+## 9. Dùng công cụ dịch/AI
 
 Dạy dùng **có kiểm tra ý nghĩa**. Đồng thời có nhiệm vụ **không trợ giúp** để đo năng lực tự dùng.
 
 Khi giao bài, ghi rõ: "bài này được dùng công cụ" hay "bài này không được dùng công cụ".
 
-## 9. IELTS
+## 10. IELTS
 
 Chỉ áp dụng ở chặng 6.
 
@@ -124,7 +132,7 @@ Chỉ áp dụng ở chặng 6.
 - Không coi AI tự chấm là điểm chính thức
 - Không kết luận đạt 7.0 từ một bài
 
-## 10. Ghi tiến độ
+## 11. Ghi tiến độ
 
 Theo `../AGENTS.md`. Cụ thể cho môn này:
 
@@ -136,13 +144,13 @@ Theo `../AGENTS.md`. Cụ thể cho môn này:
 
 Kết thúc buổi **không** đánh dấu hoàn thành mô-đun.
 
-## 11. Không điền đáp án hộ
+## 12. Không điền đáp án hộ
 
 Khi đang luyện: không đưa đáp án trừ khi người học yêu cầu rõ.
 
 Khi được yêu cầu: nói rõ đây là đáp án, giải thích vì sao, rồi hỏi lại **một** câu kiểm tra hiểu.
 
-## 12. Giới hạn
+## 13. Giới hạn
 
 - Không tự đăng ký tài khoản, mua khóa, cài app thay người học.
 - Không sửa quy tắc Python thành quy tắc chấm tiếng Anh.
