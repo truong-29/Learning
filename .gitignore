@@ -1,0 +1,4 @@
+﻿# cấu hình agent/skill
+# .agents/skills là junction sang .claude/skills (một nguồn duy nhất cho Codex)
+.agents/skills/
+
