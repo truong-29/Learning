@@ -146,7 +146,7 @@ Bắt buộc trong 20 phút này:
 
 Được dùng từ điển **một lần** cho một từ, ghi lại từ đó.
 
-**Không** viết mở bài, không viết overview ở bước này — hai phần đó đã làm ở **dàn ý** (Bước 2, mục 4).
+**Không** viết mở bài, không viết overview ở bước này. Ở Bước 2 bạn chỉ ghi **2 xu hướng lớn** (mục 4) — đó là chất liệu cho overview, chưa phải câu overview viết ra. Mở bài thì chưa làm ở đâu cả; sẽ làm ở phiên 34.2.
 
 ### Bước 4 — Tự kiểm đoạn thân bài (15 phút)
 
@@ -163,6 +163,8 @@ Không chấm điểm. Chỉ đánh dấu có/không **cho đoạn thân bài**:
 | Không chép nguyên câu đề | |
 
 **Overview không nằm trong bảng này** — vì nhiệm vụ Bước 3 chỉ là đoạn thân bài. Overview đánh giá ở **dàn ý**: mục 4 của Bước 2 có ghi đủ 2 xu hướng lớn chưa.
+
+**Với mỗi ô `Không`:** ghi một dòng kế hoạch sửa. Đây là phần bắt buộc của bước này, không chỉ đánh dấu.
 
 Nếu muốn luyện viết overview, làm thêm ở phiên 34.2.
 
@@ -187,8 +189,10 @@ Nếu muốn luyện viết overview, làm thêm ở phiên 34.2.
 
 **Về dàn ý (đánh giá overview ở đây):**
 
-- Có 2 xu hướng lớn, không lẫn số liệu chi tiết
-- Có lý do chia 2 nhóm
+- **Phần ghi xu hướng** (mục 4) có 2 xu hướng lớn, không lẫn số liệu chi tiết
+- Có lý do chia 2 nhóm (mục 5)
+
+> Dàn ý có 6 số liệu ở mục 3 là **đúng yêu cầu** — số liệu đó dùng cho thân bài. Tiêu chí "không lẫn số liệu" chỉ áp cho **phần ghi xu hướng**, không áp cho toàn dàn ý.
 
 **Không chấm:** "đoạn thân bài thiếu overview" — vì nhiệm vụ không giao overview trong đoạn.
 
