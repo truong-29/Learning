@@ -320,7 +320,7 @@ Nếu dùng câu hỏi ghi sẵn: ghi âm câu hỏi trước, rồi phát từn
 
 > **Đây là luyện, không phải đánh giá.** Bạn đã biết trước câu hỏi (vì tự ghi), nên không đo được khả năng nghe và phản hồi thật.
 >
-> Đánh giá Speaking Part 3 cần **câu hỏi mới** do người khác đặt hoặc từ nguồn bạn chưa xem. Ghi rõ chế độ vào `so-danh-gia/module-35.md`.g biết trước.
+> Đánh giá Speaking Part 3 cần **câu hỏi mới** do người khác đặt hoặc từ nguồn bạn chưa xem. Ghi rõ chế độ vào `so-danh-gia/module-35.md`.
 
 Nếu không có ai và không ghi sẵn được: dùng danh sách 10 câu hỏi, nhưng **che từng câu**, chỉ mở câu tiếp theo sau khi trả lời xong câu trước.
 

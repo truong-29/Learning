@@ -1,6 +1,10 @@
-# Đáp án — Mô-đun 05: Hiện tại đơn
+# Bài luyện thêm có đáp án — Mô-đun 05: Hiện tại đơn
 
-> Mở sau khi đã tự làm.
+> **Lưu ý:** mô-đun 05 giao **bài mở** (viết 6 câu về ngày làm việc, hỏi lịch đồng nghiệp) — không có câu đóng trong bài gốc.
+>
+> File này là **bài luyện thêm** tự soạn, có đáp án cho dạng chia động từ. Không phải đáp án bài gốc.
+>
+> Đánh giá mô-đun 05 dùng **tiêu chí** ở cuối bài gốc.
 
 ## Phiên 05.1 — Chia động từ hiện tại đơn
 

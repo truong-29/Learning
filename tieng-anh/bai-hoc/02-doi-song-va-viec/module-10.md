@@ -56,7 +56,7 @@ Ghi chú:
 - Tính từ 2 âm tiết tận cùng bằng **-y** theo nhóm **-er** (easy → easier, happy → happier).
 - Vài tính từ 2 âm tiết khác **cũng** nhận **-er**: simple → simpler, narrow → narrower, quiet → quieter.
 - Đây là **quy tắc thường gặp**, không tuyệt đối. Cả "more simple" và "simpler" đều đúng; "simpler" phổ biến hơn.
-- Với từ chưa chắc, dùng **more** — an toàn hơn và luôn đúng nghĩa.
+- Với từ chưa chắc dạng so sánh: **tra mục từ và ví dụ của chính tính từ đó** (Cambridge, Oxford) thay vì đoán. Không có công thức "luôn dùng more" áp cho mọi từ.
 
 Câu so sánh dùng **than**:
 

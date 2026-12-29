@@ -1,6 +1,10 @@
-# Đáp án — Mô-đun 02: Đại từ, be, câu hỏi
+# Bài luyện thêm có đáp án — Mô-đun 02: Đại từ, be, câu hỏi
 
-> Mở sau khi đã tự làm hết bài luyện.
+> **Lưu ý quan trọng:** mô-đun 02 trong bài gốc giao **bài mở** (tự viết câu về bản thân/đồng nghiệp), **không có câu đóng** để chấm đúng/sai.
+>
+> File này là **bài luyện thêm** do chương trình tự soạn, có đáp án — dùng khi bạn muốn luyện thêm dạng điền từ. Nó **không** phải đáp án của bài gốc, và **không** được dùng làm bằng chứng đã phủ đáp án mô-đun 02.
+>
+> Để đánh giá mô-đun 02, dùng **tiêu chí** ở cuối bài gốc (phiên 02.1–02.6), không dùng bảng dưới.
 
 ## Phiên 02.1 — Điền am/is/are
 

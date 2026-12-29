@@ -12,18 +12,38 @@
 
 ## Danh mục
 
-| File | Cho bài | Trạng thái |
-|---|---|---|
-| `01-loi-chao.md` | Bài luyện 01 | đã soạn |
-| `05-bao-loi.md` | Bài luyện 05 | đã soạn |
-| `10-hop-ngan.md` | Bài luyện 10 | đã soạn |
-| `module-01.md` | Mô-đun 01 | đã soạn |
-| `module-02.md` | Mô-đun 02 | đã soạn |
-| `module-04.md` | Mô-đun 04 | đã soạn |
-| `module-05.md` | Mô-đun 05 | đã soạn |
-| `module-10.md` | Mô-đun 10 | đã soạn |
+## Đáp án của bài gốc (câu đóng có trong đề)
 
-**Chưa có đáp án:** mô-đun 03, 06–09, 11–36. Các mô-đun này chủ yếu là bài mở (viết/nói) — tiêu chí nằm ngay trong phiên, không cần file đáp án riêng. Nếu bạn cần đáp án cho mô-đun cụ thể, nói mentor soạn.
+| File | Phiên · Bước | Nội dung |
+|---|---|---|
+| `module-03.md` | 03.4 · Bước 3 | 10 câu at/in/on |
+| `module-04.md` | 04.1 · Bước 2; 04.3 · Bước 3 | 15 từ + 12 câu a/an |
+| `module-09.md` | 09.2 · Bước 3 | 8 câu will/going to |
+| `module-10.md` | 10.3 · Bước 3 | 10 câu much/many |
+| `module-01.md` | 01.3 · Bước 3 | 4 tình huống chọn lời chào |
+
+## Bài luyện thêm (tự soạn, không phải đáp án bài gốc)
+
+| File | Dùng khi |
+|---|---|
+| `module-02.md` | Muốn luyện thêm am/is/are, phủ định, câu hỏi |
+| `module-05.md` | Muốn luyện thêm chia động từ hiện tại đơn |
+| `01-loi-chao.md` | Bài luyện 01 |
+| `05-bao-loi.md` | Bài luyện 05 |
+| `10-hop-ngan.md` | Bài luyện 10 |
+
+## Còn thiếu đáp án câu đóng
+
+Đã rà 36 module. Các module sau có câu đóng **chưa có đáp án**:
+
+| Module | Loại câu đóng | Trạng thái |
+|---|---|---|
+| 06 | Điền từ ôn tập chặng 1 | **cần bổ sung khi dùng** |
+| 07 | Chọn thì hiện tại tiếp diễn/đơn | **cần bổ sung khi dùng** |
+| 08 | Chia quá khứ đơn | **cần bổ sung khi dùng** |
+| 11–36 | Chủ yếu bài mở | tiêu chí trong phiên |
+
+Với module 06–08: nếu bạn làm và cần đối chiếu, nói mentor soạn đáp án cho đúng đề đang giao.
 
 ## Ghi chú
 

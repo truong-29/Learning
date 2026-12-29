@@ -23,9 +23,9 @@ Xem `LICH-HOC.md` để biết cách ghép phiên thành buổi và tổng giờ
 | 3 | Tiếng Anh IT mức A2 và cầu nối B1 | 13–18 | 36 | 22,7 | Vai trò, tiến độ, báo lỗi, tài liệu |
 | 4 | Giao tiếp nhóm và công việc mức B1 | 19–24 | 36 | 25,8 | Kinh nghiệm, ý kiến, họp, CV |
 | 5 | B2, làm việc quốc tế | 25–30 | 36 | 26,6 | Thuyết trình, lập luận, phỏng vấn |
-| 6 | Chuẩn bị IELTS Academic 7.0 | 31–36 | 36 | 36,1 | Bốn kỹ năng thi, mock |
+| 6 | Chuẩn bị IELTS Academic 7.0 | 31–36 | 36 | 36,4 | Bốn kỹ năng thi, mock |
 
-**Tổng: 36 mô-đun, 216 phiên, 152,7 giờ dự kiến.**
+**Tổng: 36 mô-đun, 216 phiên, 153,0 giờ dự kiến.**
 
 > **152 giờ là tổng thời lượng dự kiến của các hoạt động đã soạn** — cộng trường `Thời lượng` trong từng phiên.
 > **Không phải** thời gian đã đo trên người học, **không phải** cam kết đạt IELTS 7.0.
@@ -632,8 +632,8 @@ Số liệu dưới đây tính từ **thời lượng thực tế ghi trong t�
 | 3 | 36 | 1.360 | 22,7 | 38 phút | 12–18 |
 | 4 | 36 | 1.545 | 25,8 | 43 phút | 18 |
 | 5 | 36 | 1.595 | 26,6 | 44 phút | 18 |
-| 6 | 36 | 2.165 | 36,1 | 60 phút | 18–20 |
-| **Tổng** | **216** | **9.159** | **152,7** | **42 phút** | **~95–115** |
+| 6 | 36 | 2.185 | 36,4 | 61 phút | 18–20 |
+| **Tổng** | **216** | **9.179** | **153,0** | **42 phút** | **~95–115** |
 
 ### Vì sao chặng 6 nặng hơn
 
@@ -641,12 +641,13 @@ Chặng 6 có 4 phiên dài cho mock:
 
 | Phiên | Phút | Ghi chú |
 |---|---:|---|
-| 31.6 | 120 | Đánh giá đầu chặng, chia hai chặng nghỉ |
-| 36.1 | 100 | Mock Listening + Reading |
-| 36.6 | 90 | Đánh giá độ ổn định |
-| 36.5 | 75 | Ôn theo điểm yếu |
+| 31.6 | 120 | Đánh giá 4 kỹ năng từng phần |
+| 33.5 | 90 | Luyện đọc bấm giờ 3 bài |
+| 36.1 | 130 | Mock Listening + Reading |
+| 36.2 | 90 | Mock Writing 2 task |
+| 36.6 | 95 | Đánh giá độ ổn định |
 
-5 phiên này chiếm 505 phút = 8,4 giờ. 31 phiên còn lại trung bình 54 phút.
+5 phiên này chiếm 525 phút = 8,8 giờ. 31 phiên còn lại trung bình 54 phút.
 
 ### Phân bố thời lượng
 
@@ -660,7 +661,7 @@ Chặng 6 có 4 phiên dài cho mock:
 | 55 phút | 10 |
 | 60 phút | 10 |
 | 65–70 phút | 2 |
-| 90–120 phút (mock) | 5 |
+| 90–130 phút (>75) | 5 |
 
 Phần lớn phiên (177/216 = 82%) nằm trong khoảng **30–45 phút**.
 

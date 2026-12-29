@@ -1,92 +1,104 @@
 # Kế hoạch tài nguyên đánh giá
 
-> Cập nhật: 2026-12-29
+> Cập nhật: 2026-12-29 (sau review v2)
 > Mục đích: chuẩn bị **trước** khi vào chặng 6, không chờ đến lúc bắt đầu mới đi tìm đề.
 
 ## Vấn đề
 
-`so-danh-gia/de-giu-lai.md` hiện trống. Nếu vào chặng 6 mới tìm đề, sẽ không biết có bao nhiêu đề chưa gặp — và dễ lấy đề đã luyện để "đánh giá", làm sai kết quả.
+`de-giu-lai.md` hiện trống. Nếu vào chặng 6 mới tìm đề, sẽ không biết có bao nhiêu đề chưa gặp — và dễ lấy đề đã luyện để "đánh giá", làm sai kết quả.
 
-Tài liệu này lập kế hoạch trước: cần bao nhiêu đề, lấy từ đâu, điều kiện truy cập, và xử lý khi thiếu.
+## Điều chỉnh quan trọng sau review v2
 
-## Nhu cầu đề theo kỹ năng
+Kế hoạch trước yêu cầu **3 bộ Listening/Reading đầy đủ** — nhưng 31.6 thực tế giao **sample task ngắn**, không phải full test. Nhu cầu phải khớp loại đánh giá thực tế:
 
-| Kỹ năng | Số bộ cần | Mục đích | Ghi chú |
-|---|---:|---|---|
-| Listening | **3 bộ** | 1 đầu chặng (31.6), 1 giữa (36.1), 1 cuối (36.6) | Mỗi bộ ~40 câu, 4 phần |
-| Reading | **3 bộ** | 1 đầu chặng, 1 giữa (36.1), 1 cuối (36.6) | Mỗi bộ 3 bài, 40 câu |
-| Writing Task 1 | **4 đề** | 2 luyện (34.1, 34.2), 2 đánh giá | Đề đánh giá phải chưa gặp |
-| Writing Task 2 | **4 đề** | 2 luyện (34.3, 34.4), 2 đánh giá | |
-| Speaking | **3 bộ** | 1 luyện (35.1–35.3), 2 đánh giá | Mỗi bộ 3 part |
+| Phiên | Loại đánh giá | Cần gì |
+|---|---|---|
+| 31.6 | Đánh giá **từng phần** 4 kỹ năng (sample ngắn) | 4 sample task, không cần full test |
+| 33.5 | Luyện đọc bấm giờ 3 bài | 1 bộ Reading 3 bài |
+| 36.1 | Mock Listening + Reading | 1 bộ Listening đầy đủ + 1 bộ Reading đầy đủ |
+| 36.2 | Mock Writing | 1 Task 1 + 1 Task 2 chưa gặp |
+| 36.6 | Đánh giá độ ổn định | 1 bộ đầy đủ **chưa gặp** (khác 36.1) |
 
-**Tổng tối thiểu:** 3 bộ Listening + 3 bộ Reading + 8 đề Writing + 3 bộ Speaking.
+**Nhu cầu thực tế:** 2 bộ Listening + 2 bộ Reading đầy đủ (cho 36.1 và 36.6) + nhiều sample task cho 31.6 + 2 đề Writing cho 36.2.
 
-## Nguồn đề — trạng thái truy cập thực tế
+## Nguồn — trạng thái truy cập đã đọc được
 
-### S18 — IELTS Academic sample tasks (miễn phí)
+### British Council — IELTS Ready
+
+URL: https://takeielts.britishcouncil.org/prepare/ielts-ready
+
+| Hạng mục | Thông tin đọc được | Chưa xác minh |
+|---|---|---|
+| Gói **miễn phí** | **2 full mock test** | Đăng nhập thực tế, tên/mã từng đề, playback |
+| Gói **Premium** | **40 full mock** | Gắn với đăng ký thi; không tự đăng ký |
+| Đăng ký | Miễn phí đăng ký riêng; Premium gắn đăng ký thi | Luồng đăng ký thực tế |
+
+**Đây là nguồn phù hợp nhất cho 36.1 và 36.6** — 2 full mock miễn phí đúng số cần.
+
+### British Council — Academic Reading practice
+
+URL: https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/reading
+
+| Hạng mục | Thông tin đọc được | Chưa xác minh |
+|---|---|---|
+| Có sample test | có liên kết | Hoàn thành bài trong app và đối chiếu key |
+| Cấu trúc | 3 bài đọc / 40 câu | — |
+
+Dùng được cho 33.5.
+
+### IELTS.org — S18 sample tasks
 
 URL: https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test
 
-| Hạng mục | Trạng thái |
-|---|---|
-| Trang mở được | có |
-| Có bài mẫu 4 kỹ năng | có |
-| Có đáp án/nhận xét cho Writing/Speaking | có (một số bài) |
-| Số bộ đầy đủ (full test) | **chưa xác minh** — cần đếm khi vào chặng 6 |
-| Playback audio | **chưa kiểm** |
+| Hạng mục | Thông tin đọc được | Chưa xác minh |
+|---|---|---|
+| Sample task theo dạng câu hỏi | có nhiều | — |
+| Tài nguyên đáp án/transcript | có | — |
+| 3 full test độc lập | **chưa chứng minh** | Cần đếm khi mở |
 
-**Cách dùng:** đây là nguồn chính. Nhưng số sample có hạn — không đủ cho nhiều lần đánh giá.
+Dùng được cho 31.6 (sample ngắn) và 36.2 (đề Writing).
 
-### British Council — Academic practice (miễn phí có điều kiện)
+## Phân bổ đề xuất
 
-URL: https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic
+| Phiên | Nguồn | Loại |
+|---|---|---|
+| 31.6 | S18 — 4 sample task (1 mỗi kỹ năng) | Đánh giá từng phần |
+| 33.5 | British Council Academic Reading practice | Luyện bấm giờ |
+| 36.1 | IELTS Ready — **mock miễn phí #1** | Mock đầy đủ |
+| 36.2 | S18 — 1 Task 1 + 1 Task 2 chưa gặp | Mock Writing |
+| 36.6 | IELTS Ready — **mock miễn phí #2** | Mock đầy đủ, khác #1 |
 
-| Hạng mục | Trạng thái |
-|---|---|
-| Trang mở được | có |
-| Có nhánh luyện từng kỹ năng | có |
-| Full mock miễn phí không điều kiện | **không** — nhiều bài gắn với đăng ký thi |
-| IELTS Ready Premium | cần đăng ký thi |
-
-**Cách dùng:** dùng cho luyện kỹ năng, **không** coi là ngân hàng đề miễn phí. Không yêu cầu người học đăng ký thi chỉ để lấy đề.
-
-### Nguồn bổ sung — đề tự soạn
-
-Khi thiếu đề chính thức, có thể dùng **đề tự soạn** nhưng phải ghi rõ:
-
-- Nhãn `mô phỏng` trong sổ
-- Không tính là "đề thi chuẩn hóa"
-- Rubric tự soạn theo 4 tiêu chí IELTS, nhưng không suy ra band chính thức
+**Tổng:** 2 full mock (miễn phí) + sample task + 1 bộ Reading practice.
 
 ## Cách giữ đề khỏi bị luyện
 
-1. **Trước khi vào chặng 6**, chọn đề và ghi vào `so-danh-gia/de-giu-lai.md` — ghi **tên/mã đề**, không ghi nội dung.
+1. **Trước khi vào chặng 6**, chọn đề và ghi **mã/tên** vào `de-giu-lai.md` — không ghi nội dung.
 2. **Không mở đề** cho đến phiên đánh giá.
 3. **Đề đã dùng** ghi vào `so-on/de-luyen.md` ngay sau khi làm.
-4. Khi hết đề chưa gặp: ghi **"thiếu dữ liệu"** và dừng đánh giá — không lấy đề đã nhớ.
+4. Khi hết đề chưa gặp: ghi **"thiếu dữ liệu"** và dừng — không lấy đề đã nhớ.
 
 ## Kế hoạch khi thiếu đề
 
 | Tình huống | Xử lý |
 |---|---|
-| S18 không đủ 3 bộ Listening | Dùng 2 bộ S18 + 1 bộ tự soạn (ghi `mô phỏng`) |
-| Không có audio cho Listening | Ghi `Listening: chưa đánh giá`; không lấy điểm Reading bù |
-| Chỉ có 1 đề Writing Task 2 chưa gặp | Đánh giá 1 lần; các lần sau ghi "thiếu đề mới" |
-| Không có đề Speaking chưa gặp | Dùng câu hỏi mentor tự soạn theo chủ đề mới; ghi `mô phỏng` |
+| Không đăng nhập được IELTS Ready | Dùng sample task S18; ghi `mock một phần`, không gọi full mock |
+| Chỉ có 1 full mock miễn phí | Dùng cho 36.1; 36.6 dùng sample + ghi thiếu |
+| Không có audio | Ghi `Listening: chưa đánh giá`; không lấy Reading bù |
+| Hết đề Writing chưa gặp | Đánh giá 1 lần; lần sau ghi "thiếu đề mới" |
 
 ## Việc cần làm trước chặng 6
 
-- [ ] Mở S18, đếm số bộ Listening/Reading đầy đủ
-- [ ] Ghi danh sách đề vào `so-danh-gia/de-giu-lai.md`
+- [ ] Đăng ký IELTS Ready miễn phí (**người học tự làm**, mentor không đăng ký thay)
+- [ ] Ghi mã 2 full mock vào `de-giu-lai.md`
+- [ ] Mở S18, chọn 4 sample task cho 31.6
 - [ ] Kiểm playback audio của ít nhất 1 bộ
-- [ ] Xác định đề nào dùng cho 31.6, 36.1, 36.6
-- [ ] Ghi rõ đề nào là `mô phỏng` (tự soạn)
+- [ ] Xác định đề nào cho 36.1, đề nào cho 36.6
 
 ## Chưa xác minh
 
-- Số bộ đề đầy đủ thực tế trong S18 — cần đếm khi mở trang
+- Tên/mã cụ thể của 2 full mock miễn phí
 - Playback audio trên máy này
-- Điều kiện truy cập chính xác của British Council Academic practice (miễn phí đến đâu)
-- Có bao nhiêu đề không trùng giữa các lần làm
+- Số sample task độc lập thực tế trong S18
+- Có bao nhiêu đề không trùng giữa IELTS Ready và S18
 
-**Không ghi "đã sẵn sàng đánh giá ổn định"** cho đến khi các mục trên được xác minh.
+**Trạng thái: quyền lợi công bố / chưa kiểm truy cập.** Không ghi "đã sẵn sàng đánh giá ổn định".

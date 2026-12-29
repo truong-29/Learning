@@ -352,12 +352,17 @@ Ghi đường dẫn thư mục lưu bản ghi âm vào sổ. Nếu không ghi â
 
 **Thời lượng:** khoảng 120 phút
 
-> **Cấu trúc 120 phút:**
-> - Bước 1 (chuẩn bị + ghi sổ): 10 phút
-> - Bước 2 (làm 2 kỹ năng, mỗi kỹ năng ~45 phút): 90 phút
-> - Bước 3 (chấm + ghi kết quả): 20 phút
+> **Cấu trúc 120 phút** — đánh giá **cả 4 kỹ năng bằng sample ngắn**, không phải full mock:
+> - Bước 1 — chọn đề + ghi sổ: **10 phút**
+> - Bước 2 — Listening: **~30 phút**
+> - Bước 3 — Reading: **~20 phút**
+> - Bước 4 — Writing: **~30 phút**
+> - Bước 5 — Speaking: **~15 phút**
+> - Bước 6 — lập hồ sơ 4 kỹ năng: **15 phút**
 >
-> Nghỉ 5–10 phút giữa hai kỹ năng, **không tính** vào 120 phút làm bài.
+> **Tổng: 10 + 30 + 20 + 30 + 15 + 15 = 120 phút.**
+>
+> Đây là **đánh giá đầu chặng từng phần**, không phải full IELTS mock. Sample ngắn hơn bài thi thật ở mỗi kỹ năng. Ghi rõ trong hồ sơ: *"đánh giá từng phần, không phải mock đầy đủ"*.
 >
 > **Đọc trước khi làm:** đây là **bài đánh giá đầu chặng**, không phải thi thật và không phải band chính thức. Mục đích là biết mình đang ở đâu để chọn việc ôn, không phải để lấy con số.
 

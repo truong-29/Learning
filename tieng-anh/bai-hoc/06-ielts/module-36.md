@@ -68,17 +68,18 @@ Nguyên tắc: **làm đúng điều kiện, ghi trung thực, không sửa đi�
 
 ## Phiên 36.1 — Mock Listening + Reading
 
-**Thời lượng:** 110 phút
+**Thời lượng:** 130 phút
 
-> **Cấu trúc 110 phút:**
-> - Bước 1 (ghi điều kiện): 10 phút
-> - Listening: 30 phút làm bài
-> - Reading: 60 phút (đúng thời gian thi)
-> - Ghi kết quả: 10 phút
+> **Cấu trúc 130 phút** (tính đúng theo các bước bên dưới):
+> - Bước 1 — ghi điều kiện: **10 phút**
+> - Bước 2 — Listening (30 làm bài + 5 chuẩn bị): **35 phút**
+> - Bước 3 — nghỉ: **5 phút**
+> - Bước 4 — Reading: **60 phút**
+> - Bước 5 — chấm + nhật ký lỗi: **20 phút**
 >
-> Nghỉ 5 phút giữa Listening và Reading, **không tính** vào 110 phút.
+> **Tổng: 10 + 35 + 5 + 60 + 20 = 130 phút.**
 >
-> Lưu ý: bài thi thật Listening 30 phút + Reading 60 phút = 90 phút. Phiên này thêm 20 phút chuẩn bị/ghi kết quả nên dài hơn.
+> Lưu ý: bài thi thật Listening 30 + Reading 60 = 90 phút. Phiên này thêm 40 phút chuẩn bị, nghỉ, và chấm bài nên dài hơn. Nghỉ 5 phút **có tính** trong 130 phút (vì là một bước riêng).
 
 > **Trước khi bắt đầu:** kiểm tra `so-danh-gia/de-giu-lai.md`. Phiên này phải dùng đề **chưa gặp**. Nếu danh sách trống hoặc chỉ có đề đã làm, **dừng** và ghi thiếu dữ liệu — không lấy đề đã nhớ.
 
@@ -93,7 +94,7 @@ Ghi vào `so-danh-gia/de-giu-lai.md`, mục "Lần dùng":
 
 Nếu không xác nhận được câu cuối, đổi đề.
 
-### Bước 2 — Listening, 30 phút (35 phút gồm chuẩn bị)
+### Bước 2 — Listening, gồm chuẩn bị (35 phút)
 
 Làm **đủ 40 câu, 4 phần** nếu có bộ đề đầy đủ. Nghe một lần, không dừng, không quay lại.
 
@@ -101,11 +102,11 @@ Nếu chỉ có sample task rời: ghi rõ *"chưa đủ 40 câu — đây là m
 
 Ghi: số câu đúng / tổng, thời gian.
 
-### Bước 3 — Nghỉ 5 phút
+### Bước 3 — Nghỉ giữa hai kỹ năng (5 phút)
 
 Không xem đáp án. Không mở transcript. Nghỉ thật.
 
-### Bước 4 — Reading, 60 phút
+### Bước 4 — Reading (60 phút)
 
 Làm **đủ 3 bài, 40 câu** nếu có. Bấm giờ đúng 60 phút. Dừng khi hết giờ, kể cả còn câu trống.
 

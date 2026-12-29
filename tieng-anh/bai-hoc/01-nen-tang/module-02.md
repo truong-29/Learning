@@ -73,9 +73,11 @@ Viết câu 1 trước. Xong mới viết câu 2.
 
 ### Bước 3 — Nói và ghi âm (7 phút)
 
-Đọc to 7 câu vừa viết. Ghi âm **một lần**, không đọc lại để sửa.
+Đọc to 7 câu vừa viết. Ghi âm **bản đầu** — đây là bản để so sánh sau.
 
-Nghe lại và tự đếm: có mấy câu bạn quên mất am/is/are?
+Nghe lại bản đầu và tự đếm: có mấy câu bạn quên mất am/is/are?
+
+**Sau đó được luyện tiếp:** sửa các câu sai rồi ghi âm lại. Giữ cả hai bản (đầu và sau khi sửa) để thấy tiến bộ. Đây là **luyện**, không phải kiểm tra một lượt.
 
 ### Bước 4 — Ba lỗi cần tự soát (3 phút)
 

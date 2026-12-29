@@ -30,26 +30,30 @@ Mỗi phiên 30–40 phút. Làm theo thứ tự. Đừng bỏ qua phiên ôn.
 
 **Thời lượng:** 30 phút
 
-### Bước 1 — Nghe mẫu tên chữ cái (8 phút)
+### Bước 1 — Nghe mẫu tên chữ cái (10 phút)
 
-**Cần audio.** Trước khi tự đọc, cần nghe mẫu chuẩn để biết chữ cái đọc thế nào.
+**Cần audio.** Mục tiêu Bước 1: nghe mẫu **5 chữ hay nhầm trước**, rồi mở rộng. Không cần nghe mẫu cả 26 chữ ngay.
 
-**Nguồn mẫu — chọn một:**
+**Nguồn mẫu — chọn một, ghi rõ đã dùng cách nào:**
 
-| Cách | Thao tác cụ thể |
-|---|---|
-| A. Từ điển có audio | Mở Cambridge Dictionary, tra lần lượt 5 chữ hay nhầm: **A, E, I, G, J**. Mỗi từ có nút loa, bấm nghe 2 lần |
-| B. S01 (British Council Starting Out) | Mở video đầu tiên. Nghe 1 phút đầu — phần chào hỏi có tên người |
-| C. Nhờ người đọc | Nhờ người biết tiếng Anh đọc 5 chữ **A, E, I, G, J** rồi ghi âm lại |
+| Cách | Thao tác cụ thể | Dùng được cho |
+|---|---|---|
+| **A. Cambridge Dictionary** (khuyến nghị) | Mở `dictionary.cambridge.org`, tra lần lượt 5 từ: **`A`**, **`E`**, **`I`**, **`G`**, **`J`**. Mỗi trang có nút loa, bấm 2 lần | 5 chữ khó nhất |
+| B. S01 Starting Out | Mở video, nghe 1 phút đầu phần chào hỏi | Nghe tên người thật (không dạy bảng chữ cái) |
+| C. Nhờ người đọc | Nhờ người biết tiếng Anh đọc 5 chữ A/E/I/G/J, ghi âm lại | 5 chữ khó nhất |
 
-**Thao tác nghe–nhại–so sánh** (làm với 5 chữ trên):
+> **Không dùng B làm mẫu chính cho bảng chữ cái** — video chào hỏi không dạy cách đọc 26 chữ. B chỉ để luyện nghe tên người ở Bước 3.
 
-1. Nghe mẫu 1 lần, không nói
-2. Nghe lại, nói nhại ngay sau (nói đè lên)
-3. Ghi âm giọng mình đọc 5 chữ
-4. Nghe lại cả hai, so: chữ nào giống, chữ nào lệch
+**Thao tác nghe–nhại–so sánh** (làm với 5 chữ A, E, I, G, J):
 
-**Ghi vào `so-on/loi-lap-lai.md`:** chữ nào bạn nghe rõ, chữ nào còn lẫn.
+1. Nghe mẫu 1 lần, **không nói**
+2. Nghe lại, **nói nhại ngay sau** (nói đè lên, không chờ hết)
+3. **Ghi âm** giọng mình đọc 5 chữ
+4. Nghe lại cả hai, so từng chữ: giống / lệch / lệch ở đâu
+
+**Ghi vào `so-on/loi-lap-lai.md`:** chữ nào nghe rõ, chữ nào còn lẫn, và **nguồn nào đã dùng** (A/B/C).
+
+**Nếu không có audio ở Bước 1:** ghi rõ *"chưa có mẫu chuẩn — phần phát âm chưa đánh giá"*. Không tự đọc rồi coi là mẫu.
 
 ### Bước 2 — Bảng chữ cái và 4 nhóm âm (15 phút)
 
@@ -77,13 +81,17 @@ Bốn nhóm âm khó:
 - Nhóm 3: see, zoo, zip
 - Nhóm 4: cat, dog, needs
 
-### Bước 3 — Nghe lại và tự so (7 phút)
+### Bước 3 — Tra mẫu 12 từ rồi tự so (5 phút)
 
-Ghi âm 12 từ ở Bước 2. Nghe lại **sau 1 phút** (để tai "quên" giọng mình).
+Bước 1 chỉ nghe mẫu **5 chữ cái**, không phải 12 từ ở Bước 2. Vì vậy ở bước này:
 
-So với mẫu đã nghe ở Bước 1. Ghi vào sổ: từ nào đọc giống mẫu, từ nào còn lệch.
+1. Với **mỗi từ** trong 12 từ ở Bước 2, tra Cambridge Dictionary để nghe mẫu (nếu chưa chắc)
+2. Ghi âm giọng mình đọc 12 từ
+3. Nghe lại **sau 1 phút** (để tai "quên" giọng mình), so với mẫu vừa tra
 
-Nếu không có audio ở Bước 1: ghi rõ "chưa có mẫu chuẩn để so — phần phát âm chưa đánh giá".
+Ghi vào sổ: từ nào đọc giống mẫu, từ nào còn lệch.
+
+**Nếu không tra được audio:** ghi rõ *"chưa có mẫu chuẩn cho 12 từ — phần phát âm chưa đánh giá"*. Không so với 5 chữ cái ở Bước 1 (khác đối tượng).
 
 ### Sản phẩm cần nộp
 

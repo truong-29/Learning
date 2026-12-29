@@ -135,42 +135,62 @@ Làm theo thứ tự:
 
 Bước 5 là bước quyết định chất lượng. Nhóm theo xu hướng (tăng/giảm) tốt hơn nhóm theo thứ tự xuất hiện trong biểu đồ.
 
-### Bước 3 — Viết bài (20 phút)
+### Bước 3 — Viết một đoạn thân bài (20 phút)
 
-Viết **một đoạn thân bài** khoảng 80–100 từ trong 15 phút (bài luyện một phần, không phải Task 1 hoàn chỉnh).
+**Nhiệm vụ:** viết **một đoạn thân bài** 80–100 từ. Đây là **bài luyện một phần** — không phải Task 1 hoàn chỉnh.
 
-Được dùng từ điển **một lần** cho một từ, ghi lại từ đó. Lần sau không được.
+Bắt buộc trong 20 phút này:
 
-### Bước 4 — Tự kiểm bằng danh sách (15 phút)
+- 15 phút viết
+- 5 phút đếm số từ + ghi thời gian thực tế
 
-Không chấm điểm. Chỉ đánh dấu có/không:
+Được dùng từ điển **một lần** cho một từ, ghi lại từ đó.
+
+**Không** viết mở bài, không viết overview ở bước này — hai phần đó đã làm ở **dàn ý** (Bước 2, mục 4).
+
+### Bước 4 — Tự kiểm đoạn thân bài (15 phút)
+
+Không chấm điểm. Chỉ đánh dấu có/không **cho đoạn thân bài**:
 
 | Kiểm tra | Có / Không |
 |---|---|
-| Có câu tổng quan riêng, không lẫn số liệu chi tiết | |
+| Đoạn này triển khai **một** trong hai xu hướng đã ghi ở dàn ý | |
 | Có nêu đơn vị đo | |
-| Có so sánh, không chỉ liệt kê | |
+| Có so sánh, không chỉ liệt kê số | |
 | Không có ý kiến cá nhân, không có nguyên nhân | |
 | Không có dự đoán tương lai (trừ khi biểu đồ có mốc tương lai) | |
-| Đoạn viết đủ ý (không chấm ngưỡng 150 từ của bài thi) | |
+| Đoạn 80–100 từ (không chấm ngưỡng 150 từ của bài thi) | |
 | Không chép nguyên câu đề | |
 
-Với mỗi ô `Không`, ghi một dòng: sẽ sửa thế nào ở bài sau. Không sửa lại bài này.
+**Overview không nằm trong bảng này** — vì nhiệm vụ Bước 3 chỉ là đoạn thân bài. Overview đánh giá ở **dàn ý**: mục 4 của Bước 2 có ghi đủ 2 xu hướng lớn chưa.
+
+Nếu muốn luyện viết overview, làm thêm ở phiên 34.2.
+
+**Được sửa và viết lại:** giữ **bản đầu** để so sánh, rồi viết lại đoạn đã sửa. Đây là bài luyện — sửa là một phần của học.
 
 ### Sản phẩm cần nộp
 
-- Ba phần của Task 1 (ghi chú)
-- Dàn ý có 2 xu hướng + cách chia nhóm
-- Đoạn viết + số từ thực tế + thời gian (ghi rõ là luyện một phần)
-- Bảng tự kiểm
+- Ba phần của Task 1 (ghi chú lý thuyết)
+- Dàn ý có 2 xu hướng (**đây là nơi đánh giá overview**) + cách chia nhóm
+- Đoạn thân bài 80–100 từ + số từ thực tế + thời gian
+- Bảng tự kiểm đoạn thân bài
 
 ### Tiêu chí nhận xét
 
-- Có câu tổng quan và câu đó **không** chứa số liệu chi tiết
+**Về đoạn thân bài (sản phẩm chính):**
+
+- Triển khai đúng xu hướng đã chọn trong dàn ý
 - Có so sánh, không chỉ đọc số
 - Không có ý kiến cá nhân hoặc nguyên nhân
-- Viết đủ ý cho đoạn đang luyện (không chấm ngưỡng 150 từ của bài thi)
+- 80–100 từ
 - Mỗi ô `Không` có kế hoạch sửa cụ thể
+
+**Về dàn ý (đánh giá overview ở đây):**
+
+- Có 2 xu hướng lớn, không lẫn số liệu chi tiết
+- Có lý do chia 2 nhóm
+
+**Không chấm:** "đoạn thân bài thiếu overview" — vì nhiệm vụ không giao overview trong đoạn.
 
 ---
 
@@ -199,9 +219,17 @@ Làm ba việc:
 
 Việc ghi rõ số liệu bị bỏ quan trọng: Task 1 không cần đưa hết số. Chọn lọc là kỹ năng, không phải thiếu sót.
 
-### Bước 3 — Viết bài so sánh (20 phút)
+### Bước 3 — Viết bài so sánh hoàn chỉnh (20 phút)
 
-Khoảng 150 từ, 20 phút. Giữ đúng hình thức viết đã chọn ở phiên 34.1.
+Viết **Task 1 hoàn chỉnh**: mở bài + overview + 2 đoạn thân bài, **tối thiểu 150 từ**, trong 20 phút.
+
+Đây là bài **hoàn chỉnh** (khác phiên 34.1 chỉ viết một đoạn thân bài). Vì vậy:
+
+- Phải có overview (đã lập ở Bước 2)
+- Phải đủ 2 đoạn thân bài
+- Ngưỡng 150 từ là **bắt buộc** — dưới 150 từ bị trừ điểm Task Achievement
+
+Giữ đúng hình thức viết đã chọn ở phiên 34.1.
 
 ### Bước 4 — Đổi sang quy trình: chỉ lập dàn ý (15 phút)
 
@@ -218,10 +246,19 @@ Chọn **một** đề Task 1 dạng quy trình. **Không viết bài.** Chỉ l
 
 - Bảng so sánh hai loại Task 1
 - Dàn ý so sánh có số liệu bị bỏ
-- Bài viết so sánh + số từ + thời gian
+- **Bài Task 1 hoàn chỉnh** (mở + overview + 2 thân bài) + số từ + thời gian
 - Dàn ý quy trình có động từ bị động
 
 ### Tiêu chí nhận xét
+
+**Bài viết hoàn chỉnh (sản phẩm chính):**
+
+- Đủ 3 phần: mở bài, overview, 2 đoạn thân bài
+- **Tối thiểu 150 từ** — dưới ngưỡng này ghi rõ "chưa đạt độ dài", không chấm đạt
+- Overview không chứa số liệu chi tiết
+- Có so sánh, không chỉ liệt kê
+
+**Dàn ý (sản phẩm phụ):**
 
 - Dàn ý so sánh có nêu điểm giống **và** khác
 - Có ghi số liệu bị bỏ kèm lý do
@@ -332,26 +369,44 @@ Ràng buộc: đủ bốn bước trên, và gạch chân câu thực hiện bư
 2. Ví dụ có chi tiết cụ thể (ai, ở đâu, việc gì) hay chỉ là câu chung?
 3. Câu nối lại có nói rõ liên quan tới quan điểm không?
 
-### Bước 4 — Viết bài hoàn chỉnh (20 phút)
+### Bước 4 — Dựng cấu trúc cả bài (20 phút)
 
-Viết **dàn ý + một đoạn thân bài** trong 20 phút. Đây là bài luyện nhanh, **chưa phải** Task 2 hoàn chỉnh (tối thiểu 250 từ) — mục đích là kiểm tra bạn có dựng được cấu trúc cả bài trong thời gian ngắn không.
+**Nhiệm vụ:** viết **dàn ý đầy đủ cho cả bài** — không phải bài hoàn chỉnh.
 
-Nếu không xong 250 từ, ghi số từ thực tế. Đó là dữ liệu.
+Dàn ý gồm:
+
+1. Mở bài: 2 câu (nêu đề + quan điểm)
+2. Thân bài 1: 3 gạch đầu dòng (lý do + cơ chế + ví dụ)
+3. Thân bài 2: 3 gạch đầu dòng
+4. Kết bài: 1–2 câu
+
+**Không viết thành bài văn.** Đây là bài luyện **cấu trúc**, không phải luyện viết đủ 250 từ.
+
+> **Ghi rõ:** Task 2 hoàn chỉnh cần **tối thiểu 250 từ**. Phiên này chỉ dựng khung. Muốn luyện viết đủ, làm ở phiên 34.6.
 
 ### Sản phẩm cần nộp
 
 - Bảng bốn bước của một thân bài
 - Một đoạn thân bài 90–110 từ, có gạch chân câu giải thích
 - Ba câu kiểm
-- Bài 250 từ + số từ thực tế + thời gian
+- **Dàn ý cả bài** (4 phần, gạch đầu dòng) + thời gian
 
 ### Tiêu chí nhận xét
 
-- Thân bài đủ bốn bước
+**Về đoạn thân bài (sản phẩm chính):**
+
+- Đủ bốn bước
 - Câu giải thích nói **cơ chế**, không lặp lý do
 - Ví dụ có chi tiết cụ thể
-- Bài đủ hoặc gần đủ 250 từ, có ghi số thật
+- 90–110 từ
+
+**Về dàn ý cả bài (sản phẩm phụ):**
+
+- Đủ 4 phần: mở, 2 thân, kết
+- Mỗi thân bài có đủ lý do + cơ chế + ví dụ
 - Không có câu nào lạc khỏi quan điểm
+
+**Không chấm:** độ dài 250 từ — phiên này không giao viết bài hoàn chỉnh.
 
 ---
 
@@ -369,7 +424,15 @@ Ghi lại: giám khảo nhận xét theo **mấy** tiêu chí, và với mỗi t
 
 ### Bước 2 — Tự chấm bài của mình (25 phút)
 
-Lấy bài Task 2 viết ở phiên 34.4. Chấm theo bốn tiêu chí. Với **mỗi** tiêu chí, ghi đúng ba dòng:
+**Lấy sản phẩm từ phiên 34.4.** Đó là **dàn ý cả bài + một đoạn thân bài** — **không phải** Task 2 hoàn chỉnh.
+
+> **Giới hạn quan trọng:** vì chưa có bài đầy đủ 250 từ, bạn **không thể** chấm hai tiêu chí sau ở mức đầy đủ:
+> - **Task Response** — không đánh giá được việc phát triển đủ ý trong toàn bài
+> - **Coherence & Cohesion** — không đánh giá được mạch liên kết giữa các đoạn
+>
+> Chỉ chấm đầy đủ **Lexical Resource** và **Grammatical Range & Accuracy** trên đoạn thân bài đã viết. Với hai tiêu chí còn lại, ghi `chưa đánh giá được — thiếu bài hoàn chỉnh`.
+
+Với **mỗi** tiêu chí, ghi đúng ba dòng:
 
 ```
 Tiêu chí: [tên]
@@ -403,16 +466,17 @@ Thêm một dòng: *"Điều tôi không tự đánh giá được ở bài này
 ### Sản phẩm cần nộp
 
 - Ghi chú về nhận xét của giám khảo trong S18
-- Bảng tự chấm bốn tiêu chí, mỗi tiêu chí ba dòng
+- Bảng tự chấm: **2 tiêu chí chấm đầy đủ** (Lexical, Grammar) + **2 tiêu chí ghi chưa đánh giá được** (Task Response, Coherence)
 - Bảng so sánh với mentor
 - Đoạn ghi giới hạn đánh giá
 
 ### Tiêu chí nhận xét
 
-- Mỗi tiêu chí có **trích dẫn** từ bài, không nhận xét chung chung
-- Mỗi tiêu chí có dòng "không đánh giá được"
+- Mỗi tiêu chí chấm được có **trích dẫn** từ đoạn thân bài, không nhận xét chung chung
+- Hai tiêu chí không chấm được ghi rõ `chưa đánh giá được — thiếu bài hoàn chỉnh`
 - Không ghi điểm số như điểm thật
 - Nêu được một chỗ khác biệt với mentor và lý do
+- Không chấm cấu trúc toàn bài như thể đã có essay hoàn chỉnh
 
 ---
 

@@ -1,81 +1,110 @@
 # Đáp án — Mô-đun 04: Danh từ, mạo từ, số ít/nhiều
 
-> Mở sau khi đã tự làm hết 15 từ và 12 câu.
+> Mở sau khi đã tự làm xong. Mỗi đáp án gắn với **phiên + bước + số câu** trong bài gốc.
+> Câu mở (tự viết) không có đáp án cố định — chỉ có tiêu chí.
 
-## Phiên 04.1 — Phân loại 15 từ đếm được / không đếm được
+## Phiên 04.1 · Bước 2 — Phân loại 15 từ
 
-| Từ | Loại | Ghi chú |
-|---|---|---|
-| book | đếm được | one book, two books |
-| information | **không đếm được** | Không có "informations" |
-| computer | đếm được | |
-| advice | **không đếm được** | Không có "advices" — dùng "a piece of advice" |
-| email | đếm được | |
-| money | **không đếm được** | Không có "moneys" |
-| task | đếm được | |
-| furniture | **không đếm được** | Không có "furnitures" |
-| bug | đếm được | |
-| software | **không đếm được** | Không có "softwares" |
-| document | đếm được | |
-| feedback | **không đếm được** | Không có "feedbacks" |
-| meeting | đếm được | |
-| equipment | **không đếm được** | Không có "equipments" |
-| ticket | đếm được | |
+Đề bài (`module-04.md`, phiên 04.1, Bước 2) yêu cầu chia 15 từ sau thành hai cột:
 
-**Quy tắc nhận biết nhanh:** danh từ không đếm được thường là **khái niệm trừu tượng** (advice, feedback, information) hoặc **vật liệu/tập hợp** (furniture, equipment, software). Không dùng "a/an" trực tiếp, không thêm "s".
+```
+laptop    information    email    software    meeting
+bug       work           ticket   money       server
+feedback  report         time     code        password
+```
 
-## Phiên 04.2 — Số nhiều
+| # | Từ | Loại | Vì sao |
+|---:|---|---|---|
+| 1 | laptop | **đếm được** | two laptops |
+| 2 | information | **không đếm được** | không có "informations"; dùng "a piece of information" |
+| 3 | email | **đếm được** | two emails |
+| 4 | software | **không đếm được** | không có "softwares"; "a piece of software" |
+| 5 | meeting | **đếm được** | two meetings |
+| 6 | bug | **đếm được** | three bugs |
+| 7 | work | **không đếm được** (nghĩa thường dùng) | "work" = công việc nói chung. Xem ghi chú dưới |
+| 8 | ticket | **đếm được** | two tickets |
+| 9 | money | **không đếm được** | không có "moneys" |
+| 10 | server | **đếm được** | two servers |
+| 11 | feedback | **không đếm được** | không có "feedbacks" |
+| 12 | report | **đếm được** | two reports |
+| 13 | time | **không đếm được** (nghĩa thường dùng) | "time" = thời gian. "a time" = một lần, nghĩa khác |
+| 14 | code | **không đếm được** (nghĩa thường dùng) | "code" = mã nói chung. "a code" hiếm, nghĩa khác |
+| 15 | password | **đếm được** | two passwords |
 
-| Số ít | Số nhiều | Quy tắc |
-|---|---|---|
-| book | books | +s |
-| box | boxes | +es (sau x, s, sh, ch) |
-| city | cities | y → ies (sau phụ âm) |
-| day | days | +s (sau nguyên âm, giữ y) |
-| child | **children** | bất quy tắc |
-| person | **people** | bất quy tắc |
-| man | **men** | bất quy tắc |
-| woman | **women** | bất quy tắc |
-| foot | **feet** | bất quy tắc |
-| tooth | **teeth** | bất quy tắc |
+**Ghi chú về 3 từ lưỡng lự** (`work`, `time`, `code`): đề bài có nói rõ "có vài từ cả hai cách đều dùng được tùy nghĩa". Ở ngữ cảnh công việc IT, ba từ này thường dùng **không đếm được**. Nếu bạn xếp vào cột đếm được kèm lý do hợp lý (ví dụ "a work" = một tác phẩm), vẫn chấp nhận — miễn ghi chú nghĩa bạn chọn.
 
-## Phiên 04.3 — a / an theo âm đầu
+**Đếm đúng:** 12/15 là ngưỡng đạt theo tiêu chí. 3 từ lưỡng lự không tính là sai nếu có ghi chú.
 
-| Câu | Đáp án | Vì sao |
-|---|---|---|
-| 1. ___ developer | **a** | "developer" bắt đầu bằng phụ âm /d/ |
-| 2. ___ hour | **an** | "hour" bắt đầu bằng **âm nguyên âm** /aʊ/ (chữ "h" câm) |
-| 3. ___ API | **an** | "API" đọc là /eɪ/ — bắt đầu bằng nguyên âm |
-| 4. ___ user | **a** | "user" đọc là /juː/ — bắt đầu bằng phụ âm /j/ |
-| 5. ___ email | **an** | "email" bắt đầu bằng /ɪ/ |
-| 6. ___ university | **a** | "university" đọc là /juː/ — phụ âm /j/ |
-| 7. ___ issue | **an** | "issue" bắt đầu bằng /ɪ/ |
-| 8. ___ European | **a** | "European" đọc là /jʊ/ — phụ âm /j/ |
-| 9. ___ honest person | **an** | "honest" có "h" câm → /ɒ/ |
-| 10. ___ one-time task | **a** | "one" đọc là /wʌ/ — phụ âm /w/ |
-| 11. ___ SQL query | **an** | "SQL" đọc là /es/ — nguyên âm |
-| 12. ___ ticket | **a** | /t/ — phụ âm |
+## Phiên 04.2 · Số nhiều
 
-**Quy tắc cốt lõi:** chọn a/an theo **âm** đầu, không theo **chữ** đầu. Đây là lỗi phổ biến nhất của người Việt.
+Đề bài (phiên 04.2) yêu cầu viết dạng số nhiều. Bảng quy tắc trong bài:
 
-## Phiên 04.4 — the
+| Quy tắc | Ví dụ trong bài |
+|---|---|
+| +s | book → books |
+| +es (sau x, s, sh, ch) | box → boxes |
+| y → ies (sau phụ âm) | city → cities |
+| giữ y (sau nguyên âm) | day → days |
+| bất quy tắc | child → children, person → people, man → men, woman → women, foot → feet, tooth → teeth |
 
-| Câu | Đáp án | Lý do |
-|---|---|---|
-| 1. I need ___ new laptop. | **(không mạo từ)** hoặc **a** | Lần đầu nhắc, không xác định |
-| 2. ___ laptop I bought is broken. | **The** | Đã xác định (mệnh đề quan hệ) |
-| 3. She is ___ developer. | **a** | Nghề nghiệp, không xác định |
-| 4. ___ developer in our team is Minh. | **The** | Xác định cụ thể |
-| 5. ___ information you sent was useful. | **The** | Xác định |
-| 6. I need ___ information. | **(không mạo từ)** | Không đếm được, không xác định |
-| 7. ___ sun rises in ___ east. | **The / the** | Duy nhất / hướng xác định |
-| 8. We use ___ Jira for tracking. | **(không mạo từ)** | Tên riêng phần mềm |
+Nếu đề bài yêu cầu một danh sách cụ thể, đối chiếu theo danh sách đó. Bảng trên là quy tắc chung bài đã dạy.
 
-## Câu mở — không có đáp án duy nhất
+## Phiên 04.3 · Bước 3 — Điền 12 câu (a / an / –)
 
-Bài "mô tả 5 đồ vật với mạo từ đúng": không có đáp án cố định. Tiêu chí:
+Đề bài (`module-04.md`, phiên 04.3, Bước 3) — **nguyên văn 12 câu**:
 
-- a/an đúng theo âm đầu
-- the dùng khi đã xác định
-- không dùng mạo từ với danh từ không đếm được khi nói chung
-- giải thích được vì sao chọn
+```
+1. I'm ___ developer in ___ fintech company.
+2. She's ___ QA engineer.
+3. We need ___ information about the new API.
+4. It takes ___ hour to run the tests.
+5. It's ___ useful tool for testing.
+6. They're ___ testers on my team.
+7. I have ___ idea for the login page.
+8. She studies at ___ university in Hanoi.
+9. That's ___ honest answer.
+10. We have ___ meeting at 3 p.m.
+11. He's ___ MBA student.
+12. I need ___ new laptop.
+```
+
+| # | Câu gốc | Đáp án | Giải thích |
+|---:|---|---|---|
+| 1 | I'm ___ developer in ___ fintech company. | **a** / **a** | "developer" /d/ phụ âm; "fintech" /f/ phụ âm. Cả hai danh từ đếm được số ít, cần mạo từ |
+| 2 | She's ___ QA engineer. | **a** | "QA" đọc là /kjuː eɪ/ — bắt đầu bằng phụ âm /k/. **Không phải "an"** dù chữ Q là nguyên âm trong bảng chữ cái |
+| 3 | We need ___ information about the new API. | **–** (không mạo từ) | "information" không đếm được → không dùng a/an |
+| 4 | It takes ___ hour to run the tests. | **an** | "hour" /aʊ/ — h câm, âm đầu là nguyên âm. Đây là câu bẫy |
+| 5 | It's ___ useful tool for testing. | **a** | "useful" /juː/ — phụ âm /j/. **Không phải "an"** dù chữ u |
+| 6 | They're ___ testers on my team. | **–** (không mạo từ) | "testers" số nhiều → không a/an |
+| 7 | I have ___ idea for the login page. | **an** | "idea" /aɪ/ — nguyên âm |
+| 8 | She studies at ___ university in Hanoi. | **a** | "university" /juː/ — phụ âm /j/. Câu bẫy |
+| 9 | That's ___ honest answer. | **an** | "honest" /ɒ/ — h câm |
+| 10 | We have ___ meeting at 3 p.m. | **a** | "meeting" /m/ phụ âm, đếm được số ít |
+| 11 | He's ___ MBA student. | **an** | "MBA" đọc là /em biː eɪ/ — nguyên âm /e/. Câu bẫy |
+| 12 | I need ___ new laptop. | **a** | "laptop" đếm được số ít, chưa xác định → **cần "a"**. "I need new laptop" là **sai** — danh từ đếm được số ít không đứng một mình trong cách dùng này |
+
+**Ba câu then chốt** (theo tiêu chí bài): **4, 8, 11**. Quy tắc "nguyên âm/phụ âm theo chữ cái" cho kết quả sai ở cả ba:
+- Câu 4: "hour" chữ h nhưng âm nguyên âm → an
+- Câu 8: "university" chữ u nhưng âm phụ âm → a
+- Câu 11: "MBA" chữ M nhưng đọc /em/ nguyên âm → an
+
+**Câu 2 (QA)** cũng cùng loại bẫy: chữ Q nhưng đọc /kjuː/ → a.
+
+## Phiên 04.4 · the
+
+Đề bài (phiên 04.4) yêu cầu điền the hoặc bỏ trống. Nguyên tắc bài dạy:
+
+- **the** khi người nghe đã biết đối tượng nào (đã nhắc, có mệnh đề xác định, duy nhất)
+- **không mạo từ** khi nói chung, hoặc danh từ không đếm được không xác định
+- **a/an** khi lần đầu nhắc, đếm được số ít
+
+Nếu đề bài có danh sách câu cụ thể, đối chiếu theo danh sách đó.
+
+## Câu mở — không có đáp án cố định
+
+Các bài sau chỉ có tiêu chí, không có đáp án duy nhất:
+
+| Bài | Tiêu chí |
+|---|---|
+| 04.1 Bước 4 — 3 câu thật | Có ít nhất 1 danh từ không đếm được, đúng nghĩa |
+| 04.3 Bước 4 — Grammar test 1 trên D05 | Số câu đúng do trang chấm; ghi lại |

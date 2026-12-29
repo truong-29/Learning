@@ -1,53 +1,72 @@
 # Đáp án — Mô-đun 10: So sánh, số lượng
 
-> Mở sau khi đã tự làm.
+> Mở sau khi đã tự làm. Mỗi đáp án gắn với **phiên + bước + số câu** trong bài gốc.
 
-## Phiên 10.1 — So sánh hơn
+## Phiên 10.1 · Bước 3 — So sánh hơn
 
-| Câu | Đáp án | Quy tắc |
+Nếu đề bài yêu cầu điền dạng so sánh hơn, quy tắc bài dạy:
+
+| Dạng tính từ | Cách tạo | Ví dụ |
 |---|---|---|
-| 1. This laptop is ___ (fast) than that one. | **faster** | 1 âm tiết + -er |
-| 2. The new UI is ___ (clean) than the old one. | **cleaner** | 1 âm tiết |
-| 3. This API is ___ (reliable) than the other. | **more reliable** | 2+ âm tiết → more |
-| 4. Python is ___ (easy) than Java for beginners. | **easier** | y → ier |
-| 5. The staging server is ___ (slow) than production. | **slower** | 1 âm tiết |
-| 6. This task is ___ (complex) than I thought. | **more complex** | 2 âm tiết → more |
-| 7. The build is ___ (big) than expected. | **bigger** | gấp đôi phụ âm |
-| 8. Our team is ___ (small) than theirs. | **smaller** | 1 âm tiết |
+| 1 âm tiết | + -er | fast → faster, slow → slower |
+| 1 âm tiết tận cùng phụ âm-nguyên âm-phụ âm | gấp đôi phụ âm + -er | big → bigger |
+| tận cùng **y** | y → ier | easy → easier |
+| **phần lớn** 2+ âm tiết | more + | expensive → more expensive |
+| ngoại lệ 2 âm tiết | cũng nhận -er | simple → simpler, narrow → narrower, quiet → quieter |
+| bất quy tắc | — | good → better, bad → worse |
 
-**Ghi chú:** "simple" có thể là **simpler** hoặc **more simple** — cả hai đúng. "simpler" phổ biến hơn.
+**Lưu ý (R2):** khi chưa chắc dạng so sánh của một tính từ, **tra mục từ và ví dụ của chính tính từ đó** (Cambridge/Oxford) — không mặc định dùng "more" cho an toàn.
 
-## Phiên 10.2 — So sánh nhất
+## Phiên 10.2 · Bước 3 — So sánh nhất
 
-| Câu | Đáp án |
-|---|---|
-| 1. This is the ___ (fast) build we have. | **fastest** |
-| 2. She is the ___ (experienced) developer. | **most experienced** |
-| 3. That was the ___ (bad) bug this month. | **worst** (bất quy tắc) |
-| 4. This is the ___ (good) solution. | **best** (bất quy tắc) |
-| 5. It's the ___ (simple) way. | **simplest** hoặc **most simple** |
-| 6. This is the ___ (important) ticket. | **most important** |
-
-## Phiên 10.3 — much / many / a lot of / some / any
-
-| Câu | Đáp án | Lý do |
+| Dạng | Cách tạo | Ví dụ |
 |---|---|---|
-| 1. How ___ bugs did you find? | **many** | "bugs" đếm được |
-| 2. How ___ time do we have? | **much** | "time" không đếm được |
-| 3. There are ___ tickets open. | **many** hoặc **a lot of** | đếm được |
-| 4. We don't have ___ information. | **much** hoặc **any** | không đếm được, câu phủ định |
-| 5. I need ___ help with this. | **some** | câu khẳng định |
-| 6. Do you have ___ questions? | **any** | câu hỏi |
-| 7. There isn't ___ time left. | **much** hoặc **any** | phủ định, không đếm được |
-| 8. We have ___ work today. | **a lot of** hoặc **much** (trong khẳng định "a lot of" tự nhiên hơn) | |
-| 9. She has ___ experience. | **a lot of** hoặc **much** | không đếm được |
-| 10. Are there ___ errors in the log? | **any** | câu hỏi |
+| 1 âm tiết | the + -est | fast → the fastest |
+| tận cùng y | the + iest | easy → the easiest |
+| phần lớn 2+ âm tiết | the most + | expensive → the most expensive |
+| bất quy tắc | — | good → the best, bad → the worst |
 
-## Câu mở — không có đáp án cố định
+## Phiên 10.3 · Bước 3 — Điền 10 câu (much / many / a lot of / some / any)
 
-Bài "so sánh 2 công cụ, chọn 1, nêu lý do": tiêu chí là
+Đề bài (`module-10.md`, phiên 10.3, Bước 3) — **nguyên văn 10 câu**:
+
+```
+1. We don't have ___ time before the release.
+2. There are ___ issues in the backlog.
+3. Do you have ___ questions?
+4. I need ___ information about the new API.
+5. She has ___ experience with Kubernetes.
+6. We don't have ___ testers this sprint.
+7. Can I get ___ feedback on this design?
+8. There isn't ___ storage left on the server.
+9. I have ___ work to finish today.
+10. Are there ___ errors in the log?
+```
+
+| # | Câu gốc | Đáp án | Giải thích |
+|---:|---|---|---|
+| 1 | We don't have ___ time before the release. | **much** (hoặc **any**) | "time" không đếm được, câu phủ định. "much" nhấn mạnh số lượng ít; "any" trung tính hơn |
+| 2 | There are ___ issues in the backlog. | **many** (hoặc **a lot of**) | "issues" đếm được số nhiều, câu khẳng định. "a lot of" tự nhiên hơn trong khẳng định |
+| 3 | Do you have ___ questions? | **any** | Câu hỏi, đếm được số nhiều |
+| 4 | I need ___ information about the new API. | **some** | Câu khẳng định, không đếm được |
+| 5 | She has ___ experience with Kubernetes. | **a lot of** (hoặc **much**) | Không đếm được, khẳng định. "a lot of" tự nhiên hơn |
+| 6 | We don't have ___ testers this sprint. | **many** (hoặc **any**) | "testers" đếm được số nhiều, phủ định |
+| 7 | Can I get ___ feedback on this design? | **some** (hoặc **any**) | Câu hỏi nhưng là **đề nghị** → "some" tự nhiên hơn. "any" cũng đúng |
+| 8 | There isn't ___ storage left on the server. | **much** (hoặc **any**) | "storage" không đếm được, phủ định |
+| 9 | I have ___ work to finish today. | **a lot of** (hoặc **some**) | Không đếm được, khẳng định |
+| 10 | Are there ___ errors in the log? | **any** | Câu hỏi, đếm được số nhiều |
+
+**Điểm cần hiểu, không chỉ đúng/sai:**
+
+- **much/many** nghiêng về phủ định và câu hỏi; **a lot of** nghiêng về khẳng định.
+- Câu 7 là **đề nghị** ("Can I get...?") nên "some" tự nhiên hơn "any" — đây là ngoại lệ của quy tắc "câu hỏi dùng any".
+- Nhiều câu có **hai đáp án đúng**. Tiêu chí bài là 8/10, không phải 10/10, vì có biến thể hợp lệ.
+
+## Phiên 10.1/10.2 — câu mở
+
+Bài "so sánh 2 công cụ, chọn 1, nêu lý do": không có đáp án cố định. Tiêu chí:
 
 - Dùng đúng dạng so sánh (hơn hoặc nhất)
 - Nêu ít nhất 2 tiêu chí so sánh
 - Có lý do cho lựa chọn
-- Không cần đúng "công cụ nào tốt hơn" — miễn lập luận rõ
+- Không cần "công cụ nào tốt hơn" — miễn lập luận rõ

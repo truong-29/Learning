@@ -33,9 +33,17 @@ Nếu bạn chưa chắc quá khứ đơn của động từ bất quy tắc (*w
 
 Mỗi phiên 30–40 phút. Làm theo thứ tự.
 
-**Về nguồn S06:** mở [freeCodeCamp — A2 English for Developers](https://www.freecodecamp.org/learn/a2-english-for-developers). Vào module có tên gần với **"progress update"** hoặc **"status report"**. Chọn **một** hội thoại cụ thể, ghi tên vào `so-on/nguon-da-dung.md`.
+**Về nguồn S06:** mở [freeCodeCamp — A2 English for Developers](https://www.freecodecamp.org/learn/a2-english-for-developers).
 
-Nếu không tìm được module phù hợp hoặc ứng dụng không tải được: dùng đoạn hội thoại mẫu dưới đây (tự soạn, mô phỏng tình huống standup) làm đầu vào thay thế.
+**Task cụ thể đã xác định được vị trí** (từ kho mã chính thức của freeCodeCamp): block `learn-how-to-share-progress-and-accomplishments` có **Dialogue 1: During a Weekly Meeting**.
+
+- Đường dẫn kho mã: https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/structure/blocks/learn-how-to-share-progress-and-accomplishments.json
+- Trong ứng dụng: tìm block tên **"Learn How to Share Progress and Accomplishments"**, mở **Dialogue 1**.
+- Ghi tên dialogue vào `so-on/nguon-da-dung.md`.
+
+> **Chưa xác minh:** đã đọc vị trí trong kho mã, **chưa phát audio** và **chưa làm bài tập đi kèm** của dialogue này. Không ghi "đã kiểm playback".
+
+**Nếu không mở được hoặc không có audio:** dùng đoạn hội thoại dưới đây (tự soạn) làm đầu vào **đọc/đóng vai**. Đây là đầu vào chữ, **không** thay thế đầu vào nghe.
 
 **Hội thoại mẫu — cập nhật tiến độ (tự soạn):**
 
@@ -45,7 +53,7 @@ Minh: Yesterday I finished the login API. Today I'm working on the
 Lan:  I fixed two bugs in the payment flow. Today I'll review Minh's
       pull request. I'm blocked on the database migration - I need
       access from DevOps.
-
+```
 
 **Về nguồn S08:** [English for emails](https://learnenglish.britishcouncil.org/free-resources/business/english-emails) — dùng các unit nói về sắp xếp công việc và cập nhật tiến độ. Chỉ lấy phần cấu trúc câu, không chép nguyên văn.
 
