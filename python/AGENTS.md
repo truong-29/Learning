@@ -75,7 +75,7 @@ Tuyệt đối không viết sẵn code giải trong file. Bài dạng dự án:
 
 ## Không bắt người học dán output
 
-Mỗi file bài tập có dòng đầu `import tu_dong_log` — chạy bình thường là output tự lưu vào `<tên file>.log` cạnh file `.py`. Khi cần xem kết quả, **đọc file `.log`** thay vì hỏi người học.
+Mỗi file bài tập có dòng đầu `import tu_dong_log` — chạy bình thường là output tự lưu vào `logs/<ngày>/<tên file>.log`, **không** nằm cạnh file `.py`. Khi cần xem kết quả, **đọc file log** đó thay vì hỏi người học. Thư mục log tự tạo, không cần làm gì.
 
 Thư mục mới thì tạo bản sao helper bằng `.\tao_log_helper.ps1 code\<ngày>` chạy từ `python/`.
 

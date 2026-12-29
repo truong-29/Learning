@@ -5,7 +5,7 @@
 
 Khóa học chia theo **3 track trình độ** (Beginner → Intermediate → Advanced). Trong mỗi bài, bài tập chia **3 mức độ khó** (Dễ/Trung bình/Khó — chuẩn LeetCode).
 
-**Tiến độ Track Cơ bản:** 2/12 bài
+**Tiến độ Track Cơ bản:** 3/12 bài
 
 ---
 
@@ -14,8 +14,8 @@ Khóa học chia theo **3 track trình độ** (Beginner → Intermediate → Ad
 
 - [x] **Bài 01** — Cài đặt & công cụ · [mở](01-co-ban/lessons/01-cai-dat-va-cong-cu/README.md)
 - [x] **Bài 02** — Biến & kiểu dữ liệu · [mở](01-co-ban/lessons/02-bien-va-kieu-du-lieu/README.md)
-- [ ] **Bài 03** — Toán tử & Input/Output · [mở](01-co-ban/lessons/03-toan-tu-input-output/README.md)
-- [ ] **Bài 04** — Câu điều kiện · [mở](01-co-ban/lessons/04-cau-dieu-kien/README.md)
+- [x] **Bài 03** — Toán tử & Input/Output · [mở](01-co-ban/lessons/03-toan-tu-input-output/README.md)
+- [~] **Bài 04** — Câu điều kiện · [mở](01-co-ban/lessons/04-cau-dieu-kien/README.md)
 - [ ] **Bài 05** — Vòng lặp · [mở](01-co-ban/lessons/05-vong-lap/README.md)
 - [ ] **Bài 06** — Hàm · [mở](01-co-ban/lessons/06-ham/README.md)
 - [ ] **Bài 07** — List & Tuple · [mở](01-co-ban/lessons/07-list-va-tuple/README.md)
@@ -74,3 +74,4 @@ Khóa học chia theo **3 track trình độ** (Beginner → Intermediate → Ad
 | Ngày | Bài học | Ghi chú / khó khăn |
 |------|---------|--------------------|
 | 25-08-2026 | Bài 01 — Cài đặt & công cụ | Hoàn thành cả 3 mức bài tập. Điểm chi tiết xem `so-diem/01-co-ban/bai-01.md`. |
+| 29-12-2026 | Bài 03 — Toán tử & Input/Output | Dễ 9/10, Trung bình 10/10, Khó 10/10. Nắm `//`/`%` và `and`/`or`; còn nhầm "thương" thành "thưởng". Xem `so-diem/01-co-ban/bai-03.md`. |

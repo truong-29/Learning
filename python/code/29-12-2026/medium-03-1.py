@@ -1,4 +1,4 @@
-import tu_dong_log  # tu dong luu output vao medium-03-1.log
+import tu_dong_log  # tu dong luu output vao logs/29-12-2026/medium-03-1.log
 
 # Bài 03 — Trung bình câu 1
 # Đổi số giây sang dạng giờ / phút / giây.
