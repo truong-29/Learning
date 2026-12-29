@@ -3,6 +3,7 @@
 > Chặng 1 · Mô-đun 05 · 6 buổi
 > Nguồn: D04, S01
 > Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link D04 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
+> Cách dùng nguồn: D04 dùng ở buổi 05.1 và 05.3 (bài tập tương tác trên trang); S01 dùng tùy chọn ở buổi 05.5.
 
 ## Mục tiêu mô-đun
 

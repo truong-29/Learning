@@ -42,7 +42,7 @@ Mỗi buổi 30–40 phút. Không bỏ buổi 11.6.
 
 ## Buổi 11.1 — Cấu trúc email
 
-**Thời lượng:** 35 phút
+**Thời lượng:** 40 phút
 
 ### Bước 1 — Bốn phần (10 phút)
 
@@ -121,7 +121,7 @@ Không nhìn bài, nói tên 4 phần của một email và nói mỗi phần c�
 
 ## Buổi 11.2 — Mở và kết thư theo quan hệ
 
-**Thời lượng:** 30 phút
+**Thời lượng:** 35 phút
 
 ### Bước 1 — Bảng chọn lời mở (10 phút)
 

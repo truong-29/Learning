@@ -3,6 +3,7 @@
 > Chặng 1 · Mô-đun 02 · 6 buổi
 > Nguồn: S01, S04, D02
 > Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link D02 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
+> Cách dùng nguồn: D02 dùng ở buổi 02.5; S04 là trang ngữ pháp A1–A2 để tra cứu, không có bài riêng; S01 dùng tùy chọn ở buổi 02.5 nếu D02 không phát được.
 
 ## Mục tiêu mô-đun
 

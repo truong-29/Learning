@@ -288,6 +288,10 @@ Nói 5 câu đó, ghi âm. Chú ý phát âm **have to** — khi nói tự nhiê
 - Phân biệt đúng "không cần" và "không được"
 - 5 câu đều là việc công việc, không phải câu chung chung
 
+### Biến thể kiểm tra chuyển giao
+
+Viết 2 câu về nghĩa vụ của **đồng nghiệp** (he / she), dùng **has to** và **doesn't have to**.
+
 ---
 
 ## Buổi 07.5 — Nhờ hỗ trợ: Can you help ...?
@@ -344,6 +348,10 @@ Bạn đóng cả hai vai: nhờ giúp một việc, người kia từ chối v�
 - Dùng đúng **Can you** / **Could you** theo mức thân mật
 - Khi từ chối có đưa phương án khác
 - Không dùng mệnh lệnh trống (*Check this*) khi nhờ đồng nghiệp
+
+### Biến thể kiểm tra chuyển giao
+
+Viết 2 câu nhờ **khách hàng** hỗ trợ (ví dụ: gửi log, xác nhận lại màn hình lỗi), dùng **Could you** thay vì **Can you**.
 
 ---
 

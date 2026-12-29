@@ -270,6 +270,7 @@ Nghe lại. Với mỗi câu trả lời, ghi bạn đã dùng động tác nào
 
 | Câu | Quan điểm | Giải thích | So sánh | Dự đoán |
 |---|---|---|---|---|
+| … | … | … | … | … |
 
 Câu nào chỉ có một dấu ✓ là câu mỏng. Ghi lại câu số mấy.
 

@@ -3,6 +3,7 @@
 > Chặng 1 · Mô-đun 04 · 6 buổi
 > Nguồn: S04, D05
 > Trạng thái soạn: đã soạn đủ 6 buổi · đã review lời giải thích · link D05 đã kiểm (xem `NGUON-TAI-LIEU.md`) · media **chưa kiểm playback**
+> Cách dùng nguồn: D05 dùng ở buổi 04.3 (a/an) và làm nền cho 04.4 (the); S04 là trang ngữ pháp A1–A2 để tra cứu, không có bài riêng.
 
 ## Mục tiêu mô-đun
 
@@ -451,9 +452,9 @@ Xong việc 1 mới sang việc 2.
 Viết **5 câu** mô tả bàn làm việc thật của bạn. Yêu cầu:
 
 1. Mỗi câu có **ít nhất một danh từ** (đếm được hoặc không đếm được)
-2. Dùng **ít nhất 3 mạo từ khác nhau**: a, an, the (có thể có câu không mạo từ)
+2. Dùng **cả** mạo từ **a/an** **và** mạo từ **the** (có thể có câu không mạo từ)
 3. Dùng **ít nhất 2** trong bốn từ this/that/these/those
-4. Có **ít nhất một** danh từ số nhiều
+4. Có **ít nhất một** danh từ số nhiều **và** ít nhất một danh từ không đếm được
 
 Sau 5 câu, viết **bảng giải thích**: với mỗi câu, ghi rõ vì sao bạn chọn a/an/the hoặc không dùng mạo từ.
 
@@ -481,7 +482,7 @@ Ghi vào `so-danh-gia/module-04.md`:
 ### Tiêu chí nhận xét
 
 - Đủ 5 câu, có ít nhất một danh từ số nhiều và một danh từ không đếm được
-- Dùng ít nhất 3 mạo từ khác nhau, đúng theo âm đầu
+- Dùng đúng cả a/an và the, mạo từ khớp với âm đầu và với việc người nghe đã biết vật đó chưa
 - Bảng giải thích nêu được lý do cho **từng** câu, không chỉ câu khó
 - Nếu viết đúng nhưng không giải thích được: ghi **chưa đạt** (nhớ mẫu, chưa hiểu quy tắc)
 

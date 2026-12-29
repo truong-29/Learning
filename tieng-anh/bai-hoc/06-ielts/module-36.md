@@ -317,6 +317,7 @@ Ghi bảng:
 
 | Lỗi | Kỹ năng | Tần suất | Tác động | Khả năng sửa | Tổng | Ưu tiên |
 |---|---|---|---|---|---|---|
+| … | … | … | … | … | … | … |
 
 Chỉ chọn **ba** lỗi ưu tiên 1. Nhiều hơn ba là không sửa được trong hai tuần.
 
@@ -395,6 +396,7 @@ Vào `so-danh-gia/module-36.md`:
 
 | Lỗi | Bài tập đã làm | Kết quả | Chuyển giao được? |
 |---|---|---|---|
+| … | … | … | … |
 
 ### Sản phẩm cần nộp
 
@@ -444,6 +446,7 @@ Hai kỹ năng còn lại: sắp một buổi riêng, ghi vào sổ là `lần 2
 
 | Kỹ năng | Lần 1 (ngày) | Lần 2 (ngày) | Lần 3 (ngày) | Chênh lệch |
 |---|---|---|---|---|
+| … | … | … | … | … |
 
 Ghi **số câu đúng**, không ghi band.
 

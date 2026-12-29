@@ -155,6 +155,10 @@ Nói 6 câu, ghi âm.
 - Có phạm vi so sánh rõ
 - Không dùng *most fastest*
 
+### Biến thể kiểm tra chuyển giao
+
+Viết 2 câu so sánh nhất về **dự án bạn đang làm**, không dùng lại tính từ ở Bước 3.
+
 ---
 
 ## Buổi 10.3 — much, many, a lot of, some, any
@@ -224,6 +228,10 @@ Nói 4 câu về dự án của bạn, dùng 4 từ khác nhau trong bảng. Ghi
 - Phân biệt được **much** (không đếm được) và **many** (đếm được)
 - Không dùng **some** trong câu phủ định khi cần **any**
 - Giải thích được 3 câu bất kỳ
+
+### Biến thể kiểm tra chuyển giao
+
+Viết 2 câu mới dùng **much** và **many** về một dự án khác với dự án ở Bước 4.
 
 ---
 

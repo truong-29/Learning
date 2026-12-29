@@ -157,6 +157,7 @@ Ghi vào `so-on/loi-doc.md` theo bảng:
 
 | Đoạn | Heading đúng | Bạn chọn | Chọn vì ý chính hay vì từ trùng |
 |---|---|---|---|
+| … | … | … | … |
 
 ### Sản phẩm cần nộp
 
@@ -440,6 +441,7 @@ Dựa vào bảng lỗi trong `so-on/loi-doc.md`, chọn **một** dạng để 
 ### Giới hạn đánh giá — phải nêu mỗi buổi
 
 - **Điểm AI là ước lượng.** Số câu đúng là dữ kiện; nhận xét về "khả năng đọc" là suy luận. Không gọi là band.
+- **Mỗi nhận xét phải có phần không đánh giá được.** Ví dụ: không đánh giá được tốc độ đọc thật vì bài sample ngắn, hoặc không đánh giá được vì mới có một dạng bài.
 - **Không hứa band.** Không nói "đọc xong mô-đun này bạn được 6.5 Reading".
 - **Số câu đúng không phải hằng số.** S19 ghi rõ số câu cần thiết thay đổi theo từng đề. Không dùng bảng quy đổi cố định.
 - **Sample task khác full test.** Một sample task không phải 40 câu, không phải 3 bài. Không quy đổi band từ một task.

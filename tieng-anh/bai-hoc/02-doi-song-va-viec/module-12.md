@@ -134,7 +134,7 @@ Viết 5 câu hỏi bạn muốn hỏi trong tuần đầu ở công ty mới. C
 - Đúng trật tự câu hỏi (do / does + chủ ngữ + động từ)
 - 5 câu hỏi thuộc 5 chủ đề khác nhau
 - Có ít nhất 2 câu hỏi có Wh-
-- Lý do ưu tiên hợp lý (hỏi trước việc chặn buổi làm)
+- Lý do ưu tiên hợp lý (hỏi trước việc đang chặn công việc)
 
 ### Biến thể kiểm tra chuyển giao
 
@@ -192,6 +192,10 @@ Nói 4 câu, ghi âm. Giọng nên lên cuối câu để tạo thành câu hỏ
 - Không dùng câu khẳng định chắc (*I will fix three bugs*) khi muốn xác nhận
 - Giọng lên ở cuối câu khi ghi âm
 
+### Biến thể kiểm tra chuyển giao
+
+Viết 2 câu xác nhận cho một tình huống **chưa luyện**: đồng nghiệp nhờ bạn kiểm tra một bản build trên môi trường staging vào chiều nay.
+
 ---
 
 ## Buổi 12.4 — Hỏi lại khi chưa rõ
@@ -237,6 +241,10 @@ Bạn đọc một câu tiếng Anh nhanh, rồi tự hỏi lại và tự trả
 - Mức lịch sự phù hợp với người nghe
 - Không dùng *What?* một mình với khách hàng
 - Có ít nhất 1 cách hỏi lại bằng văn bản (*Could you write it...*)
+
+### Biến thể kiểm tra chuyển giao
+
+Viết 2 cách hỏi lại cho tình huống **chưa luyện**: người nói trong cuộc gọi đọc một dãy số ID ticket quá nhanh.
 
 > **Cần audio:** Buổi này cần audio để luyện nghe và hỏi lại. Nếu chưa có audio, nhờ người khác đọc 5 câu ngắn ở tốc độ tự nhiên, bạn ghi lại và hỏi lại. Nếu không làm được, ghi phần nghe **chưa đánh giá**.
 

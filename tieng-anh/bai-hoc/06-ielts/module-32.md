@@ -205,6 +205,7 @@ Ghi vào `so-on/loi-nghe.md` theo mẫu:
 
 | Câu | Đáp án đúng | Bạn chọn | Loại distractor | Từ sửa trong audio |
 |---|---|---|---|---|
+| … | … | … | … | … |
 
 ### Bước 4 — Nghe lại chỉ để bắt từ sửa (10 phút)
 
@@ -296,6 +297,7 @@ Tổng hợp từ ba bài đã làm (32.1, 32.3, 32.4). Ghi vào `so-on/loi-nghe
 
 | Ngày | Dạng bài | Số câu đúng / tổng | Loại lỗi chính | Bằng chứng (câu số, từ) |
 |---|---|---|---|---|
+| … | … | … | … | … |
 
 Bắt buộc dùng đúng bộ nhãn sau, không tự đặt nhãn mới:
 

@@ -388,6 +388,7 @@ Không ghi điểm số. Chỉ ghi điểm mạnh, điểm yếu, bằng chứng
 
 | Tiêu chí | Bạn nhận xét | Mentor nhận xét | Khác nhau ở đâu |
 |---|---|---|---|
+| … | … | … | … |
 
 Chỗ khác nhau là chỗ đáng học nhất. Ghi lại một chỗ khác biệt và lý do.
 
