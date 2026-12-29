@@ -16,7 +16,14 @@
 |---|---|---|
 | `01-loi-chao.md` | Bài luyện 01 | đã soạn |
 | `05-bao-loi.md` | Bài luyện 05 | đã soạn |
+| `10-hop-ngan.md` | Bài luyện 10 | đã soạn |
 | `module-01.md` | Mô-đun 01 | đã soạn |
+| `module-02.md` | Mô-đun 02 | đã soạn |
+| `module-04.md` | Mô-đun 04 | đã soạn |
+| `module-05.md` | Mô-đun 05 | đã soạn |
+| `module-10.md` | Mô-đun 10 | đã soạn |
+
+**Chưa có đáp án:** mô-đun 03, 06–09, 11–36. Các mô-đun này chủ yếu là bài mở (viết/nói) — tiêu chí nằm ngay trong phiên, không cần file đáp án riêng. Nếu bạn cần đáp án cho mô-đun cụ thể, nói mentor soạn.
 
 ## Ghi chú
 

@@ -176,13 +176,20 @@ The person interviewed explains that ...
 
 **Thời lượng:** 45 phút
 
-> **Cần audio.** Dùng S10, chọn bài có từ 2 người nói trở lên (thảo luận nhóm, hội thảo, phỏng vấn nhiều khách mời).
+> **Cần audio.** Dùng S10, chọn **một bài cụ thể** trong danh mục B2 listening. Ghi tên bài vào `so-on/nguon-da-dung.md` trước khi nghe. Số cột ở Bước 1 khớp với số người nói thật trong bài — xem ghi chú dưới.
 
-### Bước 1 — Chuẩn bị ba cột (5 phút)
+### Bước 1 — Chuẩn bị cột theo số người nói (5 phút)
 
-Kẻ bảng ba cột trên giấy: **Người A / Người B / Người C**. Ghi bên cạnh mỗi cột một đặc điểm nhận dạng bạn nghe được (giọng nam/nữ, nói nhanh/chậm, có từ đệm riêng).
+**Đếm số người nói trong bài trước.** Mở bài, nghe 10 giây đầu, hoặc xem mô tả bài để biết có mấy người.
+
+- Bài **2 người** → kẻ **hai** cột: Người A / Người B
+- Bài **3 người** → kẻ **ba** cột: Người A / Người B / Người C
+
+Ghi bên cạnh mỗi cột một đặc điểm nhận dạng (giọng nam/nữ, nói nhanh/chậm, từ đệm riêng).
 
 Mục đích: phân biệt người nói **trước khi** hiểu nội dung.
+
+> **Quan trọng:** không kẻ 3 cột cho bài chỉ có 2 người. Rubric bên dưới cũng tính theo số người thật.
 
 ### Bước 2 — Nghe lần đầu, chỉ gán giọng (10 phút)
 

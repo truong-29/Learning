@@ -316,7 +316,11 @@ Hỏi lại **một lần** là bình thường. Hỏi lại ba lần trong mộ
 
 Cần một người đóng vai giám khảo: đồng nghiệp, người nhà, hoặc chính bạn ghi sẵn câu hỏi rồi phát lại.
 
-Nếu dùng câu hỏi ghi sẵn: ghi âm câu hỏi trước, rồi phát từng câu và trả lời. Cách này kém hơn người thật nhưng vẫn tạo được tình huống không biết trước.
+Nếu dùng câu hỏi ghi sẵn: ghi âm câu hỏi trước, rồi phát từng câu và trả lời.
+
+> **Đây là luyện, không phải đánh giá.** Bạn đã biết trước câu hỏi (vì tự ghi), nên không đo được khả năng nghe và phản hồi thật.
+>
+> Đánh giá Speaking Part 3 cần **câu hỏi mới** do người khác đặt hoặc từ nguồn bạn chưa xem. Ghi rõ chế độ vào `so-danh-gia/module-35.md`.g biết trước.
 
 Nếu không có ai và không ghi sẵn được: dùng danh sách 10 câu hỏi, nhưng **che từng câu**, chỉ mở câu tiếp theo sau khi trả lời xong câu trước.
 
@@ -344,7 +348,7 @@ Con số 4 là quan trọng: nói "không biết" rồi **triển khai** là k�
 ### Sản phẩm cần nộp
 
 - Ba tình huống + cách xử lý
-- Cách bạn tổ chức người hỏi (ghi rõ: người thật / câu hỏi ghi sẵn / danh sách che)
+- Cách tổ chức người hỏi: **người thật** (đánh giá được) / **câu hỏi ghi sẵn** (luyện) / **danh sách che** (luyện có kiểm soát)
 - Bản ghi âm 10 lượt
 - Bốn con số
 

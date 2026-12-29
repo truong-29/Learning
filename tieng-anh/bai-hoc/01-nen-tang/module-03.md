@@ -276,7 +276,11 @@ Our team meeting is on Thursday, 8 January.
 
 ### Bước 4 — Nghe và ghi ngày (5 phút)
 
-Nhờ người khác đọc 4 ngày (hoặc tự đọc rồi ghi âm, hôm sau nghe lại). Ghi ra giấy theo dạng số.
+Nhờ người khác đọc 4 ngày, ghi ra giấy theo dạng số.
+
+> **Chế độ luyện:** nếu tự đọc rồi ghi âm, đây là **luyện**, không phải đánh giá nghe. Bạn đã biết trước nội dung nên không đo được khả năng nghe thật.
+>
+> Đánh giá nghe cần **người khác đọc** hoặc **audio từ nguồn** mà bạn chưa nghe. Ghi rõ chế độ vào `so-on/loi-nghe.md`.
 
 Nếu không có người đọc, tự đọc 4 ngày bất kỳ vào bản ghi âm, để sang hôm sau nghe và ghi. Không nhìn giấy khi nghe.
 
@@ -478,6 +482,8 @@ Sau khi nghe **một lần**, ghi ra giấy 4 thông tin:
 Rồi so với đoạn trên. Đếm số thông tin đúng.
 
 **Nếu không có người đọc:** tự đọc đoạn trên thành bản ghi âm, để **sang hôm sau** nghe một lần rồi ghi. Không đọc lại đoạn chữ trong lúc nghe.
+
+> Đây vẫn là **luyện**, không phải bằng chứng nghe. Ghi rõ `chế độ: tự đọc` trong sổ. Muốn đánh giá nghe thật, cần audio từ nguồn bạn chưa nghe (S01, D03) hoặc người khác đọc.
 
 **Sau khi ghi xong**, làm thêm một việc: viết **hai câu hỏi lại** cho phần bạn không chắc, dùng hai cách khác nhau ở phiên 03.5.
 

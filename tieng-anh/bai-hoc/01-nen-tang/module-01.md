@@ -30,35 +30,60 @@ Mỗi phiên 30–40 phút. Làm theo thứ tự. Đừng bỏ qua phiên ôn.
 
 **Thời lượng:** 35 phút
 
-### Bước 1 — Đọc bảng chữ cái (10 phút)
+### Bước 1 — Nghe mẫu tên chữ cái (8 phút)
 
-Đọc to 26 chữ cái. Ghi âm nếu có thể.
+**Cần audio.** Trước khi tự đọc, cần nghe mẫu chuẩn để biết chữ cái đọc thế nào.
+
+**Nguồn mẫu — chọn một:**
+
+| Cách | Thao tác cụ thể |
+|---|---|
+| A. Từ điển có audio | Mở Cambridge Dictionary, tra lần lượt 5 chữ hay nhầm: **A, E, I, G, J**. Mỗi từ có nút loa, bấm nghe 2 lần |
+| B. S01 (British Council Starting Out) | Mở video đầu tiên. Nghe 1 phút đầu — phần chào hỏi có tên người |
+| C. Nhờ người đọc | Nhờ người biết tiếng Anh đọc 5 chữ **A, E, I, G, J** rồi ghi âm lại |
+
+**Thao tác nghe–nhại–so sánh** (làm với 5 chữ trên):
+
+1. Nghe mẫu 1 lần, không nói
+2. Nghe lại, nói nhại ngay sau (nói đè lên)
+3. Ghi âm giọng mình đọc 5 chữ
+4. Nghe lại cả hai, so: chữ nào giống, chữ nào lệch
+
+**Ghi vào `so-on/loi-lap-lai.md`:** chữ nào bạn nghe rõ, chữ nào còn lẫn.
+
+### Bước 2 — Bảng chữ cái và 4 nhóm âm (15 phút)
+
+Đọc to 26 chữ. Đây là **luyện**, không phải kiểm tra — mục tiêu là quen miệng.
 
 ```
 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
 ```
 
-### Bước 2 — Bốn nhóm âm khó với người Việt (20 phút)
+Bốn nhóm âm khó:
 
 | Nhóm | Âm | Vì sao khó | Cách luyện |
 |---|---|---|---|
-| 1 | **th** (think, three) | Tiếng Việt không có âm này. Dễ đọc thành "t" hoặc "thờ" | Đặt lưỡi giữa hai răng, thổi hơi |
-| 2 | **r** (red, right) | Tiếng Việt "r" khác — rung đầu lưỡi | Cong lưỡi lên, không chạm vòm |
-| 3 | **s / z** (see, zoo) | Dễ lẫn âm vô thanh / hữu thanh | s = không rung cổ; z = rung cổ |
+| 1 | **th** (think, three) | Tiếng Việt không có âm này. Dễ đọc thành "t" | Đặt đầu lưỡi giữa hai răng, thổi hơi ra |
+| 2 | **r** (red, right) | "r" tiếng Anh khác "r" tiếng Việt | Cong lưỡi lên nhưng **không** chạm vòm miệng |
+| 3 | **s / z** (see, zoo) | Dễ lẫn âm vô thanh / hữu thanh | Đặt tay lên cổ: s = không rung, z = rung |
 | 4 | **âm cuối** (cat, dog, needs) | Tiếng Việt ít nhấn âm cuối | Đọc rõ phụ âm cuối, đừng bỏ |
 
-**Luyện:** đọc 3 từ mỗi nhóm, ghi âm, nghe lại.
+> **Lưu ý:** cách phát âm khác nhau theo giọng vùng miền và người nói. Bảng trên là hướng dẫn chung, không phải quy tắc tuyệt đối. Khi có mẫu audio, **mẫu audio là chuẩn** — không phải mô tả bằng chữ.
+
+**Luyện:** đọc 3 từ mỗi nhóm. Với mỗi từ chưa chắc, tra Cambridge Dictionary để nghe mẫu.
 
 - Nhóm 1: think, three, thank
 - Nhóm 2: red, right, read
 - Nhóm 3: see, zoo, zip
 - Nhóm 4: cat, dog, needs
 
-### Bước 3 — Nghe và nhận diện (5 phút)
+### Bước 3 — Nghe lại và tự so (7 phút)
 
-Nếu có audio (S01 hoặc D01): nghe 1 đoạn ngắn, chỉ cần nhận ra **một** từ có âm trong bảng trên.
+Ghi âm 12 từ ở Bước 2. Nghe lại **sau 1 phút** (để tai "quên" giọng mình).
 
-Nếu không có audio: tự đọc 3 từ, ghi âm, nghe lại sau 1 phút.
+So với mẫu đã nghe ở Bước 1. Ghi vào sổ: từ nào đọc giống mẫu, từ nào còn lệch.
+
+Nếu không có audio ở Bước 1: ghi rõ "chưa có mẫu chuẩn để so — phần phát âm chưa đánh giá".
 
 ### Sản phẩm cần nộp
 
