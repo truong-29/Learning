@@ -5,24 +5,36 @@
 
 ## Nguyên tắc
 
-1. **Không mở trước khi tự làm.** Mở sớm làm mất tác dụng luyện.
+1. **Không mở trước khi tự làm.**
 2. Đáp án ở đây là **gợi ý**, không phải đáp án duy nhất đúng.
 3. Với bài nói/viết: đây là bài mẫu để so sánh, không phải bài để chép.
 4. Nếu bài của bạn khác nhưng vẫn đúng nghĩa → vẫn chấp nhận.
+5. **Ngưỡng điểm là lựa chọn của chương trình** (chừa chỗ sai khi mới học), không phải vì có biến thể nên tự động mất điểm.
 
-## Danh mục
+## Đáp án của bài gốc — câu đóng đã giao
 
-## Đáp án của bài gốc (câu đóng có trong đề)
+Đã rà **36 module**, đối chiếu từng phiên/bước. Đây là các bước giao **câu đóng** (điền từ, chọn dạng, sửa câu) và đều đã có đáp án:
 
-| File | Phiên · Bước | Nội dung |
-|---|---|---|
-| `module-03.md` | 03.4 · Bước 3 | 10 câu at/in/on |
-| `module-04.md` | 04.1 · Bước 2; 04.3 · Bước 3 | 15 từ + 12 câu a/an |
-| `module-09.md` | 09.2 · Bước 3 | 8 câu will/going to |
-| `module-10.md` | 10.3 · Bước 3 | 10 câu much/many |
-| `module-01.md` | 01.3 · Bước 3 | 4 tình huống chọn lời chào |
+| File | Phiên · Bước | Loại | Số câu |
+|---|---|---|---:|
+| `module-01.md` | 01.3 · Bước 3 | Chọn lời chào theo tình huống | 4 |
+| `module-03.md` | 03.4 · Bước 3 | Điền at/in/on | 10 |
+| `module-04.md` | 04.1 · Bước 2 | Phân loại 15 từ | 15 |
+| `module-04.md` | 04.1 · Bước 3 | Sửa 4 câu sai danh từ | 4 |
+| `module-04.md` | 04.3 · Bước 3 | Điền a/an/– | 12 |
+| `module-07.md` | 07.2 · Bước 3 | Chọn thì (hiện tại đơn/tiếp diễn) | 8 |
+| `module-09.md` | 09.2 · Bước 3 | Chọn will/going to | 8 |
+| `module-10.md` | 10.3 · Bước 3 | Điền much/many/some/any | 10 |
+| `module-16.md` | 16.1 · Bước 3 | Điền 12 từ vựng lỗi | 12 |
+| `module-19.md` | 19.2 · Bước 3 | Chọn quá khứ đơn/HTHT | 8 |
+| `module-19.md` | 19.2 · Bước 4 | Sửa 3 câu sai thì | 3 |
+| `module-19.md` | 19.3 · Bước 3 | Điền for/since | 6 |
+
+**Tổng: 12 bộ, 100 câu/từ** — tất cả đối chiếu nguyên văn với bài gốc.
 
 ## Bài luyện thêm (tự soạn, không phải đáp án bài gốc)
+
+Các file này là **bài luyện bổ sung** do chương trình tự soạn. Chúng **không** phải đáp án của bài gốc, và **không** được dùng làm bằng chứng đã phủ đáp án module tương ứng.
 
 | File | Dùng khi |
 |---|---|
@@ -32,19 +44,19 @@
 | `05-bao-loi.md` | Bài luyện 05 |
 | `10-hop-ngan.md` | Bài luyện 10 |
 
-## Còn thiếu đáp án câu đóng
+## Bài mở — chỉ có tiêu chí, không có đáp án cố định
 
-Đã rà 36 module. Các module sau có câu đóng **chưa có đáp án**:
+Phần lớn các phiên còn lại giao **tự viết câu / tự nói / tự viết đoạn**. Với các bài này:
 
-| Module | Loại câu đóng | Trạng thái |
-|---|---|---|
-| 06 | Điền từ ôn tập chặng 1 | **cần bổ sung khi dùng** |
-| 07 | Chọn thì hiện tại tiếp diễn/đơn | **cần bổ sung khi dùng** |
-| 08 | Chia quá khứ đơn | **cần bổ sung khi dùng** |
-| 11–36 | Chủ yếu bài mở | tiêu chí trong phiên |
+- Tiêu chí nhận xét nằm ngay cuối phiên trong bài gốc.
+- Không có đáp án duy nhất — chỉ có điều kiện chấp nhận.
+- Ví dụ: module 08 (chia quá khứ đơn) là **tự viết 6 câu về ngày của bạn**, không phải điền từ.
 
-Với module 06–08: nếu bạn làm và cần đối chiếu, nói mentor soạn đáp án cho đúng đề đang giao.
+**Cách kiểm một bài mở:** đọc tiêu chí ở cuối phiên, đối chiếu bài của bạn với từng dòng.
 
-## Ghi chú
+## Cách dùng khi làm bài
 
-Không có đáp án cho bài nghe/nói nếu không có audio/ghi âm. Ghi "chưa đánh giá" thay vì bịa đáp án.
+1. Làm bài trong `bai-luyen/` trước.
+2. Chỉ mở file đáp án tương ứng **sau khi** đã viết xong.
+3. Với mỗi câu sai: ghi lý do vào `so-on/loi-lap-lai.md`.
+4. Với câu có nhiều đáp án: ghi rõ nghĩa bạn chọn.

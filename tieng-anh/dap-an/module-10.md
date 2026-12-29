@@ -45,7 +45,7 @@ Nếu đề bài yêu cầu điền dạng so sánh hơn, quy tắc bài dạy:
 
 | # | Câu gốc | Đáp án | Giải thích |
 |---:|---|---|---|
-| 1 | We don't have ___ time before the release. | **much** (hoặc **any**) | "time" không đếm được, câu phủ định. "much" nhấn mạnh số lượng ít; "any" trung tính hơn |
+| 1 | We don't have ___ time before the release. | **much** *(mục tiêu luyện)* · **any** *(chấp nhận)* | Cả hai đúng ngữ pháp nhưng **khác nghĩa**: "not much time" = không có nhiều (vẫn có ít); "not any time" = không có chút nào. Ghi rõ nghĩa bạn chọn |
 | 2 | There are ___ issues in the backlog. | **many** (hoặc **a lot of**) | "issues" đếm được số nhiều, câu khẳng định. "a lot of" tự nhiên hơn trong khẳng định |
 | 3 | Do you have ___ questions? | **any** | Câu hỏi, đếm được số nhiều |
 | 4 | I need ___ information about the new API. | **some** | Câu khẳng định, không đếm được |
@@ -60,7 +60,8 @@ Nếu đề bài yêu cầu điền dạng so sánh hơn, quy tắc bài dạy:
 
 - **much/many** nghiêng về phủ định và câu hỏi; **a lot of** nghiêng về khẳng định.
 - Câu 7 là **đề nghị** ("Can I get...?") nên "some" tự nhiên hơn "any" — đây là ngoại lệ của quy tắc "câu hỏi dùng any".
-- Nhiều câu có **hai đáp án đúng**. Tiêu chí bài là 8/10, không phải 10/10, vì có biến thể hợp lệ.
+- Nhiều câu có **hai đáp án đúng nghĩa khác nhau**. Đáp án in đậm là **mục tiêu luyện**; phương án khác được chấp nhận nếu bạn giải thích đúng nghĩa nó tạo ra.
+- Ngưỡng 8/10 là **lựa chọn của chương trình** (chừa chỗ sai khi mới học), **không phải** vì có biến thể nên tự động mất điểm. Một biến thể hợp lệ vẫn tính đúng.
 
 ## Phiên 10.1/10.2 — câu mở
 

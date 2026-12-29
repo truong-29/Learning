@@ -35,6 +35,29 @@ feedback  report         time     code        password
 
 **Đếm đúng:** 12/15 là ngưỡng đạt theo tiêu chí. 3 từ lưỡng lự không tính là sai nếu có ghi chú.
 
+## Phiên 04.1 · Bước 3 — Sửa 4 câu sai về danh từ
+
+Đề bài (`module-04.md`, phiên 04.1, Bước 3) — **nguyên văn 4 câu**:
+
+```
+1. I need an information about the release.
+2. Can you send me the feedbacks?
+3. We have a new software.
+4. There are many works today.
+```
+
+| # | Câu gốc (sai) | Câu sửa | Lý do |
+|---:|---|---|---|
+| 1 | I need **an** information about the release. | I need **some information** about the release. *(hoặc "a piece of information")* | "information" không đếm được → không dùng "an", không có số nhiều |
+| 2 | Can you send me the **feedbacks**? | Can you send me **some feedback**? *(hoặc "the feedback")* | "feedback" không đếm được → không thêm "s" |
+| 3 | We have **a** new software. | We have **new software**. *(hoặc "a new piece of software")* | "software" không đếm được → không dùng "a" trực tiếp |
+| 4 | There are many **works** today. | There **is a lot of work** today. *(hoặc "many tasks today")* | "work" (công việc) không đếm được → không thêm "s"; nếu muốn đếm thì dùng "tasks" |
+
+**Biến thể chấp nhận:**
+
+- Câu 4: "There is much work today" cũng đúng nhưng ít tự nhiên trong văn nói.
+- Câu 1, 2, 3: dùng "some" hoặc bỏ hẳn từ hạn định đều được, miễn không dùng a/an và không thêm "s".
+
 ## Phiên 04.2 · Số nhiều
 
 Đề bài (phiên 04.2) yêu cầu viết dạng số nhiều. Bảng quy tắc trong bài:
@@ -71,7 +94,7 @@ Nếu đề bài yêu cầu một danh sách cụ thể, đối chiếu theo dan
 | # | Câu gốc | Đáp án | Giải thích |
 |---:|---|---|---|
 | 1 | I'm ___ developer in ___ fintech company. | **a** / **a** | "developer" /d/ phụ âm; "fintech" /f/ phụ âm. Cả hai danh từ đếm được số ít, cần mạo từ |
-| 2 | She's ___ QA engineer. | **a** | "QA" đọc là /kjuː eɪ/ — bắt đầu bằng phụ âm /k/. **Không phải "an"** dù chữ Q là nguyên âm trong bảng chữ cái |
+| 2 | She's ___ QA engineer. | **a** | "QA" đọc theo tên chữ cái: /kjuː eɪ/ — bắt đầu bằng phụ âm /k/, nên dùng **a** |
 | 3 | We need ___ information about the new API. | **–** (không mạo từ) | "information" không đếm được → không dùng a/an |
 | 4 | It takes ___ hour to run the tests. | **an** | "hour" /aʊ/ — h câm, âm đầu là nguyên âm. Đây là câu bẫy |
 | 5 | It's ___ useful tool for testing. | **a** | "useful" /juː/ — phụ âm /j/. **Không phải "an"** dù chữ u |

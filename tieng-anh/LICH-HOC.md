@@ -54,14 +54,14 @@ Không phải ngày nào cũng giống nhau. Có ngày 2 phiên, có ngày 3 phi
 
 ### Ngoại lệ thời lượng — phiên mock
 
-4 phiên dưới đây **vượt khung 30–75 phút** vì bản chất là làm bài thi mô phỏng. Không phải phiên học thường, không ghép thêm phiên khác trong cùng buổi:
+5 phiên dưới đây **vượt khung 75 phút** — gồm mock và luyện bấm giờ dài. Không phải phiên học thường, không ghép thêm phiên khác trong cùng buổi:
 
 | Phiên | Thời lượng | Cấu trúc (theo bước thực) | Loại |
 |---|---:|---|---|
 | 31.6 — Đánh giá đầu chặng | **120 phút** | 10 + 30 Listening + 20 Reading + 30 Writing + 15 Speaking + 15 hồ sơ | Đánh giá 4 kỹ năng **từng phần**, không phải full mock |
 | 33.5 — Quản lý thời gian 3 bài | **90 phút** | 10 + 60 làm bài + 15 + 5 | Luyện đọc có bấm giờ, không phải mock đầy đủ |
 | 36.1 — Mock Listening + Reading | **130 phút** | 10 + 35 Listening + 5 nghỉ + 60 Reading + 20 chấm | Mock 2 kỹ năng |
-| 36.2 — Mock Writing | **90 phút** | 10 chọn đề + 60 viết + 15 tự chấm | Mock 2 task Writing |
+| 36.2 — Mock Writing | **90 phút** | 10 chọn đề + 5 phân bổ + 60 viết + 15 tự chấm | Mock 2 task Writing |
 | 36.6 — Đánh giá độ ổn định | **95 phút** | 10 + 60 + 15 + 5 + 5 | Làm lại bộ đề chưa gặp |
 
 **Tổng 5 phiên > 75 phút: 525 phút = 8,8 giờ.**
@@ -79,9 +79,9 @@ Phân biệt hai loại:
 - Nếu phiên mock ngắn hơn dự kiến (ví dụ chỉ làm 2 kỹ năng): ghi rõ trong sổ, **không** gọi là "full mock"
 - 5 phiên > 75 phút chiếm **525 phút = 8,8 giờ** trong tổng 153,0 giờ
 
-Phần còn lại: 212 phiên × trung bình 41 phút = **145,6 giờ**, tất cả nằm trong khung 30–75 phút.
+Phần còn lại: **211 phiên, 8.654 phút = 144,2 giờ**, tất cả nằm trong khung ≤ 75 phút.
 
-**Ghi chú:** Chặng 6 có 4 phiên dài hơn (90, 95, 120, 130 phút) cho mock và luyện bấm giờ. Các phiên đó chiếm 435 phút = 7,3 giờ, nên chặng 6 nặng hơn các chặng trước.
+**Ghi chú:** Chặng 6 có **5 phiên > 75 phút** (90, 90, 95, 120, 130 phút) cho mock và luyện bấm giờ. Các phiên đó chiếm **525 phút = 8,8 giờ**, nên chặng 6 nặng hơn các chặng trước.
 
 ## Một ngày học ở chặng nền (chặng 1–2)
 
@@ -108,7 +108,11 @@ Phần còn lại: 212 phiên × trung bình 41 phút = **145,6 giờ**, tất c
 | Buổi 2 | 1 phiên kỹ năng | 55 |
 | **Tổng** | **2 phiên** | **110** |
 
-Ngày có mock (36.1, 36.2, 36.3): **1 phiên dài** 90–120 phút, không ghép thêm.
+Ngày có mock: **1 phiên dài, không ghép thêm** — nhưng độ dài khác nhau:
+
+- **36.1** (130 phút), **36.6** (95 phút): mock nhiều kỹ năng, chiếm cả buổi.
+- **36.2** (90 phút): mock Writing 2 task.
+- **36.3** (50 phút): mock Speaking — **không** phải phiên 90 phút, vẫn có thể ghép 1 phiên ngắn nếu còn sức.
 
 ## Ghép phiên thế nào
 

@@ -30,7 +30,7 @@
 
 **Điểm cần hiểu:**
 
-- Câu 6 chấp nhận **cả hai** dạng: "isn't going to join" (đã có lịch) và "won't join" (nói về tương lai đã biết). Tiêu chí bài là 6/8, không phải 8/8, vì có biến thể.
+- Câu 6 chấp nhận **cả hai** dạng: "isn't going to join" (đã có lịch) và "won't join" (nói về tương lai đã biết). Cả hai đều tính đúng. Ngưỡng 6/8 là **lựa chọn của chương trình** (chừa chỗ sai khi mới học), không phải vì có biến thể nên mất điểm.
 - "will" và "going to" khác nhau ở **nguồn gốc quyết định**: ngay lúc nói (will) vs đã định trước (going to).
 - Sau cả hai đều là **động từ nguyên mẫu**.
 

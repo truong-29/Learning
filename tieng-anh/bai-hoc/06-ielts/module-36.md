@@ -441,15 +441,29 @@ Trả lời ba câu, ghi vào sổ:
 
 Nếu không còn đề nào qua được ba câu trên: ghi *"Thiếu đề chưa gặp — không đánh giá được độ ổn định lần này"*, và ghi rõ cần bổ sung đề trước lần sau. **Không** dùng đề đã nhớ.
 
-### Bước 2 — Làm bài đánh giá (60 phút)
+### Bước 2 — Đánh giá lại một hoặc hai kỹ năng (60 phút)
 
-Chọn **hai** kỹ năng để làm trong phiên này (không đủ thời gian cho cả bốn). Ưu tiên hai kỹ năng có nhiều bằng chứng nhất từ phiên 36.4, để so sánh được.
+**Phạm vi phiên này:** đánh giá lại **một hoặc hai kỹ năng**, tùy tổ hợp thời gian. **Không** phải full mock 4 kỹ năng.
 
-Ví dụ: Reading 60 phút, hoặc Listening 30 phút + Speaking 15 phút.
+Chọn tổ hợp vừa 60 phút:
+
+| Tổ hợp | Phút | Ghi chú |
+|---|---:|---|
+| Reading đầy đủ | **60** | Trọn khối 3 bài / 40 câu — đúng điều kiện thi |
+| Listening đầy đủ | ~35 | 30 phút làm + 5 chuẩn bị; còn 25 phút làm Writing Task 1 ngắn |
+| Listening + Speaking | ~50 | 30 + 15, còn 10 phút nghỉ |
+
+Ưu tiên kỹ năng có nhiều bằng chứng nhất từ phiên 36.4, để so sánh được.
+
+**Quan trọng:**
+
+- **Reading phải trọn 60 phút** nếu chọn — không cắt ngắn, vì mục đích là đo độ ổn định dưới áp lực thời gian thi thật.
+- Ghi rõ **kỹ năng nào đã làm**, **phần nào của mock #2 đã dùng** (ví dụ "Listening section 1–2").
+- Hai kỹ năng còn lại: sắp **phiên bổ sung riêng**, ghi vào sổ `lần 2`.
+
+**Không tuyên bố:** "đã kiểm độ ổn định cả bốn kỹ năng" từ riêng phiên này. Chỉ nói "đã đánh giá lại [X] kỹ năng".
 
 Ghi: số câu đúng / tổng, thời gian, điều kiện.
-
-Hai kỹ năng còn lại: sắp một phiên riêng, ghi vào sổ là `lần 2`. Khi đó vẫn gọi là "đánh giá độ ổn định, hai lần", không gọi là một full mock.
 
 ### Bước 3 — So sánh với các lần trước (15 phút)
 
